@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+Thumbs.db
+.env
+.env.*
+public/videos/hero.mp4
+public/videos/hero.mp4

@@ -1,0 +1,110 @@
+{
+  "isSampleData": true,
+  "items": [
+    {
+      "id": "sponsor-water-tap",
+      "name": {
+        "en": "Sponsor a Water Tap",
+        "am": "የውሃ ቧንቧ ይደግፉ"
+      },
+      "description": {
+        "en": "Provide a durable brass/stainless tap for the wudu ablution stations.",
+        "am": "ለውዱእ ማድረጊያ ቦታዎች ጠንካራ የውሃ ቧንቧ ወጪን ይሸፍኑ።"
+      },
+      "amount": 500,
+      "icon": "droplets",
+      "image": "",
+      "displayOrder": 1
+    },
+    {
+      "id": "sponsor-flooring-sqm",
+      "name": {
+        "en": "Sponsor 1 m² of Flooring",
+        "am": "1 ካሬ ሜትር ወለል ይደግፉ"
+      },
+      "description": {
+        "en": "Cover ceramic tiling and floor preparation for one square meter of prayer hall.",
+        "am": "ለሰላት አዳራሹ አንድ ካሬ ሜትር የወለል ንጣፍና ዝግጅት ወጪን ይሸፍኑ።"
+      },
+      "amount": 1000,
+      "icon": "layers",
+      "image": "",
+      "displayOrder": 2
+    },
+    {
+      "id": "sponsor-window",
+      "name": {
+        "en": "Sponsor a Window",
+        "am": "መስኮት ይደግፉ"
+      },
+      "description": {
+        "en": "Contribute toward natural lighting and ventilation windows in the mosque.",
+        "am": "ለመስጂዱ የተፈጥሮ ብርሃንና አየር መግቢያ መስኮት ግንባታ አስተዋጽኦ ያድርጉ።"
+      },
+      "amount": 2500,
+      "icon": "layout-grid",
+      "image": "",
+      "displayOrder": 3
+    },
+    {
+      "id": "sponsor-materials",
+      "name": {
+        "en": "Sponsor Construction Materials",
+        "am": "የግንባታ ቁሳቁስ ይደግፉ"
+      },
+      "description": {
+        "en": "Support cement, sand, gravel, and reinforcement steel deliveries on site.",
+        "am": "ለሲሚንቶ፣ አሸዋ፣ ጠጠር እና ብረት ግዢ ድጋፍ ያድርጉ።"
+      },
+      "amount": 2500,
+      "icon": "bricks",
+      "image": "",
+      "displayOrder": 4
+    },
+    {
+      "id": "sponsor-toilet-stall",
+      "name": {
+        "en": "Sponsor a Toilet Stall",
+        "am": "የመጸዳጃ ክፍል ይደግፉ"
+      },
+      "description": {
+        "en": "Fund fixtures, tiling, and plumbing for a complete sanitary stall.",
+        "am": "ለአንድ ሙሉ የመጸዳጃ ክፍል ንጣፍ፣ ቧንቧ እና እቃዎች ወጪን ይሸፍኑ።"
+      },
+      "amount": 5000,
+      "icon": "shield-check",
+      "image": "",
+      "displayOrder": 5
+    },
+    {
+      "id": "sponsor-door",
+      "name": {
+        "en": "Sponsor a Door",
+        "am": "በር ይደግፉ"
+      },
+      "description": {
+        "en": "Provide a sturdy framed door for the prayer hall or sanitary wing.",
+        "am": "ለሰላት አዳራሹ ወይም ለመጸዳጃ ክፍሎች ጠንካራ በር ወጪን ይሸፍኑ።"
+      },
+      "amount": 5000,
+      "icon": "door-open",
+      "image": "",
+      "displayOrder": 6
+    },
+    {
+      "id": "sponsor-wudu-station",
+      "name": {
+        "en": "Sponsor a Wudu Facility",
+        "am": "የውዱእ ጣቢያ ይደግፉ"
+      },
+      "description": {
+        "en": "Complete a full multi-tap ablution section for daily campus worshippers.",
+        "am": "ለካምፓሱ ሰጋጆች ሙሉ የውዱእ ማድረጊያ ክፍልን ለማጠናቀቅ ይረዱ።"
+      },
+      "amount": 10000,
+      "icon": "sparkles",
+      "image": "",
+      "displayOrder": 7
+    }
+  ]
+}

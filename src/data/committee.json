@@ -1,0 +1,22 @@
+{
+  "members": [
+    {
+      "name": "Sheh Muhe",
+      "image": "",
+      "role": "President",
+      "phone": "+251919056264"
+    },
+    {
+      "name": "Sheh Adem",
+      "image": "",
+      "role": "Secretary",
+      "phone": "+251912310654"
+    },
+    {
+      "name": "Kenenisa Bedasa",
+      "image": "",
+      "role": "Amir",
+      "phone": "+251912232988"
+    }
+  ]
+}

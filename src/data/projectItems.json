@@ -1,0 +1,275 @@
+{
+  "isSampleData": true,
+  "items": [
+    {
+      "id": "womens-prayer-hall",
+      "name": {
+        "en": "Women's Prayer Hall",
+        "am": "የሴቶች የሰላት አዳራሽ"
+      },
+      "description": {
+        "en": "Dedicated, well-ventilated prayer space for female students and community worshippers.",
+        "am": "ለሴት ተማሪዎች እና ለማህበረሰቡ አባላት የተዘጋጀ ምቹ እና አየር የሚያስገባ የሰላት አዳራሽ።"
+      },
+      "estimatedCost": 1400000,
+      "amountRaised": 420000,
+      "status": "in_progress",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/1.jpg",
+          "largeUrl": "/images/mosque/1.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Women's Prayer Hall — site photo",
+            "am": "የሴቶች የሰላት አዳራሽ — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Women's Prayer Hall: current site condition.",
+            "am": "የሴቶች የሰላት አዳራሽ፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mens-toilets",
+      "name": {
+        "en": "Men's Toilets",
+        "am": "የወንዶች መጸዳጃ ቤቶች"
+      },
+      "description": {
+        "en": "Sanitary, durable restroom stalls serving daily and Jumu'ah congregations.",
+        "am": "ለዕለታዊ እና ለጁምዓ ሰጋጆች የሚያገለግሉ ንጹህ እና ዘላቂ የወንዶች መጸዳጃ ቤቶች።"
+      },
+      "estimatedCost": 520000,
+      "amountRaised": 210000,
+      "status": "in_progress",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/2.jpg",
+          "largeUrl": "/images/mosque/2.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Men's Toilets — site photo",
+            "am": "የወንዶች መጸዳጃ ቤቶች — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Men's Toilets: current site condition.",
+            "am": "የወንዶች መጸዳጃ ቤቶች፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "womens-toilets",
+      "name": {
+        "en": "Women's Toilets",
+        "am": "የሴቶች መጸዳጃ ቤቶች"
+      },
+      "description": {
+        "en": "Private, accessible restroom facilities connected to the women's section.",
+        "am": "ከሴቶች ክፍል ጋር የተያያዙ ሚስጥራዊነትን የጠበቁ እና ምቹ የሴቶች መጸዳጃ ቤቶች።"
+      },
+      "estimatedCost": 480000,
+      "amountRaised": 95000,
+      "status": "not_started",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/3.jpg",
+          "largeUrl": "/images/mosque/3.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Women's Toilets — site photo",
+            "am": "የሴቶች መጸዳጃ ቤቶች — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Women's Toilets: current site condition.",
+            "am": "የሴቶች መጸዳጃ ቤቶች፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wudu-facilities",
+      "name": {
+        "en": "Wudu (Ablution) Facilities",
+        "am": "የውዱእ ማድረጊያ ቦታዎች"
+      },
+      "description": {
+        "en": "Tiled ablution stations with water taps, drainage, and non-slip seating.",
+        "am": "የውሃ ቧንቧዎች፣ የፍሳሽ ማስወገጃ እና የማያንሸራትቱ መቀመጫዎች ያሏቸው የውዱእ ማድረጊያ ቦታዎች።"
+      },
+      "estimatedCost": 450000,
+      "amountRaised": 270000,
+      "status": "in_progress",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/4.jpg",
+          "largeUrl": "/images/mosque/4.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Wudu (Ablution) Facilities — site photo",
+            "am": "የውዱእ ማድረጊያ ቦታዎች — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Wudu (Ablution) Facilities: current site condition.",
+            "am": "የውዱእ ማድረጊያ ቦታዎች፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "flooring-finishing",
+      "name": {
+        "en": "Flooring and Finishing",
+        "am": "የወለል ንጣፍ እና የማጠናቀቂያ ስራ"
+      },
+      "description": {
+        "en": "Interior plastering, painting, tiling, and prayer hall floor preparation.",
+        "am": "የውስጥ ግድግዳ ልስን፣ ቀለም ቅብ፣ የሴራሚክ ንጣፍ እና የሰላት አዳራሽ ወለል ዝግጅት።"
+      },
+      "estimatedCost": 650000,
+      "amountRaised": 195000,
+      "status": "not_started",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/5.jpg",
+          "largeUrl": "/images/mosque/5.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Flooring and Finishing — site photo",
+            "am": "የወለል ንጣፍ እና የማጠናቀቂያ ስራ — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Flooring and Finishing: current site condition.",
+            "am": "የወለል ንጣፍ እና የማጠናቀቂያ ስራ፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doors-windows",
+      "name": {
+        "en": "Doors and Windows",
+        "am": "በሮች እና መስኮቶች"
+      },
+      "description": {
+        "en": "Quality exterior and interior doors with ventilated architectural windows.",
+        "am": "ጥራት ያላቸው የውጭና የውስጥ በሮች እንዲሁም አየር የሚያስገቡ መስኮቶች።"
+      },
+      "estimatedCost": 350000,
+      "amountRaised": 140000,
+      "status": "not_started",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/6.jpg",
+          "largeUrl": "/images/mosque/6.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Doors and Windows — site photo",
+            "am": "በሮች እና መስኮቶች — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Doors and Windows: current site condition.",
+            "am": "በሮች እና መስኮቶች፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "electrical-installations",
+      "name": {
+        "en": "Electrical Installations",
+        "am": "የኤሌክትሪክ መስመር ዝርጋታ"
+      },
+      "description": {
+        "en": "Safe wiring, lighting, ceiling fans, and sound system conduits.",
+        "am": "ደህንነቱ የተጠበቀ የኤሌክትሪክ ገመድ ዝርጋታ፣ መብራቶች፣ ማራገቢያዎች እና የድምጽ ስርዓት መስመሮች።"
+      },
+      "estimatedCost": 250000,
+      "amountRaised": 100000,
+      "status": "not_started",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/7.jpg",
+          "largeUrl": "/images/mosque/7.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Electrical Installations — site photo",
+            "am": "የኤሌክትሪክ መስመር ዝርጋታ — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Electrical Installations: current site condition.",
+            "am": "የኤሌክትሪክ መስመር ዝርጋታ፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plumbing-water",
+      "name": {
+        "en": "Plumbing and Water Facilities",
+        "am": "የቧንቧ እና የውሃ አቅርቦት ስራዎች"
+      },
+      "description": {
+        "en": "Water supply piping, storage tanks, and reliable drainage lines.",
+        "am": "የውሃ መስመር ዝርጋታ፣ የውሃ ማጠራቀሚያ ታንከሮች እና አስተማማኝ የፍሳሽ ማስወገጃ መስመሮች።"
+      },
+      "estimatedCost": 240000,
+      "amountRaised": 105000,
+      "status": "in_progress",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/8.jpg",
+          "largeUrl": "/images/mosque/8.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Plumbing and Water Facilities — site photo",
+            "am": "የቧንቧ እና የውሃ አቅርቦት ስራዎች — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Plumbing and Water Facilities: current site condition.",
+            "am": "የቧንቧ እና የውሃ አቅርቦት ስራዎች፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    },
+    {
+      "id": "other-approved-requirements",
+      "name": {
+        "en": "Other Approved Construction Requirements",
+        "am": "ሌሎች የጸደቁ የግንባታ ስራዎች"
+      },
+      "description": {
+        "en": "Exterior walkways, safety railings, and committee-approved site essentials.",
+        "am": "የውጭ መተላለፊያ መንገዶች፣ የደህንነት መከላከያዎች እና በኮሚቴው የጸደቁ አስፈላጊ ስራዎች።"
+      },
+      "estimatedCost": 160000,
+      "amountRaised": 40000,
+      "status": "not_started",
+      "lastUpdated": "[DATE]",
+      "photos": [
+        {
+          "thumbnailUrl": "/images/mosque/9.jpg",
+          "largeUrl": "/images/mosque/9.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Other Approved Construction Requirements — site photo",
+            "am": "ሌሎች የጸደቁ የግንባታ ስራዎች — የቦታ ፎቶ"
+          },
+          "caption": {
+            "en": "Other Approved Construction Requirements: current site condition.",
+            "am": "ሌሎች የጸደቁ የግንባታ ስራዎች፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        }
+      ]
+    }
+  ]
+}

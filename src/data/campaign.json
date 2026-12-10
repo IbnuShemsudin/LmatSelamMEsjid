@@ -1,0 +1,60 @@
+{
+  "affiliation": "AMU MSJ Main Campus",
+  "mosqueName": {
+    "en": "[Lmat Selam Mesjid]",
+    "am": "[ልማት ሰላም መስጂድ]"
+  },
+  "location": {
+    "en": "AMU Main Campus, Ethiopia",
+    "am": "አርባ ምንጭ ዩኒቨርሲቲ ዋና ካምፓስ፣ ኢትዮጵያ"
+  },
+  "campaignLabel": {
+    "en": "MOSQUE CONSTRUCTION CAMPAIGN",
+    "am": "የመስጂድ ግንባታ የገቢ ማሰባሰቢያ ዘመቻ"
+  },
+  "headline": {
+    "line1": {
+      "en": "Help us finish the house of Allah",
+      "am": "የአላህን ቤት በጋራ"
+    },
+    "line2": {
+      "en": "on our campus",
+      "am": "እናጠናቅቅ"
+    }
+  },
+  "tagline": {
+    "approved": false,
+    "en": "",
+    "am": ""
+  },
+  "description": {
+    "en": "We are raising funds to complete the women's prayer hall, men's and women's toilets, wudu ablution facilities, and remaining finishing work.",
+    "am": "የሴቶች የሰላት ቦታ፣ የወንዶችና የሴቶች መጸዳጃ ቤቶችን፣ የውዱእ ማድረጊያ ቦታዎችን እና የቀሩ ስራዎችን ለማጠናቀቅ ገንዘብ በማሰባሰብ ላይ ነን።"
+  },
+  "closingLine": {
+    "en": "Every birr contributed helps complete a lasting place of worship and learning for generations of students and community members.",
+    "am": "የሚያደርጉት እያንዳንዱ አስተዋጽኦ ለትውልዶች የሚተላለፍ የአምልኮ እና የእውቀት ቦታን ለማጠናቀቅ ይረዳል።"
+  },
+
+  "isSampleData": true,
+  "goal": 1000000,
+  "raised": 0,
+  "currency": "ETB",
+  "launchDate": "[DATE]",
+  "lastUpdated": "[DATE]",
+  "heroImage": "/images/mosque/hero.png",
+  "heroVideo": {
+    "mp4": "/videos/hero.mp4",
+    "webm": "",
+    "poster": "/images/mosque/image.webp"
+  },
+  "heroStyle": "framed",
+  "heroImageAlt": {
+    "en": "Architect's impression of the AMU MSJ Main Campus mosque",
+    "am": "የAMU MSJ ዋና ካምፓስ መስጂድ የአርክቴክት ንድፍ"
+  },
+  
+  "isArchitectImpression": true,
+  "featuredVideoId": "",
+  "committeeSummary": "[]"
+}

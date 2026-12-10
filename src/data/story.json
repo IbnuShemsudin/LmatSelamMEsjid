@@ -1,0 +1,29 @@
+{
+  "isPlaceholder": true,
+  "history": {
+    "en": "",
+    "am": ""
+  },
+  "mission": {
+    "en": "",
+    "am": ""
+  },
+  "communityBenefits": {
+    "en": "",
+    "am": ""
+  },
+  "whySupport": {
+    "en": "",
+    "am": ""
+  },
+  "hadith": {
+    "en": "Whoever builds a mosque for Allah, Allah will build for him a house like it in Paradise.",
+    "am": "",
+    "amReviewed": false,
+    "amNote": "Leave Amharic translation blank until supplied from a trusted source and reviewed by a knowledgeable person.",
+    "reference": {
+      "en": "Sahih al-Bukhari and Sahih Muslim",
+      "am": "ሶሂህ አል-ቡኻሪ እና ሶሂህ ሙስሊም"
+    }
+  }
+}

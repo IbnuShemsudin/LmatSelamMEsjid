@@ -1,0 +1,25 @@
+{
+  "defaultLanguage": "en",
+  "supportedLanguages": ["en", "am"],
+  "currency": "ETB",
+  "accountsVerified": true,
+  "showDonorAmounts": false,
+  "showSampleDataNotice": true,
+  "socialSharing": {
+    "whatsapp": true,
+    "telegram": true,
+    "facebook": true
+  },
+  "sections": {
+    "hero": true,
+    "story": true,
+    "projects": true,
+    "status": true,
+    "gallery": true,
+    "sponsor": true,
+    "donate": true,
+    "transparency": true,
+    "donorWall": true,
+    "contact": true
+  }
+}

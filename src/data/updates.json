@@ -1,0 +1,31 @@
+{
+  "featuredWalkthrough": {
+    "youtubeId": "",
+    "title": {
+      "en": "",
+      "am": ""
+    },
+    "date": "",
+    "caption": {
+      "en": "",
+      "am": ""
+    }
+  },
+  "beforeAfter": {
+    "beforeImage": "",
+    "afterImage": "",
+    "beforeLabel": {
+      "en": "Before",
+      "am": "በፊት"
+    },
+    "afterLabel": {
+      "en": "Current Progress",
+      "am": "የአሁኑ ሁኔታ"
+    },
+    "caption": {
+      "en": "",
+      "am": ""
+    }
+  },
+  "updates": []
+}

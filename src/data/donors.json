@@ -1,0 +1,14 @@
+{
+  "donors": [
+    {
+      "id": 1,
+      "name": "Sheh Muhe",
+      "email": "[EMAIL_ADDRESS]",
+      "phone": "+251919056264",
+      "amount": "1000",
+      "currency": "USD",
+      "date": "2026-12-09",
+      "method": "Bank Transfer"
+    }
+  ]
+}

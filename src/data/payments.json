@@ -1,0 +1,132 @@
+{
+  "localMethods": [
+    {
+      "id": "cbe",
+      "name": {
+        "en": "Commercial Bank of Ethiopia (CBE)",
+        "am": "የኢትዮጵያ ንግድ ባንክ (CBE)"
+      },
+      "shortCode": "CBE",
+      "accountHolder": {
+        "en": "Arba Minch Muslim Students JEMEA",
+        "am": "አርባ ምንጭ ሙስሊም ተማሪዎች ማህበር (AMUMSA)"
+      },
+      "accountNumber": "1000575822634",
+      "logo": "/images/payments/cbe.png",
+      "qrCode": "",
+      "instructions": {
+        "en": "Transfer via CBE Mobile Banking, CBE Birr, or any CBE branch and keep your reference number.",
+        "am": "በCBE ሞባይል ባንኪንግ፣ CBE Birr ወይም በማንኛውም የንግድ ባንክ ቅርንጫፍ ገቢ ያድርጉና የግብይት መለያ ቁጥርዎን ያስቀምጡ።"
+      },
+      "verified": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "telebirr",
+      "name": {
+        "en": "Telebirr",
+        "am": "ቴሌብር (Telebirr)"
+      },
+      "shortCode": "TB",
+      "accountHolder": {
+        "en": "Arba Minch Muslim Students JEMEA",
+        "am": "አርባ ምንጭ ሙስሊም ተማሪዎች ማህበር (AMUMSA)"
+      },
+      "accountNumber": "0963764285",
+      "logo": "/images/payments/telebirr.png",
+      "qrCode": "",
+      "instructions": {
+        "en": "Send directly from your Telebirr app or *127# and save the SMS confirmation ID.",
+        "am": "በቴሌብር መተግበሪያ ወይም *127# በኩል በቀጥታ ይላኩና የSMS ማረጋገጫ ቁጥሩን ያስቀምጡ።"
+      },
+      "verified": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "cbe-birr",
+      "name": {
+        "en": "CBE Birr",
+        "am": "ሲቢኢ ብር (CBE Birr)"
+      },
+      "shortCode": "CBEB",
+      "accountHolder": {
+        "en": "[OFFICIAL ACCOUNT HOLDER NAME]",
+        "am": "[ኦፊሴላዊ የአካውንት ባለቤት ስም]"
+      },
+      "accountNumber": "",
+      "logo": "/images/payments/cbe-birr.png",
+      "qrCode": "",
+      "instructions": {
+        "en": "Transfer through CBE Birr and share your transaction receipt with the committee.",
+        "am": "በCBE Birr አማካኝነት ያስተላልፉና የክፍያ ደረሰኙን ለኮሚቴው ያጋሩ።"
+      },
+      "verified": false,
+      "displayOrder": 3
+    }
+  ],
+  "verificationSteps": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Select an official payment method",
+        "am": "ኦፊሴላዊ የክፍያ ዘዴ ይምረጡ"
+      },
+      "description": {
+        "en": "Choose one of the committee-verified mosque bank or mobile money accounts.",
+        "am": "በኮሚቴው ከተረጋገጡት የመስጂዱ የባንክ ወይም የሞባይል ገንዘብ አካውንቶች አንዱን ይምረጡ።"
+      }
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Transfer your donation",
+        "am": "ልገሳዎን ያስተላልፉ"
+      },
+      "description": {
+        "en": "Confirm the official mosque account holder name before completing the transfer.",
+        "am": "ዝውውሩን ከማጠናቀቅዎ በፊት የመስጂዱን ኦፊሴላዊ የአካውንት ስም በጥንቃቄ ያረጋግጡ።"
+      }
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Save the transaction reference",
+        "am": "የግብይት መለያ ቁጥሩን ያስቀምጡ"
+      },
+      "description": {
+        "en": "Take a screenshot or note the bank reference / SMS transaction ID.",
+        "am": "የባንክ ማረጋገጫ ስክሪንሹት ወይም የSMS የግብይት መለያ ቁጥሩን ያስቀምጡ።"
+      }
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Contact the authorized committee",
+        "am": "የተፈቀደለትን ኮሚቴ ያግኙ"
+      },
+      "description": {
+        "en": "Share your receipt via the official committee phone, WhatsApp, or Telegram if you sponsor a specific item or need a receipt.",
+        "am": "የተለየ ስራ ከደገፉ ወይም ደረሰኝ ከፈለጉ ደረሰኝዎን በኦፊሴላዊው የኮሚቴ ስልክ፣ WhatsApp ወይም Telegram ይላኩ።"
+      }
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Request official confirmation",
+        "am": "ኦፊሴላዊ ማረጋገጫ ይጠይቁ"
+      },
+      "description": {
+        "en": "The committee logs verified contributions and publishes updated totals in the transparency report.",
+        "am": "ኮሚቴው የተረጋገጡ ልገሳዎችን በመመዝገብ የዘመነውን ድምር በፋይናንስ ግልጽነት ሪፖርት ላይ ያወጣል።"
+      }
+    }
+  ],
+  "diaspora": {
+    "enabled": false,
+    "methods": [],
+    "contactNote": {
+      "en": "",
+      "am": ""
+    }
+  }
+}
