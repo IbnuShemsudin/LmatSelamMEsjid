@@ -517,30 +517,42 @@
     }
   ],
   "videos": [
-    {
-      "id": "video-sheh-muhe",
-      "videoUrl": "/videos/ShehMuhe.MOV",
-      "thumbnailUrl": "/images/mosque/1.jpg",
+   {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/KowFpIht8g0?si=deSeAVEWNZA7p6dR",
       "albumId": "community",
       "albumIds": ["current-status", "community"],
-      "date": "2026-12-13",
+      "date": "2026-12-10",
       "title": {
-        "en": "Sheh Muhe — Mosque Construction Campaign Message",
-        "am": "ሼህ ሙሄ — የመስጂድ ግንባታ ዘመቻ መልዕክት"
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
       }
     },
-    {
-      "id": "video-imran",
-      "videoUrl": "/videos/imran.MOV",
-      "thumbnailUrl": "/images/mosque/2.jpg",
+    
+     {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/Pcl7JCXZOpQ?si=BFKCSJIXEOWitMrm",
       "albumId": "community",
       "albumIds": ["current-status", "community"],
-      "date": "2026-12-13",
+      "date": "2026-12-10",
       "title": {
-        "en": "Imran — Mosque Construction Campaign Message",
-        "am": "ኢምራን — የመስጂድ ግንባታ ዘመቻ መልዕክት"
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
       }
     },
+  {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/7HaWv7OOY6Y?si=ypuk50KWg7xb-cBO",
+      "albumId": "community",
+      "albumIds": ["current-status", "community"],
+      "date": "2026-12-10",
+      "title": {
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
+      }
+    },
+
+    
     {
       "id": "youtube-01",
       "youtubeId": "https://youtube.com/shorts/X1E9mjRemdo?si=u2kAaq9vpZoHyVL-",
