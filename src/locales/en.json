@@ -81,7 +81,8 @@
     "completedCount": "Completed",
     "rollupCost": "Total Project Estimates",
     "rollupRaised": "Funded Toward Items",
-    "rollupRemaining": "Remaining Needed"
+    "rollupRemaining": "Remaining Needed",
+    "viewDesignStatus": "Design & Current Status"
   },
   "status": {
     "eyebrow": "Current Construction Status",
@@ -114,11 +115,17 @@
     "albumTabsLabel": "Filter gallery by album",
     "photosCountLabel": "Photos",
     "videosCountLabel": "Videos",
-    "videosHeading": "Construction Progress Videos",
+    "photosHeading": "Design & Construction Images",
+    "photosSubtitle": "Browse architectural design renders and real construction site photographs by category.",
+    "videosHeading": "Construction & Campaign Videos",
+    "videosSubtitle": "Watch video updates from the campus mosque construction campaign on demand.",
     "openLightboxHint": "View full photo",
+    "architectImpressionBadge": "Architect's impression",
     "watchOnTikTok": "Watch on TikTok",
     "tiktokSourceLabel": "TikTok Video",
     "tiktokFallbackNote": "If the player does not load on mobile, open directly in TikTok.",
+    "openVideoFile": "Open / Download Video",
+    "videoPlaybackFallback": "Inline video preview is not supported in this browser.",
     "featuredVideoEyebrow": "Featured Video",
     "featuredVideoFallback": "Site walkthrough: what is finished and what remains",
     "videoItemFallback": "Construction progress video",

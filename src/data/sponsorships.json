@@ -24,7 +24,7 @@
       },
       "description": {
         "en": "Cover ceramic tiling and floor preparation for one square meter of prayer hall.",
-        "am": "ለሰላት አዳራሹ አንድ ካሬ ሜትር የወለል ንጣፍና ዝግጅት ወጪን ይሸፍኑ።"
+        "am": "ለሰላት ቦታ አንድ ካሬ ሜትር የወለል ንጣፍና ዝግጅት ወጪን ይሸፍኑ።"
       },
       "amount": 1000,
       "icon": "layers",
@@ -35,7 +35,7 @@
       "id": "sponsor-window",
       "name": {
         "en": "Sponsor a Window",
-        "am": "መስኮት ይደግፉ"
+        "am": "ለመስጂድ መስኮት ይደግፉ"
       },
       "description": {
         "en": "Contribute toward natural lighting and ventilation windows in the mosque.",
@@ -65,7 +65,7 @@
       "id": "sponsor-toilet-stall",
       "name": {
         "en": "Sponsor a Toilet Stall",
-        "am": "የመጸዳጃ ክፍል ይደግፉ"
+        "am": "የመጸዳጃ ቦታ ይደግፉ"
       },
       "description": {
         "en": "Fund fixtures, tiling, and plumbing for a complete sanitary stall.",
@@ -95,11 +95,11 @@
       "id": "sponsor-wudu-station",
       "name": {
         "en": "Sponsor a Wudu Facility",
-        "am": "የውዱእ ጣቢያ ይደግፉ"
+        "am": "የውዱእ ቦታ ይደግፉ"
       },
       "description": {
         "en": "Complete a full multi-tap ablution section for daily campus worshippers.",
-        "am": "ለካምፓሱ ሰጋጆች ሙሉ የውዱእ ማድረጊያ ክፍልን ለማጠናቀቅ ይረዱ።"
+        "am": "ለካምፓሱ ሰጋጆች ሙሉ የውዱእ ማድረጊያ ክፍልን ለማጠናቀቅ ይርዱ።"
       },
       "amount": 10000,
       "icon": "sparkles",

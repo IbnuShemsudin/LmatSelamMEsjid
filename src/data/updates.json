@@ -12,20 +12,60 @@
     }
   },
   "beforeAfter": {
-    "beforeImage": "",
-    "afterImage": "",
+    "beforeImage": "/images/mosque/hero.png",
+    "afterImage": "/images/mosque/after.jpg",
     "beforeLabel": {
-      "en": "Before",
-      "am": "በፊት"
+      "en": "Design (Architect's Impression)",
+      "am": "ዲዛይን (የአርክቴክት ንድፍ)"
     },
     "afterLabel": {
-      "en": "Current Progress",
-      "am": "የአሁኑ ሁኔታ"
+      "en": "Current Site Status",
+      "am": "የአሁኑ የግንባታ ሁኔታ"
     },
     "caption": {
-      "en": "",
-      "am": ""
+      "en": "Drag the handle to compare the proposed architectural design against current site progress.",
+      "am": "የታቀደውን የህንጻ ዲዛይን ከአሁኑ የግንባታ ቦታ ሁኔታ ጋር ለማነጻጸር መቆጣጠሪያውን ያንሸራትቱ።"
     }
   },
-  "updates": []
+  "updates": [
+    {
+      "id": "update-2026-12-10",
+      "date": "2026-12-10",
+      "projectId": "womens-prayer-hall",
+      "title": {
+        "en": "Current Construction Site Status & Proposed Design Published",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ እና የታቀደው ዲዛይን ታትሟል"
+      },
+      "caption": {
+        "en": "Photographic record of the current site work alongside the proposed mosque architectural impression.",
+        "am": "ከታቀደው የመስጂድ ዲዛይን ጋር የአሁኑን የግንባታ ስራ የሚያሳዩ ፎቶዎች ቀርበዋል።"
+      },
+      "images": [
+        {
+          "thumbnailUrl": "/images/mosque/1.jpg",
+          "largeUrl": "/images/mosque/1.jpg",
+          "alt": {
+            "en": "Current site progress photo 1",
+            "am": "የአሁኑ የግንባታ ቦታ ፎቶ 1"
+          }
+        },
+        {
+          "thumbnailUrl": "/images/mosque/2.jpg",
+          "largeUrl": "/images/mosque/2.jpg",
+          "alt": {
+            "en": "Current site progress photo 2",
+            "am": "የአሁኑ የግንባታ ቦታ ፎቶ 2"
+          }
+        },
+        {
+          "thumbnailUrl": "/images/mosque/3.jpg",
+          "largeUrl": "/images/mosque/3.jpg",
+          "alt": {
+            "en": "Current site progress photo 3",
+            "am": "የአሁኑ የግንባታ ቦታ ፎቶ 3"
+          }
+        }
+      ]
+    }
+  ]
 }

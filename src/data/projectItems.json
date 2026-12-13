@@ -5,11 +5,11 @@
       "id": "womens-prayer-hall",
       "name": {
         "en": "Women's Prayer Hall",
-        "am": "የሴቶች የሰላት አዳራሽ"
+        "am": "የሴቶች የሰላት ቦታ"
       },
       "description": {
         "en": "Dedicated, well-ventilated prayer space for female students and community worshippers.",
-        "am": "ለሴት ተማሪዎች እና ለማህበረሰቡ አባላት የተዘጋጀ ምቹ እና አየር የሚያስገባ የሰላት አዳራሽ።"
+        "am": "ለሴት ተማሪዎች እና ለማህበረሰቡ አባላት የተዘጋጀ ምቹ እና አየር የሚያስገባ የሰላት ቦታ።"
       },
       "estimatedCost": 1400000,
       "amountRaised": 420000,
@@ -31,6 +31,9 @@
         }
       ]
     },
+
+
+
     {
       "id": "mens-toilets",
       "name": {
@@ -241,6 +244,7 @@
         }
       ]
     },
+    
     {
       "id": "other-approved-requirements",
       "name": {

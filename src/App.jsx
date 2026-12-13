@@ -95,10 +95,10 @@ function AppShell() {
     if (visibility.hero) items.push({ id: 'hero', label: t('nav.home') });
     if (visibility.story) items.push({ id: 'story', label: t('nav.story') });
     if (visibility.gallery || visibility.status || visibility.projects) {
-      const targetId = visibility.gallery
-        ? 'gallery'
-        : visibility.status
+      const targetId = visibility.status
         ? 'status'
+        : visibility.gallery
+        ? 'gallery'
         : 'projects';
       items.push({ id: targetId, label: t('nav.progress') });
     }

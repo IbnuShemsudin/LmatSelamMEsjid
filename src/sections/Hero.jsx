@@ -80,6 +80,7 @@ export function Hero({ campaign, settings, galleryData }) {
       : '') || heroImagePath;
 
   const hasHeroVideo = Boolean(videoMp4 || videoWebm);
+  const heroVideoMimeType = videoMp4.toLowerCase().endsWith('.mp4') ? 'video/mp4' : undefined;
   const canPlayBgVideo = hasHeroVideo && !videoError && !prefersReducedMotion && !isSlowConnection;
   const isBackgroundMode = campaign.heroStyle === 'background';
   const hasFeaturedVideo = !isPlaceholderValue(campaign.featuredVideoId);
@@ -89,6 +90,7 @@ export function Hero({ campaign, settings, galleryData }) {
   const galleryVideos = Array.isArray(galleryData?.videos)
     ? galleryData.videos.filter(hasVideoSource)
     : [];
+  const modalGalleryVideos = galleryVideos.filter((v) => !v.videoUrl || v.videoUrl !== videoMp4);
   const hasYouTubeShowcase = Boolean(hasFeaturedVideo || galleryFeaturedId || galleryVideos.length > 0);
   const hasPlayableVideos = hasHeroVideo || hasYouTubeShowcase;
   const heroAlt = getLocalizedText(campaign.heroImageAlt, language) || campaign.affiliation;
@@ -142,7 +144,7 @@ export function Hero({ campaign, settings, galleryData }) {
             className="h-full w-full object-cover object-center opacity-55"
           >
             {videoWebm && <source src={videoWebm} type="video/webm" />}
-            {videoMp4 && <source src={videoMp4} type="video/mp4" />}
+            {videoMp4 && <source src={videoMp4} type={heroVideoMimeType} />}
           </video>
           <div className="absolute inset-0 bg-gradient-to-b from-emerald-night/80 via-emerald-forest/65 to-emerald-night/95" />
         </div>
@@ -439,7 +441,7 @@ export function Hero({ campaign, settings, galleryData }) {
                     className="aspect-video w-full bg-black"
                   >
                     {videoWebm && <source src={videoWebm} type="video/webm" />}
-                    {videoMp4 && <source src={videoMp4} type="video/mp4" />}
+                    {videoMp4 && <source src={videoMp4} type={heroVideoMimeType} />}
                   </video>
                 </div>
               )}
@@ -457,10 +459,10 @@ export function Hero({ campaign, settings, galleryData }) {
                 </Suspense>
               )}
 
-              {galleryVideos.length > 0 && (
+              {modalGalleryVideos.length > 0 && (
                 <Suspense fallback={null}>
                   <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    {galleryVideos.map((vid, idx) => (
+                    {modalGalleryVideos.map((vid, idx) => (
                       <VideoEntryCard
                         key={`${vid.youtubeId || vid.tiktokId || vid.tiktokUrl || vid.videoUrl || 'vid'}-${idx}`}
                         video={vid}

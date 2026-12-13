@@ -1,11 +1,8 @@
 import React, { useState } from 'react';
 import { ArrowUpRight, Camera, HeartHandshake, Image as ImageIcon, ZoomIn } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
-import { calculateProgress } from '../../utils/calculations';
-import { formatCurrency, formatPercentage } from '../../utils/formatCurrency';
 import { getLocalizedText } from '../../utils/isSectionEmpty';
 import { optimizeCloudinaryUrl } from '../../utils/cloudinary';
-import { ProgressBar } from '../common/ProgressBar';
 import { StatusBadge } from './StatusBadge';
 
 const TOP_BORDER_BY_STATUS = {
@@ -46,13 +43,12 @@ function PhotoThumb({ photo, alt, onClick }) {
   );
 }
 
-export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsorProject }) {
+export function ProjectCard({ project, onViewPhotos, onSponsorProject }) {
   const { language, t } = useLanguage();
   const [coverFailed, setCoverFailed] = useState(false);
 
   const name = getLocalizedText(project.name, language);
   const description = getLocalizedText(project.description, language);
-  const progress = calculateProgress(project.amountRaised, project.estimatedCost);
   const photos = Array.isArray(project.photos) ? project.photos : [];
   const coverPhoto = photos[0];
   const coverSrc = optimizeCloudinaryUrl(
@@ -92,9 +88,6 @@ export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsor
 
             <div className="pointer-events-none absolute inset-x-3.5 top-3.5 flex items-center justify-between gap-2">
               <StatusBadge status={project.status} />
-              <span className="tabular-nums rounded-full bg-emerald-night/85 border border-gold-brand/40 px-3 py-1 text-xs font-bold text-gold-light backdrop-blur-sm">
-                {formatPercentage(progress.clampedPercentage)} {t('projects.completedPct')}
-              </span>
             </div>
 
             <button
@@ -103,17 +96,12 @@ export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsor
               className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-emerald-night/85 border border-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:bg-emerald-brand"
             >
               <ZoomIn className="h-3.5 w-3.5 text-gold-light" aria-hidden="true" />
-              <span className="tabular-nums">
-                {photos.length > 1 ? t('projects.photoCount', { count: photos.length }) : t('projects.viewPhotos')}
-              </span>
+              <span>{t('projects.viewPhotos')}</span>
             </button>
           </div>
         ) : (
           <div className="flex items-center justify-between gap-2 border-b border-emerald-border/70 bg-ivory/60 px-5 py-3.5">
             <StatusBadge status={project.status} />
-            <span className="tabular-nums inline-flex items-center rounded-full bg-emerald-tint px-3 py-1 text-xs font-bold text-emerald-brand">
-              {formatPercentage(progress.clampedPercentage)} {t('projects.completedPct')}
-            </span>
           </div>
         )}
 
@@ -133,7 +121,7 @@ export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsor
                 <PhotoThumb
                   key={`${project.id}-photo-${idx + 1}`}
                   photo={photo}
-                  alt={getLocalizedText(photo.alt, language) || `${name} photo ${idx + 2}`}
+                  alt={getLocalizedText(photo.alt, language) || `${name} — ${t('projects.viewPhotos')}`}
                   onClick={() => onViewPhotos(photos, idx + 1)}
                 />
               ))}
@@ -146,40 +134,6 @@ export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsor
               </div>
             )
           )}
-
-          <div className="flex flex-col gap-3 rounded-xl border border-emerald-border/75 bg-ivory/75 p-3.5">
-            <ProgressBar
-              value={progress.clampedPercentage}
-              label={`${name}: ${formatPercentage(progress.clampedPercentage)}`}
-              heightClassName="h-2.5"
-              fillClassName={
-                project.status === 'completed'
-                  ? 'bg-emerald-brand'
-                  : 'bg-gradient-to-r from-emerald-brand to-gold-brand'
-              }
-            />
-
-            <dl className="grid grid-cols-3 gap-2 text-xs">
-              <div>
-                <dt className="text-muted-slate">{t('projects.estimatedCost')}</dt>
-                <dd className="tabular-nums font-bold text-charcoal-ink mt-0.5">
-                  {formatCurrency(progress.goal, currency)}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-muted-slate">{t('projects.amountRaised')}</dt>
-                <dd className="tabular-nums font-bold text-emerald-brand mt-0.5">
-                  {formatCurrency(progress.raised, currency)}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-muted-slate">{t('projects.remaining')}</dt>
-                <dd className="tabular-nums font-bold text-gold-text mt-0.5">
-                  {formatCurrency(progress.remaining, currency)}
-                </dd>
-              </div>
-            </dl>
-          </div>
         </div>
       </div>
 
@@ -203,7 +157,6 @@ export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsor
                 type: 'project',
                 id: project.id,
                 title: project.name,
-                amount: progress.remaining > 0 ? progress.remaining : progress.goal,
               })
             }
             className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-full bg-emerald-brand px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm transition-colors hover:bg-emerald-deep"

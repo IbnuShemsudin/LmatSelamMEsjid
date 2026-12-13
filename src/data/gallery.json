@@ -17,6 +17,20 @@
       }
     },
     {
+      "id": "design",
+      "name": {
+        "en": "Design",
+        "am": "ዲዛይን (ንድፍ)"
+      }
+    },
+    {
+      "id": "current-status",
+      "name": {
+        "en": "Current Status",
+        "am": "የአሁኑ ሁኔታ"
+      }
+    },
+    {
       "id": "womens-hall",
       "name": {
         "en": "Women's Hall",
@@ -45,613 +59,493 @@
       }
     }
   ],
+
+
+
   "photos": [
     {
+      "id": "design-01",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d1.png",
+      "largeUrl": "/images/mosque/d1.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 1 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 1 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 1).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 1)።"
+      }
+    },
+    {
+      "id": "design-02",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d2.png",
+      "largeUrl": "/images/mosque/d2.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 2 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 2 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 2).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 2)።"
+      }
+    },
+    {
+      "id": "design-03",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d3.png",
+      "largeUrl": "/images/mosque/d3.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 3 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 3 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 3).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 3)።"
+      }
+    },
+    {
+      "id": "design-04",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d4.png",
+      "largeUrl": "/images/mosque/d4.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 4 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 4 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 4).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 4)።"
+      }
+    },
+    {
+      "id": "design-05",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d5.png",
+      "largeUrl": "/images/mosque/d5.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 5 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 5 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 5).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 5)።"
+      }
+    },
+    {
+      "id": "design-06",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d6.png",
+      "largeUrl": "/images/mosque/d6.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 6 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 6 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 6).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 6)።"
+      }
+    },
+    {
+      "id": "design-07",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d7.png",
+      "largeUrl": "/images/mosque/d7.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 7 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 7 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 7).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 7)።"
+      }
+    },
+    {
+      "id": "design-08",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d8.png",
+      "largeUrl": "/images/mosque/d8.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 8 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 8 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 8).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 8)።"
+      }
+    },
+    {
+      "id": "design-09",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d9.png",
+      "largeUrl": "/images/mosque/d9.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 9 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 9 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 9).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 9)።"
+      }
+    },
+    {
+      "id": "design-10",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d10.png",
+      "largeUrl": "/images/mosque/d10.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 10 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 10 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 10).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 10)።"
+      }
+    },
+    {
+      "id": "design-11",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d11.png",
+      "largeUrl": "/images/mosque/d11.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 11 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 11 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 11).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 11)።"
+      }
+    },
+    {
+      "id": "design-12",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d12.png",
+      "largeUrl": "/images/mosque/d12.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 12 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 12 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 12).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 12)።"
+      }
+    },
+    {
+      "id": "design-13",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d13.png",
+      "largeUrl": "/images/mosque/d13.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 13 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 13 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 13).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 13)።"
+      }
+    },
+    {
+      "id": "design-15",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d15.png",
+      "largeUrl": "/images/mosque/d15.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 15 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 15 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 15).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 15)።"
+      }
+    },
+    {
+      "id": "design-16",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d16.png",
+      "largeUrl": "/images/mosque/d16.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 16 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 16 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 16).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 16)።"
+      }
+    },
+    {
+      "id": "design-19",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/d19.png",
+      "largeUrl": "/images/mosque/d19.png",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Mosque architectural design view 19 (Architect's impression)",
+        "am": "የመስጂድ የህንጻ ዲዛይን እይታ 19 (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression — proposed campus mosque design (View 19).",
+        "am": "የአርክቴክት ንድፍ — የታቀደው የካምፓስ መስጂድ ዲዛይን (እይታ 19)።"
+      }
+    },
+    {
+      "id": "design-overview",
+      "albumId": "design",
+      "isDesign": true,
+      "thumbnailUrl": "/images/mosque/image.webp",
+      "largeUrl": "/images/mosque/image.webp",
+      "date": "2026-12-10",
+      "alt": {
+        "en": "Proposed architectural perspective design overview (Architect's impression)",
+        "am": "የታቀደው የመስጂድ ዲዛይን አጠቃላይ እይታ (የአርክቴክት ምስል)"
+      },
+      "caption": {
+        "en": "Architect's impression showing the planned architectural layout.",
+        "am": "የታቀደውን የህንጻ አቀማመጥ የሚያሳይ የአርክቴክት ንድፍ።"
+      }
+    },
+    {
       "id": "photo-01",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/1.jpg",
       "largeUrl": "/images/mosque/1.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (1)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (1)"
-      },
-      "caption": {
-        "en": "Construction progress photo 1.",
-        "am": "የግንባታ ሂደት ፎቶ 1።"
-      }
+      "alt": { "en": "Current site construction status 1", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 1" },
+      "caption": { "en": "Current site construction status — photo 1.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 1።" }
     },
     {
       "id": "photo-02",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/2.jpg",
       "largeUrl": "/images/mosque/2.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (2)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (2)"
-      },
-      "caption": {
-        "en": "Construction progress photo 2.",
-        "am": "የግንባታ ሂደት ፎቶ 2።"
-      }
+      "alt": { "en": "Current site construction status 2", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 2" },
+      "caption": { "en": "Current site construction status — photo 2.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 2።" }
     },
     {
       "id": "photo-03",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/3.jpg",
       "largeUrl": "/images/mosque/3.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (3)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (3)"
-      },
-      "caption": {
-        "en": "Construction progress photo 3.",
-        "am": "የግንባታ ሂደት ፎቶ 3።"
-      }
+      "alt": { "en": "Current site construction status 3", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 3" },
+      "caption": { "en": "Current site construction status — photo 3.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 3።" }
     },
     {
       "id": "photo-04",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/4.jpg",
       "largeUrl": "/images/mosque/4.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (4)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (4)"
-      },
-      "caption": {
-        "en": "Construction progress photo 4.",
-        "am": "የግንባታ ሂደት ፎቶ 4።"
-      }
+      "alt": { "en": "Current site construction status 4", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 4" },
+      "caption": { "en": "Current site construction status — photo 4.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 4።" }
     },
     {
       "id": "photo-05",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/5.jpg",
       "largeUrl": "/images/mosque/5.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (5)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (5)"
-      },
-      "caption": {
-        "en": "Construction progress photo 5.",
-        "am": "የግንባታ ሂደት ፎቶ 5።"
-      }
+      "alt": { "en": "Current site construction status 5", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 5" },
+      "caption": { "en": "Current site construction status — photo 5.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 5።" }
     },
     {
       "id": "photo-06",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/6.jpg",
       "largeUrl": "/images/mosque/6.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (6)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (6)"
-      },
-      "caption": {
-        "en": "Construction progress photo 6.",
-        "am": "የግንባታ ሂደት ፎቶ 6።"
-      }
+      "alt": { "en": "Current site construction status 6", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 6" },
+      "caption": { "en": "Current site construction status — photo 6.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 6።" }
     },
     {
       "id": "photo-07",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/7.jpg",
       "largeUrl": "/images/mosque/7.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (7)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (7)"
-      },
-      "caption": {
-        "en": "Construction progress photo 7.",
-        "am": "የግንባታ ሂደት ፎቶ 7።"
-      }
+      "alt": { "en": "Current site construction status 7", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 7" },
+      "caption": { "en": "Current site construction status — photo 7.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 7።" }
     },
     {
       "id": "photo-08",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/8.jpg",
       "largeUrl": "/images/mosque/8.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (8)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (8)"
-      },
-      "caption": {
-        "en": "Construction progress photo 8.",
-        "am": "የግንባታ ሂደት ፎቶ 8።"
-      }
+      "alt": { "en": "Current site construction status 8", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 8" },
+      "caption": { "en": "Current site construction status — photo 8.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 8።" }
     },
     {
       "id": "photo-09",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "womens-hall"],
       "thumbnailUrl": "/images/mosque/9.jpg",
       "largeUrl": "/images/mosque/9.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (9)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (9)"
-      },
-      "caption": {
-        "en": "Construction progress photo 9.",
-        "am": "የግንባታ ሂደት ፎቶ 9።"
-      }
+      "alt": { "en": "Current site construction status 9", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 9" },
+      "caption": { "en": "Current site construction status — photo 9.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 9።" }
     },
     {
       "id": "photo-10",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "toilets-wudu"],
       "thumbnailUrl": "/images/mosque/10.jpg",
       "largeUrl": "/images/mosque/10.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (10)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (10)"
-      },
-      "caption": {
-        "en": "Construction progress photo 10.",
-        "am": "የግንባታ ሂደት ፎቶ 10።"
-      }
+      "alt": { "en": "Current site construction status 10", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 10" },
+      "caption": { "en": "Current site construction status — photo 10.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 10።" }
     },
     {
       "id": "photo-11",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "toilets-wudu"],
       "thumbnailUrl": "/images/mosque/11.jpg",
       "largeUrl": "/images/mosque/11.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (11)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (11)"
-      },
-      "caption": {
-        "en": "Construction progress photo 11.",
-        "am": "የግንባታ ሂደት ፎቶ 11።"
-      }
-    },
-    {
-      "id": "photo-12",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/12.jpg",
-      "largeUrl": "/images/mosque/12.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (12)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (12)"
-      },
-      "caption": {
-        "en": "Construction progress photo 12.",
-        "am": "የግንባታ ሂደት ፎቶ 12።"
-      }
+      "alt": { "en": "Current site construction status 11", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 11" },
+      "caption": { "en": "Current site construction status — photo 11.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 11።" }
     },
     {
       "id": "photo-13",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "toilets-wudu"],
       "thumbnailUrl": "/images/mosque/13.jpg",
       "largeUrl": "/images/mosque/13.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (13)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (13)"
-      },
-      "caption": {
-        "en": "Construction progress photo 13.",
-        "am": "የግንባታ ሂደት ፎቶ 13።"
-      }
+      "alt": { "en": "Current site construction status 13", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 13" },
+      "caption": { "en": "Current site construction status — photo 13.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 13።" }
     },
     {
       "id": "photo-14",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "foundation"],
       "thumbnailUrl": "/images/mosque/14.jpg",
       "largeUrl": "/images/mosque/14.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (14)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (14)"
-      },
-      "caption": {
-        "en": "Construction progress photo 14.",
-        "am": "የግንባታ ሂደት ፎቶ 14።"
-      }
+      "alt": { "en": "Current site construction status 14", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 14" },
+      "caption": { "en": "Current site construction status — photo 14.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 14።" }
     },
     {
       "id": "photo-15",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "foundation"],
       "thumbnailUrl": "/images/mosque/15.jpg",
       "largeUrl": "/images/mosque/15.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (15)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (15)"
-      },
-      "caption": {
-        "en": "Construction progress photo 15.",
-        "am": "የግንባታ ሂደት ፎቶ 15።"
-      }
+      "alt": { "en": "Current site construction status 15", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 15" },
+      "caption": { "en": "Current site construction status — photo 15.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 15።" }
     },
     {
       "id": "photo-16",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "foundation"],
       "thumbnailUrl": "/images/mosque/16.jpg",
       "largeUrl": "/images/mosque/16.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (16)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (16)"
-      },
-      "caption": {
-        "en": "Construction progress photo 16.",
-        "am": "የግንባታ ሂደት ፎቶ 16።"
-      }
-    },
-    {
-      "id": "photo-17",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/17.jpg",
-      "largeUrl": "/images/mosque/17.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (17)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (17)"
-      },
-      "caption": {
-        "en": "Construction progress photo 17.",
-        "am": "የግንባታ ሂደት ፎቶ 17።"
-      }
+      "alt": { "en": "Current site construction status 16", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 16" },
+      "caption": { "en": "Current site construction status — photo 16.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 16።" }
     },
     {
       "id": "photo-18",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "community"],
       "thumbnailUrl": "/images/mosque/18.jpg",
       "largeUrl": "/images/mosque/18.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (18)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (18)"
-      },
-      "caption": {
-        "en": "Construction progress photo 18.",
-        "am": "የግንባታ ሂደት ፎቶ 18።"
-      }
+      "alt": { "en": "Current site construction status 18", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 18" },
+      "caption": { "en": "Current site construction status — photo 18.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 18።" }
     },
     {
       "id": "photo-19",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "community"],
       "thumbnailUrl": "/images/mosque/19.jpg",
       "largeUrl": "/images/mosque/19.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (19)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (19)"
-      },
-      "caption": {
-        "en": "Construction progress photo 19.",
-        "am": "የግንባታ ሂደት ፎቶ 19።"
-      }
+      "alt": { "en": "Current site construction status 19", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 19" },
+      "caption": { "en": "Current site construction status — photo 19.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 19።" }
     },
     {
       "id": "photo-20",
-      "albumId": "womens-hall",
+      "albumId": "current-status",
+      "albumIds": ["current-status", "community"],
       "thumbnailUrl": "/images/mosque/20.jpg",
       "largeUrl": "/images/mosque/20.jpg",
       "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (20)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (20)"
-      },
-      "caption": {
-        "en": "Construction progress photo 20.",
-        "am": "የግንባታ ሂደት ፎቶ 20።"
-      }
-    },
-    {
-      "id": "photo-21",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/21.jpg",
-      "largeUrl": "/images/mosque/21.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (21)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (21)"
-      },
-      "caption": {
-        "en": "Construction progress photo 21.",
-        "am": "የግንባታ ሂደት ፎቶ 21።"
-      }
-    },
-    {
-      "id": "photo-22",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/22.jpg",
-      "largeUrl": "/images/mosque/22.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (22)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (22)"
-      },
-      "caption": {
-        "en": "Construction progress photo 22.",
-        "am": "የግንባታ ሂደት ፎቶ 22።"
-      }
-    },
-    {
-      "id": "photo-23",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/23.jpg",
-      "largeUrl": "/images/mosque/23.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (23)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (23)"
-      },
-      "caption": {
-        "en": "Construction progress photo 23.",
-        "am": "የግንባታ ሂደት ፎቶ 23።"
-      }
-    },
-    {
-      "id": "photo-24",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/24.jpg",
-      "largeUrl": "/images/mosque/24.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (24)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (24)"
-      },
-      "caption": {
-        "en": "Construction progress photo 24.",
-        "am": "የግንባታ ሂደት ፎቶ 24።"
-      }
-    },
-    {
-      "id": "photo-25",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/25.jpg",
-      "largeUrl": "/images/mosque/25.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (25)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (25)"
-      },
-      "caption": {
-        "en": "Construction progress photo 25.",
-        "am": "የግንባታ ሂደት ፎቶ 25።"
-      }
-    },
-    {
-      "id": "photo-26",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/26.jpg",
-      "largeUrl": "/images/mosque/26.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (26)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (26)"
-      },
-      "caption": {
-        "en": "Construction progress photo 26.",
-        "am": "የግንባታ ሂደት ፎቶ 26።"
-      }
-    },
-    {
-      "id": "photo-27",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/27.jpg",
-      "largeUrl": "/images/mosque/27.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (27)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (27)"
-      },
-      "caption": {
-        "en": "Construction progress photo 27.",
-        "am": "የግንባታ ሂደት ፎቶ 27።"
-      }
-    },
-    {
-      "id": "photo-28",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/28.jpg",
-      "largeUrl": "/images/mosque/28.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (28)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (28)"
-      },
-      "caption": {
-        "en": "Construction progress photo 28.",
-        "am": "የግንባታ ሂደት ፎቶ 28።"
-      }
-    },
-    {
-      "id": "photo-29",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/29.jpg",
-      "largeUrl": "/images/mosque/29.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (29)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (29)"
-      },
-      "caption": {
-        "en": "Construction progress photo 29.",
-        "am": "የግንባታ ሂደት ፎቶ 29።"
-      }
-    },
-    {
-      "id": "photo-30",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/30.jpg",
-      "largeUrl": "/images/mosque/30.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (30)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (30)"
-      },
-      "caption": {
-        "en": "Construction progress photo 30.",
-        "am": "የግንባታ ሂደት ፎቶ 30።"
-      }
-    },
-    {
-      "id": "photo-31",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/31.jpg",
-      "largeUrl": "/images/mosque/31.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (31)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (31)"
-      },
-      "caption": {
-        "en": "Construction progress photo 31.",
-        "am": "የግንባታ ሂደት ፎቶ 31።"
-      }
-    },
-    {
-      "id": "photo-32",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/32.jpg",
-      "largeUrl": "/images/mosque/32.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (32)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (32)"
-      },
-      "caption": {
-        "en": "Construction progress photo 32.",
-        "am": "የግንባታ ሂደት ፎቶ 32።"
-      }
-    },
-    {
-      "id": "photo-33",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/33.jpg",
-      "largeUrl": "/images/mosque/33.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (33)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (33)"
-      },
-      "caption": {
-        "en": "Construction progress photo 33.",
-        "am": "የግንባታ ሂደት ፎቶ 33።"
-      }
-    },
-    {
-      "id": "photo-34",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/34.jpg",
-      "largeUrl": "/images/mosque/34.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (34)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (34)"
-      },
-      "caption": {
-        "en": "Construction progress photo 34.",
-        "am": "የግንባታ ሂደት ፎቶ 34።"
-      }
-    },
-    {
-      "id": "photo-35",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/35.jpg",
-      "largeUrl": "/images/mosque/35.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (35)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (35)"
-      },
-      "caption": {
-        "en": "Construction progress photo 35.",
-        "am": "የግንባታ ሂደት ፎቶ 35።"
-      }
-    },
-    {
-      "id": "photo-36",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/36.jpg",
-      "largeUrl": "/images/mosque/36.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (36)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (36)"
-      },
-      "caption": {
-        "en": "Construction progress photo 36.",
-        "am": "የግንባታ ሂደት ፎቶ 36።"
-      }
-    },
-    {
-      "id": "photo-37",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/37.jpg",
-      "largeUrl": "/images/mosque/37.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (37)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (37)"
-      },
-      "caption": {
-        "en": "Construction progress photo 37.",
-        "am": "የግንባታ ሂደት ፎቶ 37።"
-      }
-    },
-    {
-      "id": "photo-38",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/38.jpg",
-      "largeUrl": "/images/mosque/38.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (38)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (38)"
-      },
-      "caption": {
-        "en": "Construction progress photo 38.",
-        "am": "የግንባታ ሂደት ፎቶ 38።"
-      }
-    },
-    {
-      "id": "photo-39",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/39.jpg",
-      "largeUrl": "/images/mosque/39.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (39)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (39)"
-      },
-      "caption": {
-        "en": "Construction progress photo 39.",
-        "am": "የግንባታ ሂደት ፎቶ 39።"
-      }
-    },
-    {
-      "id": "photo-40",
-      "albumId": "womens-hall",
-      "thumbnailUrl": "/images/mosque/40.jpg",
-      "largeUrl": "/images/mosque/40.jpg",
-      "date": "2026-12-10",
-      "alt": {
-        "en": "Women's prayer hall construction (40)",
-        "am": "የሴቶች የሰላት አዳራሽ ግንባታ (40)"
-      },
-      "caption": {
-        "en": "Construction progress photo 40.",
-        "am": "የግንባታ ሂደት ፎቶ 40።"
-      }
+      "alt": { "en": "Current site construction status 20", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 20" },
+      "caption": { "en": "Current site construction status — photo 20.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 20።" }
     }
   ],
   "videos": [
     {
+      "id": "video-sheh-muhe",
+      "videoUrl": "/videos/ShehMuhe.MOV",
+      "thumbnailUrl": "/images/mosque/1.jpg",
+      "albumId": "community",
+      "albumIds": ["current-status", "community"],
+      "date": "2026-12-13",
+      "title": {
+        "en": "Sheh Muhe — Mosque Construction Campaign Message",
+        "am": "ሼህ ሙሄ — የመስጂድ ግንባታ ዘመቻ መልዕክት"
+      }
+    },
+    {
+      "id": "video-imran",
+      "videoUrl": "/videos/imran.MOV",
+      "thumbnailUrl": "/images/mosque/2.jpg",
+      "albumId": "community",
+      "albumIds": ["current-status", "community"],
+      "date": "2026-12-13",
+      "title": {
+        "en": "Imran — Mosque Construction Campaign Message",
+        "am": "ኢምራን — የመስጂድ ግንባታ ዘመቻ መልዕክት"
+      }
+    },
+    {
       "id": "tiktok-01",
       "tiktokUrl": "https://www.tiktok.com/@amumsjm/video/7715415549274115350",
       "albumId": "community",
+      "albumIds": ["current-status", "community"],
       "date": "2026-12-10",
       "title": {
         "en": "AMU MSJ Mosque Campaign Update",

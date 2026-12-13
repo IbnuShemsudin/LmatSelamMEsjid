@@ -82,7 +82,8 @@
     "completedCount": "የተጠናቀቁ",
     "rollupCost": "ጠቅላላ የፕሮጀክት ግምት",
     "rollupRaised": "ለስራዎች የተሰበሰበ",
-    "rollupRemaining": "የሚቀረው ወጪ"
+    "rollupRemaining": "የሚቀረው ወጪ",
+    "viewDesignStatus": "ዲዛይን እና የአሁኑ ሁኔታ"
   },
   "status": {
     "eyebrow": "የአሁኑ የግንባታ ሁኔታ",
@@ -115,11 +116,17 @@
     "albumTabsLabel": "ጋለሪውን በአልበም ይለዩ",
     "photosCountLabel": "ፎቶዎች",
     "videosCountLabel": "ቪዲዮዎች",
-    "videosHeading": "የግንባታ ሂደት ቪዲዮዎች",
+    "photosHeading": "የዲዛይን እና የግንባታ ፎቶዎች",
+    "photosSubtitle": "የታቀደውን የህንጻ ዲዛይን እና ትክክለኛ የግንባታ ቦታ ፎቶዎችን በምድብ ይመልከቱ።",
+    "videosHeading": "የግንባታ እና የዘመቻ ቪዲዮዎች",
+    "videosSubtitle": "የካምፓሱን መስጂድ ግንባታ ዘመቻ ወቅታዊ ቪዲዮዎችን ይመልከቱ።",
     "openLightboxHint": "ሙሉ ፎቶ ይመልከቱ",
+    "architectImpressionBadge": "የአርክቴክት ንድፍ ምስል",
     "watchOnTikTok": "በTikTok ይመልከቱ",
     "tiktokSourceLabel": "የTikTok ቪዲዮ",
     "tiktokFallbackNote": "ቪዲዮው በስልክዎ ላይ ካልተከፈተ በቀጥታ በTikTok ይክፈቱ።",
+    "openVideoFile": "ቪዲዮውን በቀጥታ ክፈት / አውርድ",
+    "videoPlaybackFallback": "ይህ ብራውዘር ቪዲዮውን በቀጥታ ማጫወት አልቻለም።",
     "featuredVideoEyebrow": "ተለይቶ የቀረበ ቪዲዮ",
     "featuredVideoFallback": "የግንባታ ቦታ ቅኝት፡ የተጠናቀቀውና የቀረው",
     "videoItemFallback": "የግንባታ ሂደት ቪዲዮ",

@@ -53,6 +53,13 @@ function PhotoCard({ photo, albumName, onOpen }) {
           </div>
         )}
 
+        {/* Top-left Architect's impression tag for Design renders */}
+        {photo.isDesign && (
+          <span className="absolute left-3 top-3 inline-flex items-center rounded-full border border-gold-light/60 bg-gold-brand px-2.5 py-0.5 text-[11px] font-bold text-emerald-night shadow-sm">
+            {t('gallery.architectImpressionBadge')}
+          </span>
+        )}
+
         {/* Top-right expand cue on hover/focus */}
         <span
           aria-hidden="true"
@@ -94,14 +101,18 @@ export function PhotoGrid({ photos = [], albumMap = {}, onOpenLightbox }) {
 
   return (
     <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {photos.map((photo, index) => (
-        <PhotoCard
-          key={photo.id || `photo-${index}`}
-          photo={photo}
-          albumName={albumMap[photo.albumId] || ''}
-          onOpen={() => onOpenLightbox(index)}
-        />
-      ))}
+      {photos.map((photo, index) => {
+        const primaryAlbumId =
+          photo.albumId || (Array.isArray(photo.albumIds) ? photo.albumIds[0] : '');
+        return (
+          <PhotoCard
+            key={photo.id || `photo-${index}`}
+            photo={photo}
+            albumName={albumMap[primaryAlbumId] || ''}
+            onOpen={() => onOpenLightbox(index)}
+          />
+        );
+      })}
     </div>
   );
 }
