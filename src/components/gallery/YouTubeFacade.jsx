@@ -2,6 +2,17 @@ import React, { useState } from 'react';
 import { Play, VideoOff } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 
+export function extractYouTubeId(input) {
+  if (!input) return '';
+  const trimmed = String(input).trim();
+  if (!trimmed) return '';
+  const urlMatch = trimmed.match(
+    /(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?.*?v=|embed\/|shorts\/|live\/))([A-Za-z0-9_-]{11})/
+  );
+  if (urlMatch) return urlMatch[1];
+  return trimmed;
+}
+
 export function YouTubeFacade({
   videoId,
   title = 'Construction video walkthrough',
@@ -14,9 +25,9 @@ export function YouTubeFacade({
   const [activated, setActivated] = useState(false);
   const [thumbFailed, setThumbFailed] = useState(false);
 
-  if (!videoId) return null;
+  const cleanId = extractYouTubeId(videoId);
+  if (!cleanId) return null;
 
-  const cleanId = String(videoId).trim();
   const thumbnailUrl = `https://i.ytimg.com/vi/${encodeURIComponent(cleanId)}/hqdefault.jpg`;
   const embedUrl = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(cleanId)}?rel=0`;
 

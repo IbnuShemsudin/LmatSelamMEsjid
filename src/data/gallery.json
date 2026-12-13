@@ -542,8 +542,20 @@
       }
     },
     {
-      "id": "tiktok-01",
-      "tiktokUrl": "https://www.tiktok.com/@amumsjm/video/7715415549274115350",
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/X1E9mjRemdo?si=u2kAaq9vpZoHyVL-",
+      "albumId": "community",
+      "albumIds": ["current-status", "community"],
+      "date": "2026-12-10",
+      "title": {
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
+      }
+    },
+
+    {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/mmCbBUStiRc?si=tid-UgA127HE_w7s",
       "albumId": "community",
       "albumIds": ["current-status", "community"],
       "date": "2026-12-10",
@@ -552,5 +564,6 @@
         "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
       }
     }
+
   ]
 }
