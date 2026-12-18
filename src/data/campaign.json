@@ -1,8 +1,8 @@
 {
   "affiliation": "AMU MSJ Main Campus",
   "mosqueName": {
-    "en": "[Lmat Selam Mesjid]",
-    "am": "[ልማት ሰላም መስጂድ]"
+    "en": "Lmat Selam Mesjid",
+    "am": "ልማት ሰላም መስጂድ"
   },
   "location": {
     "en": "AMU Main Campus, Ethiopia",
@@ -40,8 +40,8 @@
   "goal": 4500000,
   "raised": 200000,
   "currency": "ETB",
-  "launchDate": "[DATE]",
-  "lastUpdated": "[DATE]",
+  "launchDate": "",
+  "lastUpdated": "2026-12-18",
   "heroImage": "/images/mosque/hero.png",
   "heroVideo": {
     "mp4": "/videos/ShehMuhe.MOV",

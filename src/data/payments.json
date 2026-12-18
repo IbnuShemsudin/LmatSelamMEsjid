@@ -12,7 +12,7 @@
         "am": "አርባ ምንጭ ሙስሊም ተማሪዎች ማህበር (AMUMSA)"
       },
       "accountNumber": "1000575822634",
-      "logo": "/images/payments/cbe.png",
+      "logo": "",
       "qrCode": "",
       "instructions": {
         "en": "Transfer via CBE Mobile Banking, CBE Birr, or any CBE branch and keep your reference number.",
@@ -33,7 +33,7 @@
         "am": "አርባ ምንጭ ሙስሊም ተማሪዎች ማህበር (AMUMSA)"
       },
       "accountNumber": "0963764285",
-      "logo": "/images/payments/telebirr.png",
+      "logo": "",
       "qrCode": "",
       "instructions": {
         "en": "Send directly from your Telebirr app or *127# and save the SMS confirmation ID.",
@@ -50,11 +50,11 @@
       },
       "shortCode": "CBEB",
       "accountHolder": {
-        "en": "[OFFICIAL ACCOUNT HOLDER NAME]",
-        "am": "[ኦፊሴላዊ የአካውንት ባለቤት ስም]"
+        "en": "",
+        "am": ""
       },
       "accountNumber": "",
-      "logo": "/images/payments/cbe-birr.png",
+      "logo": "",
       "qrCode": "",
       "instructions": {
         "en": "Transfer through CBE Birr and share your transaction receipt with the committee.",

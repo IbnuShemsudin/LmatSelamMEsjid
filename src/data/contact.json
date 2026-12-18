@@ -1,15 +1,15 @@
 {
   "mosqueName": {
-    "en": "[Lmat Selam Mesjid]",
-    "am": "[የመስጂዱ ኦፊሴላዊ ስም]"
+    "en": "Lmat Selam Mesjid",
+    "am": "ልማት ሰላም መስጂድ"
   },
   "address": {
-    "en": "[Arba Minch University, Ethiopia]",
-    "am": "[የአርባ ምንጭ ዩኒቨርሲቲ፣ ኢትዮጵያ]"
+    "en": "Arba Minch University, Ethiopia",
+    "am": "የአርባ ምንጭ ዩኒቨርሲቲ፣ ኢትዮጵያ"
   },
   "cityRegion": {
-    "en": "[Arba Minch, Southern Ethiopia]",
-    "am": "[አርባ ምንጭ፣ ደቡብ ኢትዮጵያ]"
+    "en": "Arba Minch, Southern Ethiopia",
+    "am": "አርባ ምንጭ፣ ደቡብ ኢትዮጵያ"
   },
   "phone": "+251965652077",
   "whatsapp": "+251965652077",

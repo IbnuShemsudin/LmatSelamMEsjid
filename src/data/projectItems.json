@@ -13,8 +13,8 @@
       },
       "estimatedCost": 1400000,
       "amountRaised": 420000,
-      "status": "in_progress",
-      "lastUpdated": "[DATE]",
+      "status": "not_started",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/1.jpg",
@@ -47,15 +47,15 @@
       "estimatedCost": 520000,
       "amountRaised": 210000,
       "status": "in_progress",
-      "lastUpdated": "[DATE]",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
-          "thumbnailUrl": "/images/mosque/2.jpg",
-          "largeUrl": "/images/mosque/2.jpg",
+          "thumbnailUrl": "/images/mosque/Toilet1.jpg",
+          "largeUrl": "/images/mosque/Toilet1.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Men's Toilets — site photo",
-            "am": "የወንዶች መጸዳጃ ቤቶች — የቦታ ፎቶ"
+            "en": "Men's Toilets — toilet construction photo",
+            "am": "የወንዶች መጸዳጃ ቤቶች — የግንባታ ፎቶ"
           },
           "caption": {
             "en": "Men's Toilets: current site condition.",
@@ -76,16 +76,16 @@
       },
       "estimatedCost": 480000,
       "amountRaised": 95000,
-      "status": "not_started",
-      "lastUpdated": "[DATE]",
+      "status": "in_progress",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
-          "thumbnailUrl": "/images/mosque/3.jpg",
-          "largeUrl": "/images/mosque/3.jpg",
+          "thumbnailUrl": "/images/mosque/toilet6.jpg",
+          "largeUrl": "/images/mosque/toilet6.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Women's Toilets — site photo",
-            "am": "የሴቶች መጸዳጃ ቤቶች — የቦታ ፎቶ"
+            "en": "Women's Toilets — toilet construction photo",
+            "am": "የሴቶች መጸዳጃ ቤቶች — የግንባታ ፎቶ"
           },
           "caption": {
             "en": "Women's Toilets: current site condition.",
@@ -106,8 +106,8 @@
       },
       "estimatedCost": 450000,
       "amountRaised": 270000,
-      "status": "in_progress",
-      "lastUpdated": "[DATE]",
+      "status": "not_started",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/4.jpg",
@@ -137,7 +137,7 @@
       "estimatedCost": 650000,
       "amountRaised": 195000,
       "status": "not_started",
-      "lastUpdated": "[DATE]",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/5.jpg",
@@ -167,7 +167,7 @@
       "estimatedCost": 350000,
       "amountRaised": 140000,
       "status": "not_started",
-      "lastUpdated": "[DATE]",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/6.jpg",
@@ -197,7 +197,7 @@
       "estimatedCost": 250000,
       "amountRaised": 100000,
       "status": "not_started",
-      "lastUpdated": "[DATE]",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/7.jpg",
@@ -226,8 +226,8 @@
       },
       "estimatedCost": 240000,
       "amountRaised": 105000,
-      "status": "in_progress",
-      "lastUpdated": "[DATE]",
+      "status": "not_started",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/8.jpg",
@@ -258,7 +258,7 @@
       "estimatedCost": 160000,
       "amountRaised": 40000,
       "status": "not_started",
-      "lastUpdated": "[DATE]",
+      "lastUpdated": "2026-12-18",
       "photos": [
         {
           "thumbnailUrl": "/images/mosque/9.jpg",
