@@ -70,8 +70,15 @@ export function Gallery({ galleryData }) {
   }, [albums, allPhotos]);
 
   const filteredPhotos = useMemo(() => {
-    if (activeAlbum === 'all') return allPhotos;
-    return allPhotos.filter((p) => getItemAlbums(p).has(activeAlbum));
+    const filtered = activeAlbum === 'all'
+      ? allPhotos
+      : allPhotos.filter((p) => getItemAlbums(p).has(activeAlbum));
+
+    return [...filtered].sort((a, b) => {
+      const aName = (a.thumbnailUrl || a.largeUrl || a.id || '').split('/').pop();
+      const bName = (b.thumbnailUrl || b.largeUrl || b.id || '').split('/').pop();
+      return aName.localeCompare(bName, undefined, { numeric: true, sensitivity: 'base' });
+    });
   }, [allPhotos, activeAlbum]);
 
   const visiblePhotos = filteredPhotos.slice(0, visibleLimit);

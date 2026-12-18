@@ -37,8 +37,8 @@
   },
 
   "isSampleData": true,
-  "goal": 1000000,
-  "raised": 0,
+  "goal": 4500000,
+  "raised": 200000,
   "currency": "ETB",
   "launchDate": "[DATE]",
   "lastUpdated": "[DATE]",

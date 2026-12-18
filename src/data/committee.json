@@ -13,10 +13,59 @@
       "phone": "+251912310654"
     },
     {
-      "name": "Kenenisa Bedasa",
+      "name": "Er. Geremew",
       "image": "",
-      "role": "Amir",
+      "role": "Committee Member",
+      "phone": "+251912345678"
+    },
+    {
+      "name": "Abdullahi",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345679"
+    },
+    {
+      "name": "Muktar",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345680"
+    },
+    {
+      "name": "Emran",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345681"
+    },
+    {
+      "name": "Fuad Abas",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345682"
+    },
+    {
+      "name": "Kenenisa Meiso",
+      "image": "",
+      "role": "Committee Member",
       "phone": "+251912232988"
+    },
+    {
+      "name": "Shemse",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345678"
+    },
+    {
+      "name": "Ousman",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345679"
+    },
+    {
+      "name": "Nayad",
+      "image": "",
+      "role": "Committee Member",
+      "phone": "+251912345680"
     }
+
   ]
 }
