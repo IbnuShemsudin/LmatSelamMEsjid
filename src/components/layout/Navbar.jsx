@@ -66,11 +66,10 @@ export function Navbar({ campaign, contact, navItems }) {
       </a>
 
       <header
-        className={`sticky top-0 z-40 border-b transition-all duration-300 ${
-          scrolled
-            ? 'border-gold-brand/35 bg-emerald-forest/95 shadow-elevated backdrop-blur-md'
-            : 'border-gold-brand/25 bg-emerald-brand/95 shadow-sm backdrop-blur-sm'
-        } text-white`}
+        className={`sticky top-0 z-40 border-b transition-all duration-300 ${scrolled
+          ? 'border-gold-brand/35 bg-emerald-forest/95 shadow-elevated backdrop-blur-md'
+          : 'border-gold-brand/25 bg-emerald-brand/95 shadow-sm backdrop-blur-sm'
+          } text-white`}
       >
         {/* Subtle gold architectural hairline */}
         <div
@@ -120,11 +119,10 @@ export function Navbar({ campaign, contact, navItems }) {
                   key={item.id}
                   href={`#${item.id}`}
                   onClick={() => setActiveId(item.id)}
-                  className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200 whitespace-nowrap ${
-                    isActive
-                      ? 'bg-emerald-brand text-gold-light ring-1 ring-gold-brand/45 shadow-sm'
-                      : 'text-emerald-tint/95 hover:bg-white/10 hover:text-white'
-                  }`}
+                  className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200 whitespace-nowrap ${isActive
+                    ? 'bg-emerald-brand text-gold-light ring-1 ring-gold-brand/45 shadow-sm'
+                    : 'text-emerald-tint/95 hover:bg-white/10 hover:text-white'
+                    }`}
                 >
                   {item.label}
                 </a>
