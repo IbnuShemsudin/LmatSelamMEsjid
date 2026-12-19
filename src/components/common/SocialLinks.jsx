@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Instagram, Send, Youtube } from 'lucide-react';
+import { ArrowUpRight, Facebook, Instagram, Send, Youtube } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { isPlaceholderValue } from '../../utils/isSectionEmpty';
 
@@ -49,8 +49,15 @@ export function getSocialItems(socialLinks, t) {
       id: 'instagram',
       raw: socialLinks.instagram,
       label: t('contact.instagramLabel'),
-      buildUrl: (h) => `https://www.instagram.com/${h}`,
+      buildUrl: (h) => `https://instagram.com/${h}`,
       Icon: Instagram,
+    },
+    {
+      id: 'facebook',
+      raw: socialLinks.facebook,
+      label: t('contact.facebookLabel'),
+      buildUrl: (h) => `https://facebook.com/@${h}`,
+      Icon: Facebook,
     },
     {
       id: 'telegramChannel',
@@ -63,7 +70,7 @@ export function getSocialItems(socialLinks, t) {
       id: 'youtube',
       raw: socialLinks.youtube,
       label: t('contact.youtubeLabel'),
-      buildUrl: (h) => `https://www.youtube.com/@${h}`,
+      buildUrl: (h) => `https://youtube.com/@${h}`,
       Icon: Youtube,
     },
   ];

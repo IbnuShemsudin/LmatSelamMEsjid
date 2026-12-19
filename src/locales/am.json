@@ -88,6 +88,7 @@
     "rollupRaised": "ለስራዎች የተሰበሰበ",
     "rollupRemaining": "የሚቀረው ወጪ",
     "estimateSourceNote": "በባለሙያ መሐንዲሶች የተዘጋጀ የወጪ ግምት (5 ክፍሎች፣ በብር)። ዋጋው በገበያ ሁኔታ ሊለዋወጥ ይችላል።",
+    "proposalsLabel": "ሙሉ ፕሮፖዛል (PDF)",
     "viewDesignStatus": "ዲዛይን እና የአሁኑ ሁኔታ"
   },
   "status": {
@@ -252,6 +253,7 @@
     "followHeading": "ኦፊሴላዊ ማህበራዊ ገጾቻችንን ይከተሉ",
     "tiktokLabel": "TikTok",
     "instagramLabel": "Instagram",
+    "facebookLabel": "Facebook",
     "telegramChannelLabel": "የTelegram ቻናል",
     "youtubeLabel": "YouTube",
     "mapPreviewTitle": "የካምፓስ መስጂድ መገኛ",

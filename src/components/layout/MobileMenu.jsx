@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from 'react';
-import { HeartHandshake, X } from 'lucide-react';
+import { Facebook, HeartHandshake, MessageCircle, X } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { LanguageToggle } from './LanguageToggle';
 
-export function MobileMenu({ isOpen, onClose, navItems, activeId, brandTitle, institution }) {
+export function MobileMenu({ isOpen, onClose, navItems, activeId, brandTitle, institution, facebookUrl, whatsappUrl }) {
   const { t } = useLanguage();
   const closeBtnRef = useRef(null);
   const previousFocusRef = useRef(null);
@@ -104,6 +104,34 @@ export function MobileMenu({ isOpen, onClose, navItems, activeId, brandTitle, in
         </nav>
 
         <div className="border-t border-emerald-secondary/70 p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] flex flex-col gap-3 bg-emerald-night/45">
+          {(facebookUrl || whatsappUrl) && (
+            <div className="flex items-center gap-2">
+              {facebookUrl && (
+                <a
+                  href={facebookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={onClose}
+                  className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-full border border-gold-brand/40 bg-emerald-brand/50 px-3 py-2 text-xs font-semibold text-gold-light hover:bg-gold-brand hover:text-emerald-forest"
+                >
+                  <Facebook className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{t('contact.facebookLabel')}</span>
+                </a>
+              )}
+              {whatsappUrl && (
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={onClose}
+                  className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-full border border-gold-brand/40 bg-emerald-brand/50 px-3 py-2 text-xs font-semibold text-gold-light hover:bg-gold-brand hover:text-emerald-forest"
+                >
+                  <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>{t('contact.whatsappLabel')}</span>
+                </a>
+              )}
+            </div>
+          )}
           <LanguageToggle className="w-full justify-center" />
           <a
             href="#donate"

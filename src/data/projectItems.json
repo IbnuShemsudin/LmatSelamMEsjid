@@ -4,6 +4,32 @@
   "totalMaterialsCost": 7489500,
   "totalLaborCost": 1697000,
   "totalEstimatedCost": 9186500,
+  "proposals": [
+    {
+      "id": "proposal-amharic",
+      "label": {
+        "en": "Amharic (አማርኛ)",
+        "am": "አማርኛ"
+      },
+      "url": "/proposals/Limat_Selam_Mesjid_-_Amharic1.pdf"
+    },
+    {
+      "id": "proposal-oromo",
+      "label": {
+        "en": "Afaan Oromoo",
+        "am": "አፋን ኦሮሞ"
+      },
+      "url": "/proposals/Limat_Selam_Mesjid_-_Afaan_Oromoo%200.pdf"
+    },
+    {
+      "id": "proposal-arabic",
+      "label": {
+        "en": "Arabic (العربية)",
+        "am": "ዓረብኛ (العربية)"
+      },
+      "url": "/proposals/Limat_Selam_Mesjid_-_Arabic%20%E1%89%80.pdf"
+    }
+  ],
   "items": [
     {
       "id": "womens-prayer-hall",

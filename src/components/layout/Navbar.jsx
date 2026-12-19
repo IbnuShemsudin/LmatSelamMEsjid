@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { HeartHandshake, Menu } from 'lucide-react';
+import { Facebook, HeartHandshake, Menu, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
-import { getLocalizedText } from '../../utils/isSectionEmpty';
+import { getLocalizedText, isPlaceholderValue } from '../../utils/isSectionEmpty';
 import { LanguageToggle } from './LanguageToggle';
 import { MobileMenu } from './MobileMenu';
 
-export function Navbar({ campaign, navItems }) {
+export function Navbar({ campaign, contact, navItems }) {
   const { language, t } = useLanguage();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -14,6 +14,15 @@ export function Navbar({ campaign, navItems }) {
   const officialMosqueName = getLocalizedText(campaign.mosqueName, language);
   const institution = campaign.affiliation || t('meta.institution');
   const displayName = officialMosqueName || institution;
+  const facebookUrl = !isPlaceholderValue(contact?.socialLinks?.facebook)
+    ? contact.socialLinks.facebook
+    : '';
+  const whatsappRaw = !isPlaceholderValue(contact?.whatsapp) ? contact.whatsapp : '';
+  const whatsappUrl = whatsappRaw
+    ? whatsappRaw.startsWith('http')
+      ? whatsappRaw
+      : `https://wa.me/${whatsappRaw.replace(/[^\d]/g, '')}`
+    : '';
 
   useEffect(() => {
     const onScroll = () => {
@@ -124,6 +133,32 @@ export function Navbar({ campaign, navItems }) {
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+            {facebookUrl && (
+              <a
+                href={facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('contact.facebookLabel')}
+                title={t('contact.facebookLabel')}
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-gold-light transition-colors hover:bg-gold-brand hover:text-emerald-forest focus-visible:ring-2 focus-visible:ring-gold-light"
+              >
+                <Facebook className="h-4 w-4" aria-hidden="true" />
+              </a>
+            )}
+
+            {whatsappUrl && (
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('contact.whatsappLabel')}
+                title={t('contact.whatsappLabel')}
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-gold-light transition-colors hover:bg-gold-brand hover:text-emerald-forest focus-visible:ring-2 focus-visible:ring-gold-light"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              </a>
+            )}
+
             <div className="hidden sm:block">
               <LanguageToggle />
             </div>
@@ -157,6 +192,8 @@ export function Navbar({ campaign, navItems }) {
         activeId={activeId}
         brandTitle={displayName}
         institution={institution}
+        facebookUrl={facebookUrl}
+        whatsappUrl={whatsappUrl}
       />
     </>
   );

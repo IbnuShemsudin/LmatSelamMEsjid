@@ -87,6 +87,7 @@
     "rollupRaised": "Funded Toward Items",
     "rollupRemaining": "Remaining Needed",
     "estimateSourceNote": "Official BoQ cost estimate (5 components, in ETB). Prices may vary with market conditions.",
+    "proposalsLabel": "Full Proposal (PDF)",
     "viewDesignStatus": "Design & Current Status"
   },
   "status": {
@@ -251,6 +252,7 @@
     "followHeading": "Follow Our Official Channels",
     "tiktokLabel": "TikTok",
     "instagramLabel": "Instagram",
+    "facebookLabel": "Facebook",
     "telegramChannelLabel": "Telegram Channel",
     "youtubeLabel": "YouTube",
     "mapPreviewTitle": "Campus Mosque Location",

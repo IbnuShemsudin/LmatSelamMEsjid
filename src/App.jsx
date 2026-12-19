@@ -125,7 +125,7 @@ function AppShell() {
 
   return (
     <div className="flex min-h-screen flex-col bg-ivory text-charcoal-ink">
-      <Navbar campaign={campaign} navItems={navItems} />
+      <Navbar campaign={campaign} contact={contact} navItems={navItems} />
 
       <main id="main-content" className="flex-1">
         {visibility.hero && <Hero campaign={campaign} settings={settings} galleryData={gallery} />}

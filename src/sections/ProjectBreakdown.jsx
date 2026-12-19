@@ -1,18 +1,25 @@
 import React, { useMemo, useState } from 'react';
+import { Download, FileText } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 import { formatCurrency } from '../utils/formatCurrency';
+import { getLocalizedText } from '../utils/isSectionEmpty';
 import { GeometricPattern } from '../components/common/GeometricPattern';
 import { SectionTitle } from '../components/common/SectionTitle';
 import { ProjectCard } from '../components/projects/ProjectCard';
 import { Lightbox } from '../components/gallery/Lightbox';
 
 export function ProjectBreakdown({ projectItems, currency = 'ETB', onSelectIntent }) {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
   const [statusFilter, setStatusFilter] = useState('all');
   const [lightboxState, setLightboxState] = useState({ open: false, photos: [], index: 0 });
 
   const items = useMemo(
     () => (Array.isArray(projectItems?.items) ? projectItems.items : []),
+    [projectItems]
+  );
+
+  const proposals = useMemo(
+    () => (Array.isArray(projectItems?.proposals) ? projectItems.proposals : []),
     [projectItems]
   );
 
@@ -107,6 +114,28 @@ export function ProjectBreakdown({ projectItems, currency = 'ETB', onSelectInten
           </div>
         )}
 
+        {/* Full Proposal PDF Downloads */}
+        {proposals.length > 0 && (
+          <div className="mt-4 flex flex-wrap items-center gap-2.5 rounded-2xl border border-emerald-border bg-white p-4 sm:px-6 shadow-sm">
+            <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-charcoal-ink mr-1">
+              <FileText className="h-4 w-4 shrink-0 text-emerald-brand" aria-hidden="true" />
+              <span>{t('projects.proposalsLabel')}:</span>
+            </span>
+            {proposals.map((doc) => (
+              <a
+                key={doc.id || doc.url}
+                href={doc.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-emerald-border bg-emerald-tint/70 px-4 py-2 text-xs sm:text-sm font-semibold text-emerald-brand transition-colors hover:bg-emerald-brand hover:text-white"
+              >
+                <span>{getLocalizedText(doc.label, language)}</span>
+                <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              </a>
+            ))}
+          </div>
+        )}
+
         {/* Status filter pills */}
         {filterOptions.length > 2 && (
           <div className="mt-8 flex flex-wrap items-center gap-2">
@@ -123,11 +152,10 @@ export function ProjectBreakdown({ projectItems, currency = 'ETB', onSelectInten
                     type="button"
                     aria-pressed={isActive}
                     onClick={() => setStatusFilter(opt.key)}
-                    className={`inline-flex min-h-[42px] items-center rounded-full border px-4 py-2 text-xs sm:text-sm font-semibold transition-colors ${
-                      isActive
-                        ? 'border-emerald-brand bg-emerald-brand text-white shadow-sm'
-                        : 'border-emerald-border bg-white text-charcoal-ink hover:bg-emerald-tint'
-                    }`}
+                    className={`inline-flex min-h-[42px] items-center rounded-full border px-4 py-2 text-xs sm:text-sm font-semibold transition-colors ${isActive
+                      ? 'border-emerald-brand bg-emerald-brand text-white shadow-sm'
+                      : 'border-emerald-border bg-white text-charcoal-ink hover:bg-emerald-tint'
+                      }`}
                   >
                     <span>{opt.label}</span>
                   </button>
