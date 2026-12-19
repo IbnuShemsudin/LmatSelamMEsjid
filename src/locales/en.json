@@ -43,6 +43,17 @@
     "pauseBgVideo": "Pause background video",
     "playBgVideo": "Play background video"
   },
+  "letters": {
+    "eyebrow": "Official Endorsements",
+    "title": "Verified Support",
+    "highlight": "Letters",
+    "subtitle": "Read the stamped appeal and endorsement letters from AMU MSJ Main Campus and the Arba Minch Town Islamic Affairs Council. Swipe to browse or tap any letter to zoom.",
+    "verifiedBadge": "Stamped & Verified",
+    "tapToZoom": "Tap to read",
+    "swipeHint": "Swipe left or right to browse all 4 documents",
+    "previous": "Previous letter",
+    "next": "Next letter"
+  },
   "story": {
     "eyebrow": "Our Story",
     "title": "Serving faith and",

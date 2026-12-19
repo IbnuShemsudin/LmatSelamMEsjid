@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, ImageOff, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ImageOff, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { getLocalizedText } from '../../utils/isSectionEmpty';
 import { optimizeCloudinaryUrl } from '../../utils/cloudinary';
@@ -8,6 +8,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
   const { language, t } = useLanguage();
   const [currentIndex, setCurrentIndex] = useState(initialIndex);
   const [imgFailed, setImgFailed] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
   const touchStartX = useRef(null);
   const closeBtnRef = useRef(null);
   const previousFocusRef = useRef(null);
@@ -15,6 +16,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
   useEffect(() => {
     setCurrentIndex(initialIndex);
     setImgFailed(false);
+    setZoomed(false);
   }, [initialIndex, isOpen]);
 
   useEffect(() => {
@@ -55,21 +57,24 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
   const goPrev = () => {
     if (photos.length <= 1) return;
     setImgFailed(false);
+    setZoomed(false);
     setCurrentIndex((prev) => (prev - 1 + photos.length) % photos.length);
   };
 
   const goNext = () => {
     if (photos.length <= 1) return;
     setImgFailed(false);
+    setZoomed(false);
     setCurrentIndex((prev) => (prev + 1) % photos.length);
   };
 
   const handleTouchStart = (e) => {
+    if (zoomed) return;
     touchStartX.current = e.changedTouches?.[0]?.clientX ?? null;
   };
 
   const handleTouchEnd = (e) => {
-    if (touchStartX.current === null) return;
+    if (zoomed || touchStartX.current === null) return;
     const endX = e.changedTouches?.[0]?.clientX ?? touchStartX.current;
     const delta = endX - touchStartX.current;
     if (delta > 45) goPrev();
@@ -91,30 +96,52 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
         className="relative flex max-h-[92dvh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-gold-brand/40 bg-emerald-forest text-white shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between border-b border-emerald-secondary px-4 py-3 sm:px-6">
+        <div className="flex items-center justify-between gap-2 border-b border-emerald-secondary px-4 py-2.5 sm:px-6 sm:py-3">
           <span className="tabular-nums text-xs sm:text-sm font-semibold text-gold-light">
             {t('lightbox.counter', { current: currentIndex + 1, total: photos.length })}
           </span>
-          <button
-            ref={closeBtnRef}
-            type="button"
-            onClick={onClose}
-            aria-label={t('lightbox.close')}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20"
-          >
-            <X className="h-5 w-5" aria-hidden="true" />
-          </button>
+          <div className="flex items-center gap-2">
+            {src && !imgFailed && (
+              <button
+                type="button"
+                onClick={() => setZoomed((prev) => !prev)}
+                aria-label={zoomed ? 'Zoom out' : 'Zoom in'}
+                className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl border border-gold-brand/40 bg-emerald-night/50 px-3 text-xs font-semibold text-gold-light hover:bg-gold-brand hover:text-emerald-night"
+              >
+                {zoomed ? <ZoomOut className="h-4 w-4" aria-hidden="true" /> : <ZoomIn className="h-4 w-4" aria-hidden="true" />}
+                <span>{zoomed ? '1×' : '2×'}</span>
+              </button>
+            )}
+            <button
+              ref={closeBtnRef}
+              type="button"
+              onClick={onClose}
+              aria-label={t('lightbox.close')}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/25 bg-white/10 text-white hover:bg-white/20"
+            >
+              <X className="h-5 w-5" aria-hidden="true" />
+            </button>
+          </div>
         </div>
 
-        <div className="relative flex min-h-[220px] flex-1 max-h-[68dvh] sm:max-h-[72dvh] items-center justify-center bg-emerald-night">
+        <div
+          className={`relative flex min-h-[220px] flex-1 max-h-[68dvh] sm:max-h-[72dvh] bg-emerald-night ${
+            zoomed ? 'overflow-auto items-start justify-start touch-auto' : 'items-center justify-center overflow-hidden'
+          }`}
+        >
           {src && !imgFailed ? (
             <img
               src={src}
               alt={alt}
               loading="lazy"
               decoding="async"
+              onClick={() => setZoomed((prev) => !prev)}
               onError={() => setImgFailed(true)}
-              className="max-h-[68dvh] sm:max-h-[72dvh] w-full object-contain"
+              className={
+                zoomed
+                  ? 'w-[185%] sm:w-[155%] max-w-none h-auto cursor-zoom-out'
+                  : 'max-h-[68dvh] sm:max-h-[72dvh] w-full object-contain cursor-zoom-in'
+              }
             />
           ) : (
             <div className="flex flex-col items-center gap-2 p-10 text-center text-emerald-tint">
@@ -123,7 +150,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
             </div>
           )}
 
-          {photos.length > 1 && (
+          {photos.length > 1 && !zoomed && (
             <>
               <button
                 type="button"

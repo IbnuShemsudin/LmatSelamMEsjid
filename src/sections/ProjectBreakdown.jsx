@@ -116,23 +116,25 @@ export function ProjectBreakdown({ projectItems, currency = 'ETB', onSelectInten
 
         {/* Full Proposal PDF Downloads */}
         {proposals.length > 0 && (
-          <div className="mt-4 flex flex-wrap items-center gap-2.5 rounded-2xl border border-emerald-border bg-white p-4 sm:px-6 shadow-sm">
-            <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-charcoal-ink mr-1">
+          <div className="mt-4 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-2.5 rounded-2xl border border-emerald-border bg-white p-4 sm:px-6 shadow-sm">
+            <span className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-charcoal-ink sm:mr-1">
               <FileText className="h-4 w-4 shrink-0 text-emerald-brand" aria-hidden="true" />
               <span>{t('projects.proposalsLabel')}:</span>
             </span>
-            {proposals.map((doc) => (
-              <a
-                key={doc.id || doc.url}
-                href={doc.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-emerald-border bg-emerald-tint/70 px-4 py-2 text-xs sm:text-sm font-semibold text-emerald-brand transition-colors hover:bg-emerald-brand hover:text-white"
-              >
-                <span>{getLocalizedText(doc.label, language)}</span>
-                <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              </a>
-            ))}
+            <div className="grid grid-cols-1 min-[420px]:grid-cols-3 sm:flex sm:flex-wrap gap-2">
+              {proposals.map((doc) => (
+                <a
+                  key={doc.id || doc.url}
+                  href={doc.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-emerald-border bg-emerald-tint/70 px-4 py-2 text-xs sm:text-sm font-semibold text-emerald-brand transition-colors hover:bg-emerald-brand hover:text-white active:scale-[0.98]"
+                >
+                  <span className="truncate">{getLocalizedText(doc.label, language)}</span>
+                  <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                </a>
+              ))}
+            </div>
           </div>
         )}
 

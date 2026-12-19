@@ -6,6 +6,7 @@ import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { MobileDonateBar } from './components/layout/MobileDonateBar';
 import { Hero } from './sections/Hero';
+import { OfficialLetters } from './sections/OfficialLetters';
 import { ProjectBreakdown } from './sections/ProjectBreakdown';
 import { SponsorItem } from './sections/SponsorItem';
 import { HowToDonate } from './sections/HowToDonate';
@@ -129,6 +130,8 @@ function AppShell() {
 
       <main id="main-content" className="flex-1">
         {visibility.hero && <Hero campaign={campaign} settings={settings} galleryData={gallery} />}
+
+        <OfficialLetters />
 
         {visibility.story && (
           <Suspense fallback={fallback}>

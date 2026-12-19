@@ -140,7 +140,7 @@ export function Navbar({ campaign, contact, navItems }) {
                 rel="noopener noreferrer"
                 aria-label={t('contact.facebookLabel')}
                 title={t('contact.facebookLabel')}
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-gold-light transition-colors hover:bg-gold-brand hover:text-emerald-forest focus-visible:ring-2 focus-visible:ring-gold-light"
+                className="hidden sm:inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-gold-light transition-colors hover:bg-gold-brand hover:text-emerald-forest focus-visible:ring-2 focus-visible:ring-gold-light"
               >
                 <Facebook className="h-4 w-4" aria-hidden="true" />
               </a>
@@ -153,7 +153,7 @@ export function Navbar({ campaign, contact, navItems }) {
                 rel="noopener noreferrer"
                 aria-label={t('contact.whatsappLabel')}
                 title={t('contact.whatsappLabel')}
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-gold-light transition-colors hover:bg-gold-brand hover:text-emerald-forest focus-visible:ring-2 focus-visible:ring-gold-light"
+                className="hidden sm:inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-gold-light transition-colors hover:bg-gold-brand hover:text-emerald-forest focus-visible:ring-2 focus-visible:ring-gold-light"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
               </a>
