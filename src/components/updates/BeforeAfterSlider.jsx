@@ -71,7 +71,7 @@ export function BeforeAfterSlider({
                 key={preset.label}
                 type="button"
                 onClick={() => setPosition(preset.value)}
-                className={`min-h-[32px] rounded-full px-3 py-1 text-xs font-semibold transition-colors ${
+                className={`min-h-[40px] sm:min-h-[34px] rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                   active
                     ? 'bg-emerald-brand text-white shadow-sm'
                     : 'text-muted-slate hover:text-charcoal-ink'
@@ -115,10 +115,10 @@ export function BeforeAfterSlider({
           />
         </div>
 
-        <span className="pointer-events-none absolute left-3 top-3 rounded-full border border-white/20 bg-emerald-night/85 px-3 py-1 text-xs font-semibold text-white shadow-sm">
+        <span className="pointer-events-none absolute left-2 top-2 sm:left-3 sm:top-3 max-w-[45%] truncate rounded-full border border-white/20 bg-emerald-night/85 px-2.5 py-0.5 sm:px-3 sm:py-1 text-[10px] sm:text-xs font-semibold text-white shadow-sm">
           {beforeLabel}
         </span>
-        <span className="pointer-events-none absolute right-3 top-3 rounded-full border border-gold-light/60 bg-gold-brand px-3 py-1 text-xs font-bold text-emerald-night shadow-sm">
+        <span className="pointer-events-none absolute right-2 top-2 sm:right-3 sm:top-3 max-w-[45%] truncate rounded-full border border-gold-light/60 bg-gold-brand px-2.5 py-0.5 sm:px-3 sm:py-1 text-[10px] sm:text-xs font-bold text-emerald-night shadow-sm">
           {afterLabel}
         </span>
 

@@ -29,11 +29,11 @@ export function FinanceTable({ summary, currency = 'ETB', lastReportDate }) {
         <table className="w-full text-left border-collapse">
           <thead>
             <tr className="border-b border-emerald-border bg-ivory text-xs font-bold uppercase tracking-wider text-muted-slate">
-              <th scope="col" className="px-5 py-3.5">{t('transparency.colDescription')}</th>
-              <th scope="col" className="px-5 py-3.5 text-right">{t('transparency.colAmount', { currency })}</th>
+              <th scope="col" className="px-3.5 sm:px-5 py-3 sm:py-3.5">{t('transparency.colDescription')}</th>
+              <th scope="col" className="px-3.5 sm:px-5 py-3 sm:py-3.5 text-right">{t('transparency.colAmount', { currency })}</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-emerald-border text-sm sm:text-base">
+          <tbody className="divide-y divide-emerald-border text-xs sm:text-base">
             {rows.map((row) => {
               const toneClass =
                 row.tone === 'emerald'
@@ -44,8 +44,8 @@ export function FinanceTable({ summary, currency = 'ETB', lastReportDate }) {
 
               return (
                 <tr key={row.label} className="hover:bg-ivory/60">
-                  <td className="px-5 py-4 text-charcoal-ink font-medium">{row.label}</td>
-                  <td className={`px-5 py-4 text-right tabular-nums whitespace-nowrap ${toneClass}`}>
+                  <td className="px-3.5 sm:px-5 py-3.5 sm:py-4 text-charcoal-ink font-medium">{row.label}</td>
+                  <td className={`px-3.5 sm:px-5 py-3.5 sm:py-4 text-right tabular-nums whitespace-nowrap ${toneClass}`}>
                     {formatCurrency(row.amount, currency)}
                   </td>
                 </tr>

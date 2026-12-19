@@ -73,7 +73,7 @@ export function PaymentCard({ method }) {
             <span className="block text-xs font-medium text-muted-slate">
               {t('donate.accountNumberLabel')}
             </span>
-            <span className="mt-0.5 block tabular-nums text-xl font-bold tracking-wide text-emerald-brand break-all">
+            <span className="mt-0.5 block select-all tabular-nums text-lg sm:text-xl font-bold tracking-wide text-emerald-brand break-all">
               {method.accountNumber}
             </span>
           </div>
@@ -99,7 +99,7 @@ export function PaymentCard({ method }) {
         <CopyButton
           text={method.accountNumber}
           label={t('donate.copyAccount')}
-          className="w-full rounded-full"
+          className="min-h-[48px] w-full rounded-full"
         />
       </div>
     </article>

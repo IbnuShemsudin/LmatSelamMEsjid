@@ -204,7 +204,7 @@ export function Gallery({ galleryData }) {
         {totalVideoCount > 0 && (
           <div
             id="gallery-videos"
-            className="scroll-mt-24 rounded-[26px] border border-gold-brand/40 bg-emerald-night/60 p-6 sm:p-8 shadow-elevated flex flex-col gap-6"
+            className="scroll-mt-24 rounded-[22px] sm:rounded-[26px] border border-gold-brand/40 bg-emerald-night/60 p-4 sm:p-8 shadow-elevated flex flex-col gap-6"
           >
             <div className="flex flex-col gap-4 border-b border-white/15 pb-5 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-start gap-3.5">

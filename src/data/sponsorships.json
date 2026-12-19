@@ -1,110 +1,126 @@
 {
-  "isSampleData": true,
+  "isSampleData": false,
+  "source": "Limat Selam Mesjid Construction Cost Estimation PDF",
   "items": [
     {
-      "id": "sponsor-water-tap",
+      "id": "sponsor-blocks-10",
       "name": {
-        "en": "Sponsor a Water Tap",
-        "am": "የውሃ ቧንቧ ይደግፉ"
+        "en": "10 Hollow Blocks (HCB)",
+        "am": "10 ብሎኬቶች (HCB)"
       },
       "description": {
-        "en": "Provide a durable brass/stainless tap for the wudu ablution stations.",
-        "am": "ለውዱእ ማድረጊያ ቦታዎች ጠንካራ የውሃ ቧንቧ ወጪን ይሸፍኑ።"
+        "en": "10 concrete hollow blocks at 60 ETB each from the official BoQ for structural walls.",
+        "am": "ለመስጂዱ ግድግዳ ግንባታ የሚውሉ 10 ብሎኬቶች (በአንዱ 60 ብር)።"
       },
-      "amount": 500,
-      "icon": "droplets",
+      "amount": 600,
+      "icon": "bricks",
       "image": "",
       "displayOrder": 1
     },
     {
-      "id": "sponsor-flooring-sqm",
+      "id": "sponsor-water-tap",
       "name": {
-        "en": "Sponsor 1 m² of Flooring",
-        "am": "1 ካሬ ሜትር ወለል ይደግፉ"
+        "en": "1 Water Tap (PPR 25mm)",
+        "am": "1 የውሃ ቧንቧ ቁልፍ (ሮቢኔት)"
       },
       "description": {
-        "en": "Cover ceramic tiling and floor preparation for one square meter of prayer hall.",
-        "am": "ለሰላት ቦታ አንድ ካሬ ሜትር የወለል ንጣፍና ዝግጅት ወጪን ይሸፍኑ።"
+        "en": "One 25mm PPR water faucet (800 ETB per tap) for the wudu area, toilets, or Imam's residence.",
+        "am": "ለውዱእ ቦታ፣ ለመጸዳጃ ቤት ወይም ለኢማም መኖሪያ የሚሆን አንድ ባለ 25 ሚ.ሜ ፒፒአር ሮቢኔት።"
       },
-      "amount": 1000,
-      "icon": "layers",
+      "amount": 800,
+      "icon": "droplets",
       "image": "",
       "displayOrder": 2
     },
     {
-      "id": "sponsor-window",
+      "id": "sponsor-roofing-sheet",
       "name": {
-        "en": "Sponsor a Window",
-        "am": "ለመስጂድ መስኮት ይደግፉ"
+        "en": "1 Roofing Sheet (G32)",
+        "am": "1 የጣሪያ ቆርቆሮ (ጂ 32)"
       },
       "description": {
-        "en": "Contribute toward natural lighting and ventilation windows in the mosque.",
-        "am": "ለመስጂዱ የተፈጥሮ ብርሃንና አየር መግቢያ መስኮት ግንባታ አስተዋጽኦ ያድርጉ።"
+        "en": "One G32 corrugated iron roofing sheet at 1,500 ETB per sheet for the mosque expansion.",
+        "am": "ለመስጂዱ ማስፋፊያ ግንባታ የሚውል አንድ የጣሪያ ቆርቆሮ ጂ 32 (በአንዱ 1,500 ብር)።"
       },
-      "amount": 2500,
-      "icon": "layout-grid",
+      "amount": 1500,
+      "icon": "layers",
       "image": "",
       "displayOrder": 3
     },
     {
-      "id": "sponsor-materials",
+      "id": "sponsor-cement",
       "name": {
-        "en": "Sponsor Construction Materials",
-        "am": "የግንባታ ቁሳቁስ ይደግፉ"
+        "en": "1 Quintal of Cement",
+        "am": "1 ኩንታል ሲሚንቶ"
       },
       "description": {
-        "en": "Support cement, sand, gravel, and reinforcement steel deliveries on site.",
-        "am": "ለሲሚንቶ፣ አሸዋ፣ ጠጠር እና ብረት ግዢ ድጋፍ ያድርጉ።"
+        "en": "One quintal bag of cement at 2,000 ETB. A total of 920 quintals are required across all 5 components.",
+        "am": "አንድ ኩንታል ሲሚንቶ (2,000 ብር)። ለአምስቱም የፕሮጀክቱ ክፍሎች በድምሩ 920 ኩንታል ያስፈልጋል።"
       },
-      "amount": 2500,
+      "amount": 2000,
       "icon": "bricks",
       "image": "",
       "displayOrder": 4
     },
     {
-      "id": "sponsor-toilet-stall",
+      "id": "sponsor-toilet-stall-door",
       "name": {
-        "en": "Sponsor a Toilet Stall",
-        "am": "የመጸዳጃ ቦታ ይደግፉ"
+        "en": "1 Toilet Steel Door (0.9m x 2.2m)",
+        "am": "1 የመጸዳጃ ቤት የብረት በር"
       },
       "description": {
-        "en": "Fund fixtures, tiling, and plumbing for a complete sanitary stall.",
-        "am": "ለአንድ ሙሉ የመጸዳጃ ክፍል ንጣፍ፣ ቧንቧ እና እቃዎች ወጪን ይሸፍኑ።"
+        "en": "One 0.9m x 2.2m steel door for the 10-stall toilet block (10 doors needed at 10,000 ETB each).",
+        "am": "ለ10 መቀመጫ መጸዳጃ ቤት የሚያገለግል አንድ 0.9 × 2.2 ሜ የብረት በር (10 በሮች ያስፈልጋሉ)።"
       },
-      "amount": 5000,
+      "amount": 10000,
       "icon": "shield-check",
       "image": "",
       "displayOrder": 5
     },
     {
-      "id": "sponsor-door",
+      "id": "sponsor-window",
       "name": {
-        "en": "Sponsor a Door",
-        "am": "በር ይደግፉ"
+        "en": "1 Steel Window (2.2m x 1.2m)",
+        "am": "1 የብረት መስኮት (2.2 × 1.2 ሜ)"
       },
       "description": {
-        "en": "Provide a sturdy framed door for the prayer hall or sanitary wing.",
-        "am": "ለሰላት አዳራሹ ወይም ለመጸዳጃ ክፍሎች ጠንካራ በር ወጪን ይሸፍኑ።"
+        "en": "One 2.2m x 1.2m steel window at 20,000 ETB (15 windows needed across the Women's Mosque, Waqf Shops, and Imam's Residence).",
+        "am": "ለሴቶች መስጂድ፣ ለዋቅፍ ሱቆች እና ለኢማም መኖሪያ የሚውል አንድ 2.2 × 1.2 ሜ የብረት መስኮት (15 መስኮቶች ያስፈልጋሉ)።"
       },
-      "amount": 5000,
-      "icon": "door-open",
+      "amount": 20000,
+      "icon": "layout-grid",
       "image": "",
       "displayOrder": 6
     },
     {
-      "id": "sponsor-wudu-station",
+      "id": "sponsor-door",
       "name": {
-        "en": "Sponsor a Wudu Facility",
-        "am": "የውዱእ ቦታ ይደግፉ"
+        "en": "1 Main Steel Door (2m x 2.2m)",
+        "am": "1 ዋና የብረት በር (2 × 2.2 ሜ)"
       },
       "description": {
-        "en": "Complete a full multi-tap ablution section for daily campus worshippers.",
-        "am": "ለካምፓሱ ሰጋጆች ሙሉ የውዱእ ማድረጊያ ክፍልን ለማጠናቀቅ ይርዱ።"
+        "en": "One heavy-duty 2m x 2.2m steel door at 30,000 ETB (12 doors needed across the Women's Mosque, Waqf Shops, and Imam's Residence).",
+        "am": "ለሴቶች መስጂድ፣ ለዋቅፍ ሱቆች እና ለኢማም መኖሪያ የሚውል አንድ 2 × 2.2 ሜ የብረት በር (12 በሮች ያስፈልጋሉ)።"
       },
-      "amount": 10000,
-      "icon": "sparkles",
+      "amount": 30000,
+      "icon": "door-open",
       "image": "",
       "displayOrder": 7
+    },
+    {
+      "id": "sponsor-sand-truck",
+      "name": {
+        "en": "1 Sino Truck of Sand",
+        "am": "1 ሲኖ አሸዋ"
+      },
+      "description": {
+        "en": "One Sino dump truck load of construction sand at 50,000 ETB (13 truckloads needed in total).",
+        "am": "አንድ ሲኖ የግንባታ አሸዋ (50,000 ብር)። በአጠቃላይ 13 ሲኖ አሸዋ ያስፈልጋል።"
+      },
+      "amount": 50000,
+      "icon": "sparkles",
+      "image": "",
+      "displayOrder": 8
     }
   ]
 }

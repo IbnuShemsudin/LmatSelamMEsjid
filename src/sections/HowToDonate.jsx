@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle2, Globe2, Landmark, ShieldCheck, X } from 'lucide-react';
+import { CheckCircle2, Globe2, ShieldCheck, X } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 import { formatCurrency } from '../utils/formatCurrency';
 import {
@@ -11,54 +11,28 @@ import {
 import { SectionTitle } from '../components/common/SectionTitle';
 import { GeometricPattern } from '../components/common/GeometricPattern';
 import { CopyButton } from '../components/common/CopyButton';
-import { PaymentCard, PendingPaymentChannelCard } from '../components/donations/PaymentCard';
-import { VerificationSteps } from '../components/donations/VerificationSteps';
+import { PaymentCard } from '../components/donations/PaymentCard';
 import { ScamWarning } from '../components/donations/ScamWarning';
 
 export function HowToDonate({ payments, settings, selectedIntent, onClearIntent }) {
   const { language, t } = useLanguage();
 
-  const allLocal = [...(Array.isArray(payments?.localMethods) ? payments.localMethods : [])].sort(
-    (a, b) => (a?.displayOrder || 999) - (b?.displayOrder || 999)
-  );
   const verifiedLocal = getVerifiedPaymentMethods(payments);
-  const unverifiedLocal = allLocal.filter(
-    (m) => m && !verifiedLocal.some((v) => v.id === m.id) && getLocalizedText(m.name, language)
-  );
   const verifiedDiaspora = getVerifiedDiasporaMethods(payments);
   const accountsVerified = settings?.accountsVerified === true;
   const currency = settings?.currency || 'ETB';
-  const steps = Array.isArray(payments?.verificationSteps) ? payments.verificationSteps : [];
 
   return (
     <section id="donate" className="relative overflow-hidden bg-ivory py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
       <GeometricPattern tone="light" />
 
       <div className="relative mx-auto max-w-7xl flex flex-col gap-8">
-        <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
-          <SectionTitle
-            eyebrow={t('donate.eyebrow')}
-            title={t('donate.title')}
-            highlight={t('donate.highlight')}
-            subtitle={t('donate.subtitle')}
-          />
-
-          <div className="inline-flex items-center gap-2 self-start md:self-auto rounded-2xl border border-emerald-border bg-white px-4 py-2.5 text-xs font-semibold shadow-sm">
-            {verifiedLocal.length > 0 ? (
-              <>
-                <CheckCircle2 className="h-4 w-4 text-emerald-brand" aria-hidden="true" />
-                <span className="tabular-nums text-emerald-brand">
-                  {t('donate.verifiedCountBadge', { count: verifiedLocal.length })}
-                </span>
-              </>
-            ) : (
-              <>
-                <ShieldCheck className="h-4 w-4 text-gold-text" aria-hidden="true" />
-                <span className="text-gold-text">{t('common.pendingVerification')}</span>
-              </>
-            )}
-          </div>
-        </div>
+        <SectionTitle
+          eyebrow={t('donate.eyebrow')}
+          title={t('donate.title')}
+          highlight={t('donate.highlight')}
+          subtitle={t('donate.subtitle')}
+        />
 
         {/* Selected sponsorship or project intent banner */}
         {selectedIntent && (
@@ -102,59 +76,28 @@ export function HowToDonate({ payments, settings, selectedIntent, onClearIntent 
           </div>
         )}
 
-        {/* Verified payment cards OR pending banner + supported channels preview */}
+        {/* Verified payment cards OR pending banner */}
         {verifiedLocal.length > 0 ? (
-          <div className="flex flex-col gap-6">
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {verifiedLocal.map((method) => (
-                <PaymentCard key={method.id} method={method} />
-              ))}
-            </div>
-
-            {unverifiedLocal.length > 0 && (
-              <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-                {unverifiedLocal.map((method) => (
-                  <PendingPaymentChannelCard key={method.id} method={method} />
-                ))}
-              </div>
-            )}
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {verifiedLocal.map((method) => (
+              <PaymentCard key={method.id} method={method} />
+            ))}
           </div>
         ) : (
-          <div className="flex flex-col gap-6">
-            <div className="flex items-start gap-4 rounded-2xl border border-emerald-border border-l-4 border-l-gold-brand bg-white p-6 sm:p-7 shadow-card">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-tint text-emerald-brand border border-emerald-border">
-                <ShieldCheck className="h-6 w-6" aria-hidden="true" />
-              </div>
-              <div className="flex flex-col gap-1.5">
-                <h3 className="font-display text-lg sm:text-xl font-bold text-charcoal-ink">
-                  {t('donate.accountsPendingTitle')}
-                </h3>
-                <p className="text-sm sm:text-base leading-relaxed text-muted-slate">
-                  {t('donate.accountsPendingBody')}
-                </p>
-              </div>
+          <div className="flex items-start gap-4 rounded-2xl border border-emerald-border border-l-4 border-l-gold-brand bg-white p-6 sm:p-7 shadow-card">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-tint text-emerald-brand border border-emerald-border">
+              <ShieldCheck className="h-6 w-6" aria-hidden="true" />
             </div>
-
-            {unverifiedLocal.length > 0 && (
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center gap-2.5">
-                  <Landmark className="h-4 w-4 text-emerald-brand" aria-hidden="true" />
-                  <h3 className="font-display text-lg sm:text-xl font-bold text-charcoal-ink">
-                    {t('donate.supportedChannelsHeading')}
-                  </h3>
-                </div>
-
-                <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-                  {unverifiedLocal.map((method) => (
-                    <PendingPaymentChannelCard key={method.id} method={method} />
-                  ))}
-                </div>
-              </div>
-            )}
+            <div className="flex flex-col gap-1.5">
+              <h3 className="font-display text-lg sm:text-xl font-bold text-charcoal-ink">
+                {t('donate.accountsPendingTitle')}
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-muted-slate">
+                {t('donate.accountsPendingBody')}
+              </p>
+            </div>
           </div>
         )}
-
-        <VerificationSteps steps={steps} />
 
         {/* International / Diaspora section — hidden automatically until verified methods exist */}
         {verifiedDiaspora.length > 0 && (

@@ -41,86 +41,9 @@
       },
       "verified": true,
       "displayOrder": 2
-    },
-    {
-      "id": "cbe-birr",
-      "name": {
-        "en": "CBE Birr",
-        "am": "ሲቢኢ ብር (CBE Birr)"
-      },
-      "shortCode": "CBEB",
-      "accountHolder": {
-        "en": "",
-        "am": ""
-      },
-      "accountNumber": "",
-      "logo": "",
-      "qrCode": "",
-      "instructions": {
-        "en": "Transfer through CBE Birr and share your transaction receipt with the committee.",
-        "am": "በCBE Birr አማካኝነት ያስተላልፉና የክፍያ ደረሰኙን ለኮሚቴው ያጋሩ።"
-      },
-      "verified": false,
-      "displayOrder": 3
     }
   ],
-  "verificationSteps": [
-    {
-      "step": 1,
-      "title": {
-        "en": "Select an official payment method",
-        "am": "ኦፊሴላዊ የክፍያ ዘዴ ይምረጡ"
-      },
-      "description": {
-        "en": "Choose one of the committee-verified mosque bank or mobile money accounts.",
-        "am": "በኮሚቴው ከተረጋገጡት የመስጂዱ የባንክ ወይም የሞባይል ገንዘብ አካውንቶች አንዱን ይምረጡ።"
-      }
-    },
-    {
-      "step": 2,
-      "title": {
-        "en": "Transfer your donation",
-        "am": "ልገሳዎን ያስተላልፉ"
-      },
-      "description": {
-        "en": "Confirm the official mosque account holder name before completing the transfer.",
-        "am": "ዝውውሩን ከማጠናቀቅዎ በፊት የመስጂዱን ኦፊሴላዊ የአካውንት ስም በጥንቃቄ ያረጋግጡ።"
-      }
-    },
-    {
-      "step": 3,
-      "title": {
-        "en": "Save the transaction reference",
-        "am": "የግብይት መለያ ቁጥሩን ያስቀምጡ"
-      },
-      "description": {
-        "en": "Take a screenshot or note the bank reference / SMS transaction ID.",
-        "am": "የባንክ ማረጋገጫ ስክሪንሹት ወይም የSMS የግብይት መለያ ቁጥሩን ያስቀምጡ።"
-      }
-    },
-    {
-      "step": 4,
-      "title": {
-        "en": "Contact the authorized committee",
-        "am": "የተፈቀደለትን ኮሚቴ ያግኙ"
-      },
-      "description": {
-        "en": "Share your receipt via the official committee phone, WhatsApp, or Telegram if you sponsor a specific item or need a receipt.",
-        "am": "የተለየ ስራ ከደገፉ ወይም ደረሰኝ ከፈለጉ ደረሰኝዎን በኦፊሴላዊው የኮሚቴ ስልክ፣ WhatsApp ወይም Telegram ይላኩ።"
-      }
-    },
-    {
-      "step": 5,
-      "title": {
-        "en": "Request official confirmation",
-        "am": "ኦፊሴላዊ ማረጋገጫ ይጠይቁ"
-      },
-      "description": {
-        "en": "The committee logs verified contributions and publishes updated totals in the transparency report.",
-        "am": "ኮሚቴው የተረጋገጡ ልገሳዎችን በመመዝገብ የዘመነውን ድምር በፋይናንስ ግልጽነት ሪፖርት ላይ ያወጣል።"
-      }
-    }
-  ],
+  "verificationSteps": [],
   "diaspora": {
     "enabled": false,
     "methods": [],

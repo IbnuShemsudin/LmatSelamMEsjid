@@ -28,16 +28,15 @@
     "am": ""
   },
   "description": {
-    "en": "We are raising funds to complete the women's prayer hall, men's and women's toilets, wudu ablution facilities, and remaining finishing work.",
-    "am": "የሴቶች የሰላት ቦታ፣ የወንዶችና የሴቶች መጸዳጃ ቤቶችን፣ የውዱእ ማድረጊያ ቦታዎችን እና የቀሩ ስራዎችን ለማጠናቀቅ ገንዘብ በማሰባሰብ ላይ ነን።"
+    "en": "We are raising funds to complete the Women's Mosque, Toilets (10 stalls), Wudu (Ablution) Area, Imam's Residence, and Waqf Shops (6 shops).",
+    "am": "የሴቶች መስጂድ፣ መጸዳጃ ቤት (10 መቀመጫ)፣ የውዱእ ቦታ፣ የኢማም መኖሪያ እና የዋቅፍ ሱቆች (6 ሱቆች) ግንባታን ለማጠናቀቅ ገንዘብ በማሰባሰብ ላይ ነን።"
   },
   "closingLine": {
     "en": "Every birr contributed helps complete a lasting place of worship and learning for generations of students and community members.",
     "am": "የሚያደርጉት እያንዳንዱ አስተዋጽኦ ለትውልዶች የሚተላለፍ የአምልኮ እና የእውቀት ቦታን ለማጠናቀቅ ይረዳል።"
   },
-
   "isSampleData": true,
-  "goal": 4500000,
+  "goal": 9186500,
   "raised": 200000,
   "currency": "ETB",
   "launchDate": "",
@@ -53,7 +52,6 @@
     "en": "Architect's impression of the AMU MSJ Main Campus mosque",
     "am": "የAMU MSJ ዋና ካምፓስ መስጂድ የአርክቴክት ንድፍ"
   },
-  
   "isArchitectImpression": true,
   "featuredVideoId": "",
   "committeeSummary": "[]"

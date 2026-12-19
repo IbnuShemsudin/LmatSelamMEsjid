@@ -69,12 +69,12 @@ export function Navbar({ campaign, navItems }) {
           className="h-[2px] w-full bg-gradient-to-r from-emerald-deep via-gold-brand to-emerald-deep"
         />
 
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-3 py-2 sm:px-6 sm:py-2.5 lg:px-8">
           <a
             href="#hero"
-            className="group flex items-center gap-3 min-w-0 rounded-xl py-0.5 pr-2 focus-visible:ring-2 focus-visible:ring-gold-light"
+            className="group flex items-center gap-2.5 sm:gap-3 min-w-0 rounded-xl py-0.5 pr-1 sm:pr-2 focus-visible:ring-2 focus-visible:ring-gold-light"
           >
-            <div className="relative h-11 w-11 sm:h-12 sm:w-12 shrink-0 rounded-xl ring-1 ring-gold-brand/50 bg-emerald-brand p-0.5 shadow-sm transition-transform duration-200 group-hover:scale-[1.03]">
+            <div className="relative h-10 w-10 sm:h-12 sm:w-12 shrink-0 rounded-xl ring-1 ring-gold-brand/50 bg-emerald-brand p-0.5 shadow-sm transition-transform duration-200 group-hover:scale-[1.03]">
               <img
                 src="/images/branding/amu-msj-logo.png"
                 alt={t('common.logoAlt', { name: institution })}
@@ -85,11 +85,11 @@ export function Navbar({ campaign, navItems }) {
             </div>
 
             <div className="flex flex-col min-w-0">
-              <span className="truncate font-display text-base sm:text-lg font-bold tracking-tight text-white">
+              <span className="truncate font-display text-sm sm:text-lg font-bold tracking-tight text-white">
                 {displayName}
               </span>
               {officialMosqueName && officialMosqueName !== institution ? (
-                <span className="truncate text-[11px] font-semibold uppercase tracking-[0.12em] text-gold-light">
+                <span className="truncate text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.08em] sm:tracking-[0.12em] text-gold-light">
                   {institution}
                 </span>
               ) : (
@@ -123,14 +123,14 @@ export function Navbar({ campaign, navItems }) {
             })}
           </nav>
 
-          <div className="flex items-center gap-2 sm:gap-2.5">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
             <div className="hidden sm:block">
               <LanguageToggle />
             </div>
 
             <a
               href="#donate"
-              className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full bg-gradient-to-b from-gold-light to-gold-brand px-4 sm:px-5 py-2 text-sm font-bold text-emerald-forest shadow-sm transition-all duration-200 hover:brightness-105 active:scale-[0.99] whitespace-nowrap"
+              className="hidden min-[380px]:inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full bg-gradient-to-b from-gold-light to-gold-brand px-3.5 sm:px-5 py-2 text-xs sm:text-sm font-bold text-emerald-forest shadow-sm transition-all duration-200 hover:brightness-105 active:scale-[0.99] whitespace-nowrap"
             >
               <HeartHandshake className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>{t('nav.donateCta')}</span>
@@ -142,7 +142,7 @@ export function Navbar({ campaign, navItems }) {
               aria-expanded={mobileOpen}
               aria-controls="mobile-navigation-drawer"
               aria-label={t('nav.menuOpen')}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-white transition-colors hover:bg-emerald-secondary lg:hidden"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold-brand/40 bg-emerald-forest/65 text-white transition-colors hover:bg-emerald-secondary lg:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>

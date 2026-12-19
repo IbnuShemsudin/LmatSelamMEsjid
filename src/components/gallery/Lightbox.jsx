@@ -82,13 +82,13 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
       role="dialog"
       aria-modal="true"
       aria-label={alt}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-emerald-night/90 p-4 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-emerald-night/95 p-2 sm:p-4 backdrop-blur-sm overscroll-contain touch-pan-y"
       onClick={onClose}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
       <div
-        className="relative flex w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-gold-brand/40 bg-emerald-forest text-white shadow-2xl"
+        className="relative flex max-h-[92dvh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-gold-brand/40 bg-emerald-forest text-white shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between border-b border-emerald-secondary px-4 py-3 sm:px-6">
@@ -106,7 +106,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
           </button>
         </div>
 
-        <div className="relative flex min-h-[260px] max-h-[72vh] items-center justify-center bg-emerald-night">
+        <div className="relative flex min-h-[220px] flex-1 max-h-[68dvh] sm:max-h-[72dvh] items-center justify-center bg-emerald-night">
           {src && !imgFailed ? (
             <img
               src={src}
@@ -114,7 +114,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
               loading="lazy"
               decoding="async"
               onError={() => setImgFailed(true)}
-              className="max-h-[72vh] w-full object-contain"
+              className="max-h-[68dvh] sm:max-h-[72dvh] w-full object-contain"
             />
           ) : (
             <div className="flex flex-col items-center gap-2 p-10 text-center text-emerald-tint">
@@ -129,7 +129,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
                 type="button"
                 onClick={goPrev}
                 aria-label={t('lightbox.previous')}
-                className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-brand/50 bg-emerald-night/80 text-white hover:bg-gold-brand hover:text-emerald-forest"
+                className="absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-brand/50 bg-emerald-night/80 text-white hover:bg-gold-brand hover:text-emerald-forest"
               >
                 <ChevronLeft className="h-6 w-6" aria-hidden="true" />
               </button>
@@ -137,7 +137,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
                 type="button"
                 onClick={goNext}
                 aria-label={t('lightbox.next')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-brand/50 bg-emerald-night/80 text-white hover:bg-gold-brand hover:text-emerald-forest"
+                className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-brand/50 bg-emerald-night/80 text-white hover:bg-gold-brand hover:text-emerald-forest"
               >
                 <ChevronRight className="h-6 w-6" aria-hidden="true" />
               </button>
@@ -146,7 +146,7 @@ export function Lightbox({ photos = [], initialIndex = 0, isOpen, onClose }) {
         </div>
 
         {(caption || photo.date) && (
-          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-emerald-secondary bg-emerald-forest px-5 py-3.5 text-sm">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-emerald-secondary bg-emerald-forest px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-5 sm:py-3.5 text-xs sm:text-sm">
             {caption && <p className="text-emerald-tint leading-relaxed">{caption}</p>}
             {photo.date && <span className="tabular-nums text-xs font-semibold text-gold-light">{photo.date}</span>}
           </div>

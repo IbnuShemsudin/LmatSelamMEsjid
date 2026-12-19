@@ -42,27 +42,27 @@
       },
       "images": [
         {
-          "thumbnailUrl": "/images/mosque/1.jpg",
-          "largeUrl": "/images/mosque/1.jpg",
+          "thumbnailUrl": "/images/mosque/all.jpg",
+          "largeUrl": "/images/mosque/all.jpg",
           "alt": {
-            "en": "Current site progress photo 1",
-            "am": "የአሁኑ የግንባታ ቦታ ፎቶ 1"
+            "en": "Current exterior view of the mosque and minaret",
+            "am": "የመስጂዱ እና የምናራው የአሁኑ የውጭ እይታ"
           }
         },
         {
-          "thumbnailUrl": "/images/mosque/2.jpg",
-          "largeUrl": "/images/mosque/2.jpg",
+          "thumbnailUrl": "/images/mosque/14.jpg",
+          "largeUrl": "/images/mosque/14.jpg",
           "alt": {
-            "en": "Current site progress photo 2",
-            "am": "የአሁኑ የግንባታ ቦታ ፎቶ 2"
+            "en": "Current construction site condition alongside the mosque building",
+            "am": "ከመስጂዱ ሕንፃ ጎን ያለው የአሁኑ የግንባታ ቦታ ሁኔታ"
           }
         },
         {
-          "thumbnailUrl": "/images/mosque/3.jpg",
-          "largeUrl": "/images/mosque/3.jpg",
+          "thumbnailUrl": "/images/mosque/d1.png",
+          "largeUrl": "/images/mosque/d1.png",
           "alt": {
-            "en": "Current site progress photo 3",
-            "am": "የአሁኑ የግንባታ ቦታ ፎቶ 3"
+            "en": "Proposed architectural design overview (Architect's impression)",
+            "am": "የታቀደው የመስጂድ ዲዛይን አጠቃላይ እይታ (የአርክቴክት ንድፍ)"
           }
         }
       ]

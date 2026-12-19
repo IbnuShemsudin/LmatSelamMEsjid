@@ -219,7 +219,7 @@ export function Hero({ campaign, settings, galleryData }) {
                 aria-hidden="true"
                 className="hidden sm:block h-px w-12 bg-gradient-to-r from-transparent via-gold-brand/60 to-gold-light"
               />
-              <span className="inline-flex items-center gap-2 rounded-full border border-gold-brand/55 bg-emerald-night/55 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-gold-light shadow-sm backdrop-blur-sm">
+              <span className="inline-flex items-center gap-2 rounded-full border border-gold-brand/55 bg-emerald-night/55 px-3.5 sm:px-4 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.12em] sm:tracking-[0.22em] text-gold-light shadow-sm backdrop-blur-sm">
                 <Sparkles className="h-3.5 w-3.5 text-gold-light" aria-hidden="true" />
                 <span>{label}</span>
               </span>
@@ -254,12 +254,12 @@ export function Hero({ campaign, settings, galleryData }) {
             </p>
           )}
 
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-3.5 sm:gap-4">
+          <div className="mt-3 flex w-full sm:w-auto flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-3 sm:gap-4">
             <Button
               variant="gold"
               size="lg"
               href="#donate"
-              className="rounded-full bg-gradient-to-b from-gold-light via-gold-brand to-gold-brand px-8 py-4 text-base shadow-[0_12px_34px_-4px_rgba(201,154,46,0.55)] ring-1 ring-gold-light/60 hover:brightness-105"
+              className="w-full sm:w-auto rounded-full bg-gradient-to-b from-gold-light via-gold-brand to-gold-brand px-8 py-4 text-base shadow-[0_12px_34px_-4px_rgba(201,154,46,0.55)] ring-1 ring-gold-light/60 hover:brightness-105"
             >
               <HeartHandshake className="h-5 w-5 shrink-0" aria-hidden="true" />
               <span>{t('hero.donateNow')}</span>
@@ -270,7 +270,7 @@ export function Hero({ campaign, settings, galleryData }) {
                 variant="outline-light"
                 size="lg"
                 onClick={openVideoModal}
-                className="rounded-full border-gold-light/65 bg-emerald-night/65 px-7 py-4 text-base text-gold-light backdrop-blur-md hover:bg-emerald-forest/90 hover:text-white"
+                className="w-full sm:w-auto rounded-full border-gold-light/65 bg-emerald-night/65 px-7 py-3.5 sm:py-4 text-base text-gold-light backdrop-blur-md hover:bg-emerald-forest/90 hover:text-white"
               >
                 <PlayCircle className="h-5 w-5 shrink-0 text-gold-light" aria-hidden="true" />
                 <span>{t('hero.watchVideos')}</span>
@@ -280,7 +280,7 @@ export function Hero({ campaign, settings, galleryData }) {
                 variant="outline-light"
                 size="lg"
                 href="#gallery"
-                className="rounded-full border-gold-light/65 bg-emerald-night/65 px-7 py-4 text-base text-gold-light backdrop-blur-md hover:bg-emerald-forest/90 hover:text-white"
+                className="w-full sm:w-auto rounded-full border-gold-light/65 bg-emerald-night/65 px-7 py-3.5 sm:py-4 text-base text-gold-light backdrop-blur-md hover:bg-emerald-forest/90 hover:text-white"
               >
                 <PlayCircle className="h-5 w-5 shrink-0 text-gold-light" aria-hidden="true" />
                 <span>{t('hero.watchVideos')}</span>
@@ -292,7 +292,7 @@ export function Hero({ campaign, settings, galleryData }) {
                 variant="outline-light"
                 size="lg"
                 href="#status"
-                className="rounded-full border-white/25 bg-emerald-night/45 px-6 py-4 text-sm sm:text-base backdrop-blur-md hover:bg-emerald-forest/80"
+                className="w-full sm:w-auto rounded-full border-white/25 bg-emerald-night/45 px-6 py-3.5 sm:py-4 text-sm sm:text-base backdrop-blur-md hover:bg-emerald-forest/80"
               >
                 <Film className="h-4 w-4 shrink-0 text-gold-light" aria-hidden="true" />
                 <span>{t('hero.watchStory')}</span>
@@ -302,7 +302,7 @@ export function Hero({ campaign, settings, galleryData }) {
                 variant="outline-light"
                 size="lg"
                 href="#projects"
-                className="rounded-full border-white/25 bg-emerald-night/45 px-6 py-4 text-sm sm:text-base backdrop-blur-md hover:bg-emerald-forest/80"
+                className="w-full sm:w-auto rounded-full border-white/25 bg-emerald-night/45 px-6 py-3.5 sm:py-4 text-sm sm:text-base backdrop-blur-md hover:bg-emerald-forest/80"
               >
                 <span>{t('hero.viewProgress')}</span>
                 <ArrowDownRight className="h-5 w-5 shrink-0 text-gold-light" aria-hidden="true" />
@@ -341,16 +341,16 @@ export function Hero({ campaign, settings, galleryData }) {
                     />
 
                     {campaign.isArchitectImpression && (
-                      <span className="absolute right-5 top-5 rounded-full border border-gold-brand/60 bg-emerald-night/85 px-4 py-1.5 text-xs font-semibold tracking-wide text-gold-light shadow-md backdrop-blur-md">
+                      <span className="absolute right-3 top-3 sm:right-5 sm:top-5 rounded-full border border-gold-brand/60 bg-emerald-night/85 px-3 py-1 sm:px-4 sm:py-1.5 text-[11px] sm:text-xs font-semibold tracking-wide text-gold-light shadow-md backdrop-blur-md">
                         {t('hero.architectImpression')}
                       </span>
                     )}
 
                     {(officialMosqueName || locationText) && (
-                      <div className="pointer-events-none absolute inset-x-5 bottom-12 sm:bottom-16 flex flex-wrap items-center justify-between gap-2">
-                        <div className="inline-flex items-center gap-2 rounded-full border border-gold-brand/35 bg-emerald-night/80 px-4 py-1.5 text-xs sm:text-sm font-medium text-ivory-warm shadow-md backdrop-blur-md">
+                      <div className="pointer-events-none absolute inset-x-3 bottom-10 sm:inset-x-5 sm:bottom-16 flex flex-wrap items-center justify-between gap-2">
+                        <div className="inline-flex max-w-full items-center gap-1.5 sm:gap-2 rounded-full border border-gold-brand/35 bg-emerald-night/80 px-3 sm:px-4 py-1 sm:py-1.5 text-[11px] sm:text-sm font-medium text-ivory-warm shadow-md backdrop-blur-md">
                           <MapPin className="h-3.5 w-3.5 text-gold-light shrink-0" aria-hidden="true" />
-                          <span>{[officialMosqueName, locationText].filter(Boolean).join(' · ')}</span>
+                          <span className="truncate">{[officialMosqueName, locationText].filter(Boolean).join(' · ')}</span>
                         </div>
                       </div>
                     )}
@@ -383,8 +383,8 @@ export function Hero({ campaign, settings, galleryData }) {
 
         {/* Elevated Progress card overlapping the cinematic frame */}
         <div
-          className={`relative z-10 mx-auto max-w-4xl px-2 sm:px-6 ${
-            showHeroImage && isBackgroundMode ? 'mt-10 sm:mt-12' : '-mt-9 sm:-mt-16'
+          className={`relative z-10 mx-auto max-w-4xl px-0 sm:px-6 ${
+            showHeroImage && isBackgroundMode ? 'mt-10 sm:mt-12' : '-mt-6 sm:-mt-16'
           }`}
         >
           <ProgressCard campaign={campaign} settings={settings} />
@@ -404,11 +404,11 @@ export function Hero({ campaign, settings, galleryData }) {
           aria-modal="true"
           aria-labelledby="hero-video-modal-title"
           onClick={() => setIsVideoModalOpen(false)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-emerald-night/90 p-4 sm:p-6"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-emerald-night/90 p-2 sm:p-6"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative flex max-h-[90vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-gold-brand/45 bg-emerald-forest text-white shadow-elevated"
+            className="relative flex max-h-[90dvh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl sm:rounded-3xl border border-gold-brand/45 bg-emerald-forest text-white shadow-elevated"
           >
             <div className="flex items-start justify-between gap-4 border-b border-white/15 px-5 py-4 sm:px-6">
               <div>
@@ -474,7 +474,7 @@ export function Hero({ campaign, settings, galleryData }) {
               )}
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/15 bg-emerald-night/60 px-5 py-3.5 sm:px-6">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/15 bg-emerald-night/60 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6 sm:py-3.5">
               <a
                 href="#gallery"
                 onClick={() => setIsVideoModalOpen(false)}

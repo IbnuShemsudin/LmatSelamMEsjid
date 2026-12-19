@@ -4,7 +4,7 @@
   "currency": "ETB",
   "accountsVerified": true,
   "showDonorAmounts": false,
-  "showSampleDataNotice": true,
+  "showSampleDataNotice": false,
   "socialSharing": {
     "whatsapp": true,
     "telegram": true,
@@ -19,7 +19,7 @@
     "sponsor": true,
     "donate": true,
     "transparency": true,
-    "donorWall": true,
+    "donorWall": false,
     "contact": true
   }
 }

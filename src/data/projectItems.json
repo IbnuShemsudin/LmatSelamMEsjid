@@ -1,51 +1,69 @@
 {
-  "isSampleData": true,
+  "isSampleData": false,
+  "source": "Limat Selam Mesjid Construction Cost Estimation PDF",
+  "totalMaterialsCost": 7489500,
+  "totalLaborCost": 1697000,
+  "totalEstimatedCost": 9186500,
   "items": [
     {
       "id": "womens-prayer-hall",
       "name": {
-        "en": "Women's Prayer Hall",
-        "am": "የሴቶች የሰላት ቦታ"
+        "en": "Women's Mosque (10m x 10m = 100 m²)",
+        "am": "የሴቶች መስጂድ (10 ሜ × 10 ሜ = 100 ካሬ ሜትር)"
       },
       "description": {
-        "en": "Dedicated, well-ventilated prayer space for female students and community worshippers.",
-        "am": "ለሴት ተማሪዎች እና ለማህበረሰቡ አባላት የተዘጋጀ ምቹ እና አየር የሚያስገባ የሰላት ቦታ።"
+        "en": "New 100 m² women's prayer hall built from the foundation with roofing, proper flooring, windows, lighting, and electrical wiring for prayer and Islamic lessons.",
+        "am": "ከመሠረቱ ጀምሮ አዲስ የሚገነባ 100 ካሬ ሜትር የሴቶች መስጂድ። ጣሪያ፣ ትክክለኛ ወለል፣ መስኮትና መብራት ይኖረዋል።"
       },
-      "estimatedCost": 1400000,
-      "amountRaised": 420000,
+      "materialCost": 1919400,
+      "laborCost": 545000,
+      "estimatedCost": 2464400,
+      "amountRaised": 0,
       "status": "not_started",
       "lastUpdated": "2026-12-18",
       "photos": [
         {
-          "thumbnailUrl": "/images/mosque/1.jpg",
-          "largeUrl": "/images/mosque/1.jpg",
+          "thumbnailUrl": "/images/mosque/Womens1.jpg",
+          "largeUrl": "/images/mosque/Womens1.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Women's Prayer Hall — site photo",
-            "am": "የሴቶች የሰላት አዳራሽ — የቦታ ፎቶ"
+            "en": "Women's Mosque — current site condition 1",
+            "am": "የሴቶች መስጂድ — የአሁኑ የቦታ ሁኔታ 1"
           },
           "caption": {
-            "en": "Women's Prayer Hall: current site condition.",
-            "am": "የሴቶች የሰላት አዳራሽ፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Women's Mosque: current site condition.",
+            "am": "የሴቶች መስጂድ፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        },
+        {
+          "thumbnailUrl": "/images/mosque/Womens2.jpg",
+          "largeUrl": "/images/mosque/Womens2.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Women's Mosque — current site condition 2",
+            "am": "የሴቶች መስጂድ — የአሁኑ የቦታ ሁኔታ 2"
+          },
+          "caption": {
+            "en": "Women's Mosque: temporary structure condition.",
+            "am": "የሴቶች መስጂድ፡ ጊዜያዊ መዋቅር ሁኔታ።"
           }
         }
       ]
     },
-
-
-
     {
-      "id": "mens-toilets",
+      "id": "toilets-10-stalls",
       "name": {
-        "en": "Men's Toilets",
-        "am": "የወንዶች መጸዳጃ ቤቶች"
+        "en": "Toilets (10 Stalls)",
+        "am": "መጸዳጃ ቤት (10 መቀመጫ)"
       },
       "description": {
-        "en": "Sanitary, durable restroom stalls serving daily and Jumu'ah congregations.",
-        "am": "ለዕለታዊ እና ለጁምዓ ሰጋጆች የሚያገለግሉ ንጹህ እና ዘላቂ የወንዶች መጸዳጃ ቤቶች።"
+        "en": "10-stall sanitary restroom block. Septic tanks are completed and walls are partially erected; roofing, 10 steel doors, ceramic tiling, plumbing, and finishing remain.",
+        "am": "የፍሳሽ ማጠራቀሚያ ጉድጓዶቹ (ሴፍቲ ታንክ) ተሠርተዋል፤ ግድግዳዎቹም በከፊል ቆመዋል። ጣሪያ፣ 10 በሮችና የማጠናቀቂያ ሥራዎች ይቀራሉ።"
       },
-      "estimatedCost": 520000,
-      "amountRaised": 210000,
+      "materialCost": 986800,
+      "laborCost": 199000,
+      "estimatedCost": 1185800,
+      "amountRaised": 0,
       "status": "in_progress",
       "lastUpdated": "2026-12-18",
       "photos": [
@@ -54,42 +72,25 @@
           "largeUrl": "/images/mosque/Toilet1.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Men's Toilets — toilet construction photo",
-            "am": "የወንዶች መጸዳጃ ቤቶች — የግንባታ ፎቶ"
+            "en": "Toilets — construction status photo 1",
+            "am": "መጸዳጃ ቤት — የግንባታ ሁኔታ ፎቶ 1"
           },
           "caption": {
-            "en": "Men's Toilets: current site condition.",
-            "am": "የወንዶች መጸዳጃ ቤቶች፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Toilets (10 stalls): current construction status.",
+            "am": "መጸዳጃ ቤት (10 መቀመጫ)፡ የአሁኑ የግንባታ ሁኔታ።"
           }
-        }
-      ]
-    },
-    {
-      "id": "womens-toilets",
-      "name": {
-        "en": "Women's Toilets",
-        "am": "የሴቶች መጸዳጃ ቤቶች"
-      },
-      "description": {
-        "en": "Private, accessible restroom facilities connected to the women's section.",
-        "am": "ከሴቶች ክፍል ጋር የተያያዙ ሚስጥራዊነትን የጠበቁ እና ምቹ የሴቶች መጸዳጃ ቤቶች።"
-      },
-      "estimatedCost": 480000,
-      "amountRaised": 95000,
-      "status": "in_progress",
-      "lastUpdated": "2026-12-18",
-      "photos": [
+        },
         {
           "thumbnailUrl": "/images/mosque/toilet6.jpg",
           "largeUrl": "/images/mosque/toilet6.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Women's Toilets — toilet construction photo",
-            "am": "የሴቶች መጸዳጃ ቤቶች — የግንባታ ፎቶ"
+            "en": "Toilets — construction status photo 2",
+            "am": "መጸዳጃ ቤት — የግንባታ ሁኔታ ፎቶ 2"
           },
           "caption": {
-            "en": "Women's Toilets: current site condition.",
-            "am": "የሴቶች መጸዳጃ ቤቶች፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Toilets (10 stalls): site condition.",
+            "am": "መጸዳጃ ቤት (10 መቀመጫ)፡ የቦታ ሁኔታ።"
           }
         }
       ]
@@ -97,180 +98,134 @@
     {
       "id": "wudu-facilities",
       "name": {
-        "en": "Wudu (Ablution) Facilities",
-        "am": "የውዱእ ማድረጊያ ቦታዎች"
+        "en": "Wudu (Ablution) Area (4m x 5m)",
+        "am": "የውዱእ ቦታ (4 ሜ × 5 ሜ)"
       },
       "description": {
-        "en": "Tiled ablution stations with water taps, drainage, and non-slip seating.",
-        "am": "የውሃ ቧንቧዎች፣ የፍሳሽ ማስወገጃ እና የማያንሸራትቱ መቀመጫዎች ያሏቸው የውዱእ ማድረጊያ ቦታዎች።"
+        "en": "Relocated permanent 20 m² ablution area built to design, with roofing, terrazzo flooring, seating, drainage, and 20 PPR water taps.",
+        "am": "አሁን ያለው ጊዜያዊ የውዱእ ቦታ በዲዛይኑ መሠረት ወደ ትክክለኛው ቦታ ይዛወራል። ጣሪያ፣ መቀመጫዎችና 20 ቧንቧዎች ያሉት ንጹሕ የውዱእ ቦታ ይሠራል።"
       },
-      "estimatedCost": 450000,
-      "amountRaised": 270000,
+      "materialCost": 433200,
+      "laborCost": 189000,
+      "estimatedCost": 622200,
+      "amountRaised": 0,
       "status": "not_started",
       "lastUpdated": "2026-12-18",
       "photos": [
         {
-          "thumbnailUrl": "/images/mosque/4.jpg",
-          "largeUrl": "/images/mosque/4.jpg",
+          "thumbnailUrl": "/images/mosque/ablustion1.jpg",
+          "largeUrl": "/images/mosque/ablustion1.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Wudu (Ablution) Facilities — site photo",
-            "am": "የውዱእ ማድረጊያ ቦታዎች — የቦታ ፎቶ"
+            "en": "Wudu (Ablution) Area — current condition 1",
+            "am": "የውዱእ ቦታ — የአሁኑ ሁኔታ 1"
           },
           "caption": {
-            "en": "Wudu (Ablution) Facilities: current site condition.",
-            "am": "የውዱእ ማድረጊያ ቦታዎች፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Wudu (Ablution) Area: current temporary site.",
+            "am": "የውዱእ ቦታ፡ የአሁኑ ጊዜያዊ ቦታ።"
+          }
+        },
+        {
+          "thumbnailUrl": "/images/mosque/ablution2.jpg",
+          "largeUrl": "/images/mosque/ablution2.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Wudu (Ablution) Area — current condition 2",
+            "am": "የውዱእ ቦታ — የአሁኑ ሁኔታ 2"
+          },
+          "caption": {
+            "en": "Wudu (Ablution) Area: site photo.",
+            "am": "የውዱእ ቦታ፡ የቦታ ፎቶ።"
           }
         }
       ]
     },
     {
-      "id": "flooring-finishing",
+      "id": "waqf-shops",
       "name": {
-        "en": "Flooring and Finishing",
-        "am": "የወለል ንጣፍ እና የማጠናቀቂያ ስራ"
+        "en": "Waqf Shops (6 Shops)",
+        "am": "የዋቅፍ ሱቆች (6 ሱቆች)"
       },
       "description": {
-        "en": "Interior plastering, painting, tiling, and prayer hall floor preparation.",
-        "am": "የውስጥ ግድግዳ ልስን፣ ቀለም ቅብ፣ የሴራሚክ ንጣፍ እና የሰላት አዳራሽ ወለል ዝግጅት።"
+        "en": "Six rental Waqf shops built on mosque property to generate sustainable, ongoing income for mosque operations and maintenance (Sadaqah Jariyah).",
+        "am": "በመስጂዱ ይዞታ ላይ የሚገነቡ 6 የኪራይ ሱቆች። ከኪራዩ የሚገኘው ገቢ መስጂዱን ለዘለቄታው ይደግፋል።"
       },
-      "estimatedCost": 650000,
-      "amountRaised": 195000,
+      "materialCost": 3018200,
+      "laborCost": 545000,
+      "estimatedCost": 3563200,
+      "amountRaised": 0,
       "status": "not_started",
       "lastUpdated": "2026-12-18",
       "photos": [
         {
-          "thumbnailUrl": "/images/mosque/5.jpg",
-          "largeUrl": "/images/mosque/5.jpg",
+          "thumbnailUrl": "/images/mosque/Market%20place1.jpg",
+          "largeUrl": "/images/mosque/Market place1.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Flooring and Finishing — site photo",
-            "am": "የወለል ንጣፍ እና የማጠናቀቂያ ስራ — የቦታ ፎቶ"
+            "en": "Waqf Shops — proposed site 1",
+            "am": "የዋቅፍ ሱቆች — የታቀደው ቦታ 1"
           },
           "caption": {
-            "en": "Flooring and Finishing: current site condition.",
-            "am": "የወለል ንጣፍ እና የማጠናቀቂያ ስራ፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Waqf Shops (6 shops): current site condition.",
+            "am": "የዋቅፍ ሱቆች (6 ሱቆች)፡ የአሁኑ የቦታ ሁኔታ።"
+          }
+        },
+        {
+          "thumbnailUrl": "/images/mosque/MArket%20place2.jpg",
+          "largeUrl": "/images/mosque/MArket place2.jpg",
+          "date": "2026-12-10",
+          "alt": {
+            "en": "Waqf Shops — proposed site 2",
+            "am": "የዋቅፍ ሱቆች — የታቀደው ቦታ 2"
+          },
+          "caption": {
+            "en": "Waqf Shops (6 shops): site photo.",
+            "am": "የዋቅፍ ሱቆች (6 ሱቆች)፡ የቦታ ፎቶ።"
           }
         }
       ]
     },
     {
-      "id": "doors-windows",
+      "id": "imams-residence",
       "name": {
-        "en": "Doors and Windows",
-        "am": "በሮች እና መስኮቶች"
+        "en": "Imam's Residence",
+        "am": "የኢማም መኖሪያ"
       },
       "description": {
-        "en": "Quality exterior and interior doors with ventilated architectural windows.",
-        "am": "ጥራት ያላቸው የውጭና የውስጥ በሮች እንዲሁም አየር የሚያስገቡ መስኮቶች።"
+        "en": "Complete residence for the mosque Imam/Ustaz including roofing, ceiling, ceramic flooring, washbasin, shower, plumbing, doors, windows, electrical wiring, and paint.",
+        "am": "ለመስጂዱ ኢማም/ኡስታዝ የሚገነባ ሙሉ መኖሪያ ቤት። ጣሪያ፣ ሴራሚክ ወለል፣ መታጠቢያ፣ ቧንቧ፣ በሮች፣ መስኮቶች፣ ኤሌክትሪክ እና ቀለምን ያካትታል።"
       },
-      "estimatedCost": 350000,
-      "amountRaised": 140000,
+      "materialCost": 1131900,
+      "laborCost": 219000,
+      "estimatedCost": 1350900,
+      "amountRaised": 0,
       "status": "not_started",
       "lastUpdated": "2026-12-18",
       "photos": [
         {
-          "thumbnailUrl": "/images/mosque/6.jpg",
-          "largeUrl": "/images/mosque/6.jpg",
+          "thumbnailUrl": "/images/mosque/ustaz%20house1.jpg",
+          "largeUrl": "/images/mosque/ustaz house1.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Doors and Windows — site photo",
-            "am": "በሮች እና መስኮቶች — የቦታ ፎቶ"
+            "en": "Imam's Residence — current site photo 1",
+            "am": "የኢማም መኖሪያ — የአሁኑ የቦታ ፎቶ 1"
           },
           "caption": {
-            "en": "Doors and Windows: current site condition.",
-            "am": "በሮች እና መስኮቶች፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Imam's Residence: current site condition.",
+            "am": "የኢማም መኖሪያ፡ የአሁኑ የቦታ ሁኔታ።"
           }
-        }
-      ]
-    },
-    {
-      "id": "electrical-installations",
-      "name": {
-        "en": "Electrical Installations",
-        "am": "የኤሌክትሪክ መስመር ዝርጋታ"
-      },
-      "description": {
-        "en": "Safe wiring, lighting, ceiling fans, and sound system conduits.",
-        "am": "ደህንነቱ የተጠበቀ የኤሌክትሪክ ገመድ ዝርጋታ፣ መብራቶች፣ ማራገቢያዎች እና የድምጽ ስርዓት መስመሮች።"
-      },
-      "estimatedCost": 250000,
-      "amountRaised": 100000,
-      "status": "not_started",
-      "lastUpdated": "2026-12-18",
-      "photos": [
+        },
         {
-          "thumbnailUrl": "/images/mosque/7.jpg",
-          "largeUrl": "/images/mosque/7.jpg",
+          "thumbnailUrl": "/images/mosque/ustaz%20house2.jpg",
+          "largeUrl": "/images/mosque/ustaz house2.jpg",
           "date": "2026-12-10",
           "alt": {
-            "en": "Electrical Installations — site photo",
-            "am": "የኤሌክትሪክ መስመር ዝርጋታ — የቦታ ፎቶ"
+            "en": "Imam's Residence — current site photo 2",
+            "am": "የኢማም መኖሪያ — የአሁኑ የቦታ ፎቶ 2"
           },
           "caption": {
-            "en": "Electrical Installations: current site condition.",
-            "am": "የኤሌክትሪክ መስመር ዝርጋታ፡ የአሁኑ የቦታ ሁኔታ።"
-          }
-        }
-      ]
-    },
-    {
-      "id": "plumbing-water",
-      "name": {
-        "en": "Plumbing and Water Facilities",
-        "am": "የቧንቧ እና የውሃ አቅርቦት ስራዎች"
-      },
-      "description": {
-        "en": "Water supply piping, storage tanks, and reliable drainage lines.",
-        "am": "የውሃ መስመር ዝርጋታ፣ የውሃ ማጠራቀሚያ ታንከሮች እና አስተማማኝ የፍሳሽ ማስወገጃ መስመሮች።"
-      },
-      "estimatedCost": 240000,
-      "amountRaised": 105000,
-      "status": "not_started",
-      "lastUpdated": "2026-12-18",
-      "photos": [
-        {
-          "thumbnailUrl": "/images/mosque/8.jpg",
-          "largeUrl": "/images/mosque/8.jpg",
-          "date": "2026-12-10",
-          "alt": {
-            "en": "Plumbing and Water Facilities — site photo",
-            "am": "የቧንቧ እና የውሃ አቅርቦት ስራዎች — የቦታ ፎቶ"
-          },
-          "caption": {
-            "en": "Plumbing and Water Facilities: current site condition.",
-            "am": "የቧንቧ እና የውሃ አቅርቦት ስራዎች፡ የአሁኑ የቦታ ሁኔታ።"
-          }
-        }
-      ]
-    },
-    
-    {
-      "id": "other-approved-requirements",
-      "name": {
-        "en": "Other Approved Construction Requirements",
-        "am": "ሌሎች የጸደቁ የግንባታ ስራዎች"
-      },
-      "description": {
-        "en": "Exterior walkways, safety railings, and committee-approved site essentials.",
-        "am": "የውጭ መተላለፊያ መንገዶች፣ የደህንነት መከላከያዎች እና በኮሚቴው የጸደቁ አስፈላጊ ስራዎች።"
-      },
-      "estimatedCost": 160000,
-      "amountRaised": 40000,
-      "status": "not_started",
-      "lastUpdated": "2026-12-18",
-      "photos": [
-        {
-          "thumbnailUrl": "/images/mosque/9.jpg",
-          "largeUrl": "/images/mosque/9.jpg",
-          "date": "2026-12-10",
-          "alt": {
-            "en": "Other Approved Construction Requirements — site photo",
-            "am": "ሌሎች የጸደቁ የግንባታ ስራዎች — የቦታ ፎቶ"
-          },
-          "caption": {
-            "en": "Other Approved Construction Requirements: current site condition.",
-            "am": "ሌሎች የጸደቁ የግንባታ ስራዎች፡ የአሁኑ የቦታ ሁኔታ።"
+            "en": "Imam's Residence: site photo.",
+            "am": "የኢማም መኖሪያ፡ የቦታ ፎቶ።"
           }
         }
       ]

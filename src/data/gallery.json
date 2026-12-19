@@ -59,9 +59,6 @@
       }
     }
   ],
-
-
-
   "photos": [
     {
       "id": "design-01",
@@ -338,182 +335,329 @@
     {
       "id": "photo-01",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/1.jpg",
       "largeUrl": "/images/mosque/1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 1", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 1" },
-      "caption": { "en": "Current site construction status — photo 1.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 1።" }
+      "alt": {
+        "en": "Current site construction status 1",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 1"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 1.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 1።"
+      }
     },
     {
       "id": "photo-02",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/2.jpg",
       "largeUrl": "/images/mosque/2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 2", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 2" },
-      "caption": { "en": "Current site construction status — photo 2.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 2።" }
+      "alt": {
+        "en": "Current site construction status 2",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 2"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 2.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 2።"
+      }
     },
     {
       "id": "photo-03",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/3.jpg",
       "largeUrl": "/images/mosque/3.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 3", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 3" },
-      "caption": { "en": "Current site construction status — photo 3.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 3።" }
+      "alt": {
+        "en": "Current site construction status 3",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 3"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 3.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 3።"
+      }
     },
     {
       "id": "photo-04",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/4.jpg",
       "largeUrl": "/images/mosque/4.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 4", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 4" },
-      "caption": { "en": "Current site construction status — photo 4.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 4።" }
+      "alt": {
+        "en": "Current site construction status 4",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 4"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 4.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 4።"
+      }
     },
     {
       "id": "photo-05",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/5.jpg",
       "largeUrl": "/images/mosque/5.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 5", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 5" },
-      "caption": { "en": "Current site construction status — photo 5.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 5።" }
+      "alt": {
+        "en": "Current site construction status 5",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 5"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 5.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 5።"
+      }
     },
     {
       "id": "photo-06",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/6.jpg",
       "largeUrl": "/images/mosque/6.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 6", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 6" },
-      "caption": { "en": "Current site construction status — photo 6.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 6።" }
+      "alt": {
+        "en": "Current site construction status 6",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 6"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 6.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 6።"
+      }
     },
     {
       "id": "photo-07",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/7.jpg",
       "largeUrl": "/images/mosque/7.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 7", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 7" },
-      "caption": { "en": "Current site construction status — photo 7.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 7።" }
+      "alt": {
+        "en": "Current site construction status 7",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 7"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 7.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 7።"
+      }
     },
     {
       "id": "photo-08",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/8.jpg",
       "largeUrl": "/images/mosque/8.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 8", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 8" },
-      "caption": { "en": "Current site construction status — photo 8.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 8።" }
+      "alt": {
+        "en": "Current site construction status 8",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 8"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 8.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 8።"
+      }
     },
     {
       "id": "photo-09",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/9.jpg",
       "largeUrl": "/images/mosque/9.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 9", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 9" },
-      "caption": { "en": "Current site construction status — photo 9.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 9።" }
+      "alt": {
+        "en": "Current site construction status 9",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 9"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 9.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 9።"
+      }
     },
     {
       "id": "photo-10",
       "albumId": "current-status",
-      "albumIds": ["current-status", "toilets-wudu"],
+      "albumIds": [
+        "current-status",
+        "toilets-wudu"
+      ],
       "thumbnailUrl": "/images/mosque/10.jpg",
       "largeUrl": "/images/mosque/10.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 10", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 10" },
-      "caption": { "en": "Current site construction status — photo 10.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 10።" }
+      "alt": {
+        "en": "Current site construction status 10",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 10"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 10.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 10።"
+      }
     },
     {
       "id": "photo-11",
       "albumId": "current-status",
-      "albumIds": ["current-status", "toilets-wudu"],
+      "albumIds": [
+        "current-status",
+        "toilets-wudu"
+      ],
       "thumbnailUrl": "/images/mosque/11.jpg",
       "largeUrl": "/images/mosque/11.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 11", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 11" },
-      "caption": { "en": "Current site construction status — photo 11.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 11።" }
+      "alt": {
+        "en": "Current site construction status 11",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 11"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 11.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 11።"
+      }
     },
     {
       "id": "photo-13",
       "albumId": "current-status",
-      "albumIds": ["current-status", "toilets-wudu"],
+      "albumIds": [
+        "current-status",
+        "toilets-wudu"
+      ],
       "thumbnailUrl": "/images/mosque/13.jpg",
       "largeUrl": "/images/mosque/13.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 13", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 13" },
-      "caption": { "en": "Current site construction status — photo 13.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 13።" }
+      "alt": {
+        "en": "Current site construction status 13",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 13"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 13.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 13።"
+      }
     },
     {
       "id": "photo-14",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/14.jpg",
       "largeUrl": "/images/mosque/14.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 14", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 14" },
-      "caption": { "en": "Current site construction status — photo 14.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 14።" }
+      "alt": {
+        "en": "Current site construction status 14",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 14"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 14.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 14።"
+      }
     },
     {
       "id": "photo-15",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/15.jpg",
       "largeUrl": "/images/mosque/15.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 15", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 15" },
-      "caption": { "en": "Current site construction status — photo 15.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 15።" }
+      "alt": {
+        "en": "Current site construction status 15",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 15"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 15.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 15።"
+      }
     },
     {
       "id": "photo-16",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/16.jpg",
       "largeUrl": "/images/mosque/16.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 16", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 16" },
-      "caption": { "en": "Current site construction status — photo 16.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 16።" }
+      "alt": {
+        "en": "Current site construction status 16",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 16"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 16.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 16።"
+      }
     },
     {
       "id": "photo-18",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/18.jpg",
       "largeUrl": "/images/mosque/18.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 18", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 18" },
-      "caption": { "en": "Current site construction status — photo 18.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 18።" }
+      "alt": {
+        "en": "Current site construction status 18",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 18"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 18.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 18።"
+      }
     },
     {
       "id": "photo-19",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/19.jpg",
       "largeUrl": "/images/mosque/19.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 19", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 19" },
-      "caption": { "en": "Current site construction status — photo 19.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 19።" }
+      "alt": {
+        "en": "Current site construction status 19",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 19"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 19.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 19።"
+      }
     },
     {
       "id": "photo-20",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "thumbnailUrl": "/images/mosque/20.jpg",
       "largeUrl": "/images/mosque/20.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Current site construction status 20", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 20" },
-      "caption": { "en": "Current site construction status — photo 20.", "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 20።" }
+      "alt": {
+        "en": "Current site construction status 20",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ 20"
+      },
+      "caption": {
+        "en": "Current site construction status — photo 20.",
+        "am": "የአሁኑ የግንባታ ቦታ ሁኔታ — ፎቶ 20።"
+      }
     },
     {
       "id": "toilet-01",
@@ -521,8 +665,14 @@
       "thumbnailUrl": "/images/mosque/Toilet1.jpg",
       "largeUrl": "/images/mosque/Toilet1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 1", "am": "የመጸዳጃ ግንባታ ፎቶ 1" },
-      "caption": { "en": "Toilet construction photo 1.", "am": "የመጸዳጃ ግንባታ ፎቶ 1።" }
+      "alt": {
+        "en": "Toilet construction photo 1",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 1"
+      },
+      "caption": {
+        "en": "Toilet construction photo 1.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 1።"
+      }
     },
     {
       "id": "toilet-02",
@@ -530,8 +680,14 @@
       "thumbnailUrl": "/images/mosque/toilet2.jpg",
       "largeUrl": "/images/mosque/toilet2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 2", "am": "የመጸዳጃ ግንባታ ፎቶ 2" },
-      "caption": { "en": "Toilet construction photo 2.", "am": "የመጸዳጃ ግንባታ ፎቶ 2።" }
+      "alt": {
+        "en": "Toilet construction photo 2",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 2"
+      },
+      "caption": {
+        "en": "Toilet construction photo 2.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 2።"
+      }
     },
     {
       "id": "toilet-03",
@@ -539,8 +695,14 @@
       "thumbnailUrl": "/images/mosque/toilet3.jpg",
       "largeUrl": "/images/mosque/toilet3.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 3", "am": "የመጸዳጃ ግንባታ ፎቶ 3" },
-      "caption": { "en": "Toilet construction photo 3.", "am": "የመጸዳጃ ግንባታ ፎቶ 3።" }
+      "alt": {
+        "en": "Toilet construction photo 3",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 3"
+      },
+      "caption": {
+        "en": "Toilet construction photo 3.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 3።"
+      }
     },
     {
       "id": "toilet-04",
@@ -548,8 +710,14 @@
       "thumbnailUrl": "/images/mosque/toilet4.jpg",
       "largeUrl": "/images/mosque/toilet4.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 4", "am": "የመጸዳጃ ግንባታ ፎቶ 4" },
-      "caption": { "en": "Toilet construction photo 4.", "am": "የመጸዳጃ ግንባታ ፎቶ 4።" }
+      "alt": {
+        "en": "Toilet construction photo 4",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 4"
+      },
+      "caption": {
+        "en": "Toilet construction photo 4.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 4።"
+      }
     },
     {
       "id": "toilet-05",
@@ -557,8 +725,14 @@
       "thumbnailUrl": "/images/mosque/toilet5.jpg",
       "largeUrl": "/images/mosque/toilet5.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 5", "am": "የመጸዳጃ ግንባታ ፎቶ 5" },
-      "caption": { "en": "Toilet construction photo 5.", "am": "የመጸዳጃ ግንባታ ፎቶ 5።" }
+      "alt": {
+        "en": "Toilet construction photo 5",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 5"
+      },
+      "caption": {
+        "en": "Toilet construction photo 5.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 5።"
+      }
     },
     {
       "id": "toilet-06",
@@ -566,8 +740,14 @@
       "thumbnailUrl": "/images/mosque/toilet6.jpg",
       "largeUrl": "/images/mosque/toilet6.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 6", "am": "የመጸዳጃ ግንባታ ፎቶ 6" },
-      "caption": { "en": "Toilet construction photo 6.", "am": "የመጸዳጃ ግንባታ ፎቶ 6።" }
+      "alt": {
+        "en": "Toilet construction photo 6",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 6"
+      },
+      "caption": {
+        "en": "Toilet construction photo 6.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 6።"
+      }
     },
     {
       "id": "toilet-07",
@@ -575,8 +755,14 @@
       "thumbnailUrl": "/images/mosque/toilet7.jpg",
       "largeUrl": "/images/mosque/toilet7.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Toilet construction photo 7", "am": "የመጸዳጃ ግንባታ ፎቶ 7" },
-      "caption": { "en": "Toilet construction photo 7.", "am": "የመጸዳጃ ግንባታ ፎቶ 7።" }
+      "alt": {
+        "en": "Toilet construction photo 7",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 7"
+      },
+      "caption": {
+        "en": "Toilet construction photo 7.",
+        "am": "የመጸዳጃ ግንባታ ፎቶ 7።"
+      }
     },
     {
       "id": "ablution-01",
@@ -584,8 +770,14 @@
       "thumbnailUrl": "/images/mosque/ablustion1.jpg",
       "largeUrl": "/images/mosque/ablustion1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Wudu ablution facility 1", "am": "የውዱእ የመታጠቢያ ቦታ 1" },
-      "caption": { "en": "Wudu ablution facility 1.", "am": "የውዱእ የመታጠቢያ ቦታ 1።" }
+      "alt": {
+        "en": "Wudu ablution facility 1",
+        "am": "የውዱእ የመታጠቢያ ቦታ 1"
+      },
+      "caption": {
+        "en": "Wudu ablution facility 1.",
+        "am": "የውዱእ የመታጠቢያ ቦታ 1።"
+      }
     },
     {
       "id": "ablution-02",
@@ -593,8 +785,14 @@
       "thumbnailUrl": "/images/mosque/ablution2.jpg",
       "largeUrl": "/images/mosque/ablution2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Wudu ablution facility 2", "am": "የውዱእ የመታጠቢያ ቦታ 2" },
-      "caption": { "en": "Wudu ablution facility 2.", "am": "የውዱእ የመታጠቢያ ቦታ 2።" }
+      "alt": {
+        "en": "Wudu ablution facility 2",
+        "am": "የውዱእ የመታጠቢያ ቦታ 2"
+      },
+      "caption": {
+        "en": "Wudu ablution facility 2.",
+        "am": "የውዱእ የመታጠቢያ ቦታ 2።"
+      }
     },
     {
       "id": "ablution-03",
@@ -602,8 +800,14 @@
       "thumbnailUrl": "/images/mosque/ablution3.jpg",
       "largeUrl": "/images/mosque/ablution3.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Wudu ablution facility 3", "am": "የውዱእ የመታጠቢያ ቦታ 3" },
-      "caption": { "en": "Wudu ablution facility 3.", "am": "የውዱእ የመታጠቢያ ቦታ 3።" }
+      "alt": {
+        "en": "Wudu ablution facility 3",
+        "am": "የውዱእ የመታጠቢያ ቦታ 3"
+      },
+      "caption": {
+        "en": "Wudu ablution facility 3.",
+        "am": "የውዱእ የመታጠቢያ ቦታ 3።"
+      }
     },
     {
       "id": "ablution-04",
@@ -611,8 +815,14 @@
       "thumbnailUrl": "/images/mosque/ablution4.jpg",
       "largeUrl": "/images/mosque/ablution4.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Wudu ablution facility 4", "am": "የውዱእ የመታጠቢያ ቦታ 4" },
-      "caption": { "en": "Wudu ablution facility 4.", "am": "የውዱእ የመታጠቢያ ቦታ 4።" }
+      "alt": {
+        "en": "Wudu ablution facility 4",
+        "am": "የውዱእ የመታጠቢያ ቦታ 4"
+      },
+      "caption": {
+        "en": "Wudu ablution facility 4.",
+        "am": "የውዱእ የመታጠቢያ ቦታ 4።"
+      }
     },
     {
       "id": "ablution-05",
@@ -620,8 +830,14 @@
       "thumbnailUrl": "/images/mosque/ablution5.jpg",
       "largeUrl": "/images/mosque/ablution5.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Wudu ablution facility 5", "am": "የውዱእ የመታጠቢያ ቦታ 5" },
-      "caption": { "en": "Wudu ablution facility 5.", "am": "የውዱእ የመታጠቢያ ቦታ 5።" }
+      "alt": {
+        "en": "Wudu ablution facility 5",
+        "am": "የውዱእ የመታጠቢያ ቦታ 5"
+      },
+      "caption": {
+        "en": "Wudu ablution facility 5.",
+        "am": "የውዱእ የመታጠቢያ ቦታ 5።"
+      }
     },
     {
       "id": "men-ablution-01",
@@ -629,8 +845,14 @@
       "thumbnailUrl": "/images/mosque/men%20ablution1.jpg",
       "largeUrl": "/images/mosque/men ablution1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Men's Wudu ablution facility 1", "am": "የወንዶች ውዱእ ቦታ 1" },
-      "caption": { "en": "Men's Wudu ablution facility 1.", "am": "የወንዶች ውዱእ ቦታ 1።" }
+      "alt": {
+        "en": "Men's Wudu ablution facility 1",
+        "am": "የወንዶች ውዱእ ቦታ 1"
+      },
+      "caption": {
+        "en": "Men's Wudu ablution facility 1.",
+        "am": "የወንዶች ውዱእ ቦታ 1።"
+      }
     },
     {
       "id": "men-ablution-02",
@@ -638,8 +860,14 @@
       "thumbnailUrl": "/images/mosque/men%20ablution2.jpg",
       "largeUrl": "/images/mosque/men ablution2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Men's Wudu ablution facility 2", "am": "የወንዶች ውዱእ ቦታ 2" },
-      "caption": { "en": "Men's Wudu ablution facility 2.", "am": "የወንዶች ውዱእ ቦታ 2።" }
+      "alt": {
+        "en": "Men's Wudu ablution facility 2",
+        "am": "የወንዶች ውዱእ ቦታ 2"
+      },
+      "caption": {
+        "en": "Men's Wudu ablution facility 2.",
+        "am": "የወንዶች ውዱእ ቦታ 2።"
+      }
     },
     {
       "id": "womens-hall-01",
@@ -647,8 +875,14 @@
       "thumbnailUrl": "/images/mosque/Womens1.jpg",
       "largeUrl": "/images/mosque/Womens1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 1", "am": "የሴቶች አዳራሽ ፎቶ 1" },
-      "caption": { "en": "Women's Hall photo 1.", "am": "የሴቶች አዳራሽ ፎቶ 1።" }
+      "alt": {
+        "en": "Women's Hall photo 1",
+        "am": "የሴቶች አዳራሽ ፎቶ 1"
+      },
+      "caption": {
+        "en": "Women's Hall photo 1.",
+        "am": "የሴቶች አዳራሽ ፎቶ 1።"
+      }
     },
     {
       "id": "womens-hall-02",
@@ -656,8 +890,14 @@
       "thumbnailUrl": "/images/mosque/Womens2.jpg",
       "largeUrl": "/images/mosque/Womens2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 2", "am": "የሴቶች አዳራሽ ፎቶ 2" },
-      "caption": { "en": "Women's Hall photo 2.", "am": "የሴቶች አዳራሽ ፎቶ 2።" }
+      "alt": {
+        "en": "Women's Hall photo 2",
+        "am": "የሴቶች አዳራሽ ፎቶ 2"
+      },
+      "caption": {
+        "en": "Women's Hall photo 2.",
+        "am": "የሴቶች አዳራሽ ፎቶ 2።"
+      }
     },
     {
       "id": "womens-hall-03",
@@ -665,8 +905,14 @@
       "thumbnailUrl": "/images/mosque/Womens3.jpg",
       "largeUrl": "/images/mosque/Womens3.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 3", "am": "የሴቶች አዳራሽ ፎቶ 3" },
-      "caption": { "en": "Women's Hall photo 3.", "am": "የሴቶች አዳራሽ ፎቶ 3።" }
+      "alt": {
+        "en": "Women's Hall photo 3",
+        "am": "የሴቶች አዳራሽ ፎቶ 3"
+      },
+      "caption": {
+        "en": "Women's Hall photo 3.",
+        "am": "የሴቶች አዳራሽ ፎቶ 3።"
+      }
     },
     {
       "id": "womens-hall-04",
@@ -674,8 +920,14 @@
       "thumbnailUrl": "/images/mosque/Womens4.jpg",
       "largeUrl": "/images/mosque/Womens4.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 4", "am": "የሴቶች አዳራሽ ፎቶ 4" },
-      "caption": { "en": "Women's Hall photo 4.", "am": "የሴቶች አዳራሽ ፎቶ 4።" }
+      "alt": {
+        "en": "Women's Hall photo 4",
+        "am": "የሴቶች አዳራሽ ፎቶ 4"
+      },
+      "caption": {
+        "en": "Women's Hall photo 4.",
+        "am": "የሴቶች አዳራሽ ፎቶ 4።"
+      }
     },
     {
       "id": "womens-hall-05",
@@ -683,8 +935,14 @@
       "thumbnailUrl": "/images/mosque/womens5.jpg",
       "largeUrl": "/images/mosque/womens5.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 5", "am": "የሴቶች አዳራሽ ፎቶ 5" },
-      "caption": { "en": "Women's Hall photo 5.", "am": "የሴቶች አዳራሽ ፎቶ 5።" }
+      "alt": {
+        "en": "Women's Hall photo 5",
+        "am": "የሴቶች አዳራሽ ፎቶ 5"
+      },
+      "caption": {
+        "en": "Women's Hall photo 5.",
+        "am": "የሴቶች አዳራሽ ፎቶ 5።"
+      }
     },
     {
       "id": "womens-hall-06",
@@ -692,8 +950,14 @@
       "thumbnailUrl": "/images/mosque/womens6.jpg",
       "largeUrl": "/images/mosque/womens6.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 6", "am": "የሴቶች አዳራሽ ፎቶ 6" },
-      "caption": { "en": "Women's Hall photo 6.", "am": "የሴቶች አዳራሽ ፎቶ 6።" }
+      "alt": {
+        "en": "Women's Hall photo 6",
+        "am": "የሴቶች አዳራሽ ፎቶ 6"
+      },
+      "caption": {
+        "en": "Women's Hall photo 6.",
+        "am": "የሴቶች አዳራሽ ፎቶ 6።"
+      }
     },
     {
       "id": "womens-hall-07",
@@ -701,8 +965,14 @@
       "thumbnailUrl": "/images/mosque/womens7.jpg",
       "largeUrl": "/images/mosque/womens7.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Women's Hall photo 7", "am": "የሴቶች አዳራሽ ፎቶ 7" },
-      "caption": { "en": "Women's Hall photo 7.", "am": "የሴቶች አዳራሽ ፎቶ 7።" }
+      "alt": {
+        "en": "Women's Hall photo 7",
+        "am": "የሴቶች አዳራሽ ፎቶ 7"
+      },
+      "caption": {
+        "en": "Women's Hall photo 7.",
+        "am": "የሴቶች አዳራሽ ፎቶ 7።"
+      }
     },
     {
       "id": "ustaz-house-01",
@@ -710,8 +980,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house1.jpg",
       "largeUrl": "/images/mosque/ustaz house1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 1", "am": "የኡስታዝ ቤት ፎቶ 1" },
-      "caption": { "en": "Ustaz house photo 1.", "am": "የኡስታዝ ቤት ፎቶ 1።" }
+      "alt": {
+        "en": "Ustaz house photo 1",
+        "am": "የኡስታዝ ቤት ፎቶ 1"
+      },
+      "caption": {
+        "en": "Ustaz house photo 1.",
+        "am": "የኡስታዝ ቤት ፎቶ 1።"
+      }
     },
     {
       "id": "ustaz-house-02",
@@ -719,8 +995,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house2.jpg",
       "largeUrl": "/images/mosque/ustaz house2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 2", "am": "የኡስታዝ ቤት ፎቶ 2" },
-      "caption": { "en": "Ustaz house photo 2.", "am": "የኡስታዝ ቤት ፎቶ 2።" }
+      "alt": {
+        "en": "Ustaz house photo 2",
+        "am": "የኡስታዝ ቤት ፎቶ 2"
+      },
+      "caption": {
+        "en": "Ustaz house photo 2.",
+        "am": "የኡስታዝ ቤት ፎቶ 2።"
+      }
     },
     {
       "id": "ustaz-house-03",
@@ -728,8 +1010,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house3.jpg",
       "largeUrl": "/images/mosque/ustaz house3.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 3", "am": "የኡስታዝ ቤት ፎቶ 3" },
-      "caption": { "en": "Ustaz house photo 3.", "am": "የኡስታዝ ቤት ፎቶ 3።" }
+      "alt": {
+        "en": "Ustaz house photo 3",
+        "am": "የኡስታዝ ቤት ፎቶ 3"
+      },
+      "caption": {
+        "en": "Ustaz house photo 3.",
+        "am": "የኡስታዝ ቤት ፎቶ 3።"
+      }
     },
     {
       "id": "ustaz-house-04",
@@ -737,8 +1025,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house4.jpg",
       "largeUrl": "/images/mosque/ustaz house4.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 4", "am": "የኡስታዝ ቤት ፎቶ 4" },
-      "caption": { "en": "Ustaz house photo 4.", "am": "የኡስታዝ ቤት ፎቶ 4።" }
+      "alt": {
+        "en": "Ustaz house photo 4",
+        "am": "የኡስታዝ ቤት ፎቶ 4"
+      },
+      "caption": {
+        "en": "Ustaz house photo 4.",
+        "am": "የኡስታዝ ቤት ፎቶ 4።"
+      }
     },
     {
       "id": "ustaz-house-05",
@@ -746,8 +1040,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house5.jpg",
       "largeUrl": "/images/mosque/ustaz house5.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 5", "am": "የኡስታዝ ቤት ፎቶ 5" },
-      "caption": { "en": "Ustaz house photo 5.", "am": "የኡስታዝ ቤት ፎቶ 5።" }
+      "alt": {
+        "en": "Ustaz house photo 5",
+        "am": "የኡስታዝ ቤት ፎቶ 5"
+      },
+      "caption": {
+        "en": "Ustaz house photo 5.",
+        "am": "የኡስታዝ ቤት ፎቶ 5።"
+      }
     },
     {
       "id": "ustaz-house-06",
@@ -755,8 +1055,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house6.jpg",
       "largeUrl": "/images/mosque/ustaz house6.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 6", "am": "የኡስታዝ ቤት ፎቶ 6" },
-      "caption": { "en": "Ustaz house photo 6.", "am": "የኡስታዝ ቤት ፎቶ 6።" }
+      "alt": {
+        "en": "Ustaz house photo 6",
+        "am": "የኡስታዝ ቤት ፎቶ 6"
+      },
+      "caption": {
+        "en": "Ustaz house photo 6.",
+        "am": "የኡስታዝ ቤት ፎቶ 6።"
+      }
     },
     {
       "id": "ustaz-house-07",
@@ -764,8 +1070,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house7.jpg",
       "largeUrl": "/images/mosque/ustaz house7.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 7", "am": "የኡስታዝ ቤት ፎቶ 7" },
-      "caption": { "en": "Ustaz house photo 7.", "am": "የኡስታዝ ቤት ፎቶ 7።" }
+      "alt": {
+        "en": "Ustaz house photo 7",
+        "am": "የኡስታዝ ቤት ፎቶ 7"
+      },
+      "caption": {
+        "en": "Ustaz house photo 7.",
+        "am": "የኡስታዝ ቤት ፎቶ 7።"
+      }
     },
     {
       "id": "ustaz-house-08",
@@ -773,8 +1085,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house8.jpg",
       "largeUrl": "/images/mosque/ustaz house8.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 8", "am": "የኡስታዝ ቤት ፎቶ 8" },
-      "caption": { "en": "Ustaz house photo 8.", "am": "የኡስታዝ ቤት ፎቶ 8።" }
+      "alt": {
+        "en": "Ustaz house photo 8",
+        "am": "የኡስታዝ ቤት ፎቶ 8"
+      },
+      "caption": {
+        "en": "Ustaz house photo 8.",
+        "am": "የኡስታዝ ቤት ፎቶ 8።"
+      }
     },
     {
       "id": "ustaz-house-09",
@@ -782,8 +1100,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house9.jpg",
       "largeUrl": "/images/mosque/ustaz house9.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 9", "am": "የኡስታዝ ቤት ፎቶ 9" },
-      "caption": { "en": "Ustaz house photo 9.", "am": "የኡስታዝ ቤት ፎቶ 9።" }
+      "alt": {
+        "en": "Ustaz house photo 9",
+        "am": "የኡስታዝ ቤት ፎቶ 9"
+      },
+      "caption": {
+        "en": "Ustaz house photo 9.",
+        "am": "የኡስታዝ ቤት ፎቶ 9።"
+      }
     },
     {
       "id": "ustaz-house-10",
@@ -791,8 +1115,14 @@
       "thumbnailUrl": "/images/mosque/ustaz%20house10.jpg",
       "largeUrl": "/images/mosque/ustaz house10.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Ustaz house photo 10", "am": "የኡስታዝ ቤት ፎቶ 10" },
-      "caption": { "en": "Ustaz house photo 10.", "am": "የኡስታዝ ቤት ፎቶ 10።" }
+      "alt": {
+        "en": "Ustaz house photo 10",
+        "am": "የኡስታዝ ቤት ፎቶ 10"
+      },
+      "caption": {
+        "en": "Ustaz house photo 10.",
+        "am": "የኡስታዝ ቤት ፎቶ 10።"
+      }
     },
     {
       "id": "jemea-marketplace-01",
@@ -800,8 +1130,14 @@
       "thumbnailUrl": "/images/mosque/Market%20place1.jpg",
       "largeUrl": "/images/mosque/Market place1.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Jemea marketplace image 1", "am": "የጅማዓ ገበያ ምስል 1" },
-      "caption": { "en": "Jemea marketplace — image 1.", "am": "የጅማዓ ገበያ — ምስል 1።" }
+      "alt": {
+        "en": "Jemea marketplace image 1",
+        "am": "የጅማዓ ገበያ ምስል 1"
+      },
+      "caption": {
+        "en": "Jemea marketplace — image 1.",
+        "am": "የጅማዓ ገበያ — ምስል 1።"
+      }
     },
     {
       "id": "jemea-marketplace-02",
@@ -809,8 +1145,14 @@
       "thumbnailUrl": "/images/mosque/MArket%20place2.jpg",
       "largeUrl": "/images/mosque/MArket place2.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Jemea marketplace image 2", "am": "የጅማዓ ገበያ ምስል 2" },
-      "caption": { "en": "Jemea marketplace — image 2.", "am": "የጅማዓ ገበያ — ምስል 2።" }
+      "alt": {
+        "en": "Jemea marketplace image 2",
+        "am": "የጅማዓ ገበያ ምስል 2"
+      },
+      "caption": {
+        "en": "Jemea marketplace — image 2.",
+        "am": "የጅማዓ ገበያ — ምስል 2።"
+      }
     },
     {
       "id": "jemea-marketplace-03",
@@ -818,8 +1160,14 @@
       "thumbnailUrl": "/images/mosque/market%20place3.jpg",
       "largeUrl": "/images/mosque/market place3.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Jemea marketplace image 3", "am": "የጅማዓ ገበያ ምስል 3" },
-      "caption": { "en": "Jemea marketplace — image 3.", "am": "የጅማዓ ገበያ — ምስል 3።" }
+      "alt": {
+        "en": "Jemea marketplace image 3",
+        "am": "የጅማዓ ገበያ ምስል 3"
+      },
+      "caption": {
+        "en": "Jemea marketplace — image 3.",
+        "am": "የጅማዓ ገበያ — ምስል 3።"
+      }
     },
     {
       "id": "jemea-marketplace-04",
@@ -827,8 +1175,14 @@
       "thumbnailUrl": "/images/mosque/market%20place4.jpg",
       "largeUrl": "/images/mosque/market place4.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Jemea marketplace image 4", "am": "የጅማዓ ገበያ ምስል 4" },
-      "caption": { "en": "Jemea marketplace — image 4.", "am": "የጅማዓ ገበያ — ምስል 4።" }
+      "alt": {
+        "en": "Jemea marketplace image 4",
+        "am": "የጅማዓ ገበያ ምስል 4"
+      },
+      "caption": {
+        "en": "Jemea marketplace — image 4.",
+        "am": "የጅማዓ ገበያ — ምስል 4።"
+      }
     },
     {
       "id": "jemea-marketplace-05",
@@ -836,64 +1190,89 @@
       "thumbnailUrl": "/images/mosque/market%20place5.jpg",
       "largeUrl": "/images/mosque/market place5.jpg",
       "date": "2026-12-10",
-      "alt": { "en": "Jemea marketplace image 5", "am": "የጅማዓ ገበያ ምስል 5" },
-      "caption": { "en": "Jemea marketplace — image 5.", "am": "የጅማዓ ገበያ — ምስል 5።" }
+      "alt": {
+        "en": "Jemea marketplace image 5",
+        "am": "የጅማዓ ገበያ ምስል 5"
+      },
+      "caption": {
+        "en": "Jemea marketplace — image 5.",
+        "am": "የጅማዓ ገበያ — ምስል 5።"
+      }
     }
   ],
   "videos": [
-   {
-      "id": "youtube-01",
-      "youtubeId": "https://youtube.com/shorts/KowFpIht8g0?si=deSeAVEWNZA7p6dR",
-      "albumId": "current-status",
-      "albumIds": ["current-status"],
-      "date": "2026-12-10",
-      "title": {
-        "en": "AMU MSJ Mosque Campaign Update",
-        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
-      }
-    },
-    
-     {
-      "id": "youtube-01",
-      "youtubeId": "https://youtube.com/shorts/Pcl7JCXZOpQ?si=BFKCSJIXEOWitMrm",
-      "albumId": "current-status",
-      "albumIds": ["current-status"],
-      "date": "2026-12-10",
-      "title": {
-        "en": "AMU MSJ Mosque Campaign Update",
-        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
-      }
-    },
-  {
-      "id": "youtube-01",
-      "youtubeId": "https://youtube.com/shorts/7HaWv7OOY6Y?si=ypuk50KWg7xb-cBO",
-      "albumId": "current-status",
-      "albumIds": ["current-status"],
-      "date": "2026-12-10",
-      "title": {
-        "en": "AMU MSJ Mosque Campaign Update",
-        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
-      }
-    },
-
-    
     {
       "id": "youtube-01",
-      "youtubeId": "https://youtube.com/shorts/X1E9mjRemdo?si=u2kAaq9vpZoHyVL-",
+      "youtubeId": "https://youtu.be/XbevCOzqV-E?si=QtF2vbNGF2qJQkcb",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "date": "2026-12-10",
       "title": {
         "en": "AMU MSJ Mosque Campaign Update",
         "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
       }
     },
-  
     {
       "id": "youtube-01",
       "youtubeId": "  https://youtu.be/CnstrPRG2MU?si=3qzrYQSv-MCw6dtH",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
+      "date": "2026-12-10",
+      "title": {
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
+      }
+    },
+    {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/X1E9mjRemdo?si=u2kAaq9vpZoHyVL-",
+      "albumId": "current-status",
+      "albumIds": [
+        "current-status"
+      ],
+      "date": "2026-12-10",
+      "title": {
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
+      }
+    },
+    {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/KowFpIht8g0?si=deSeAVEWNZA7p6dR",
+      "albumId": "current-status",
+      "albumIds": [
+        "current-status"
+      ],
+      "date": "2026-12-10",
+      "title": {
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
+      }
+    },
+    {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/Pcl7JCXZOpQ?si=BFKCSJIXEOWitMrm",
+      "albumId": "current-status",
+      "albumIds": [
+        "current-status"
+      ],
+      "date": "2026-12-10",
+      "title": {
+        "en": "AMU MSJ Mosque Campaign Update",
+        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
+      }
+    },
+    {
+      "id": "youtube-01",
+      "youtubeId": "https://youtube.com/shorts/7HaWv7OOY6Y?si=ypuk50KWg7xb-cBO",
+      "albumId": "current-status",
+      "albumIds": [
+        "current-status"
+      ],
       "date": "2026-12-10",
       "title": {
         "en": "AMU MSJ Mosque Campaign Update",
@@ -904,24 +1283,14 @@
       "id": "youtube-01",
       "youtubeId": "https://youtube.com/shorts/mmCbBUStiRc?si=tid-UgA127HE_w7s",
       "albumId": "current-status",
-      "albumIds": ["current-status"],
-      "date": "2026-12-10",
-      "title": {
-        "en": "AMU MSJ Mosque Campaign Update",
-        "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
-      }
-    },
-    {
-      "id": "youtube-01",
-      "youtubeId": "https://youtu.be/XbevCOzqV-E?si=QtF2vbNGF2qJQkcb",
-      "albumId": "current-status",
-      "albumIds": ["current-status"],
+      "albumIds": [
+        "current-status"
+      ],
       "date": "2026-12-10",
       "title": {
         "en": "AMU MSJ Mosque Campaign Update",
         "am": "የAMU MSJ መስጂድ ዘመቻ ወቅታዊ ቪዲዮ"
       }
     }
-
   ]
 }

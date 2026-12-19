@@ -44,7 +44,7 @@ export function MobileMenu({ isOpen, onClose, navItems, activeId, brandTitle, in
         onClick={onClose}
       />
 
-      <div className="relative ml-auto flex h-full w-full max-w-xs flex-col bg-emerald-forest text-white shadow-2xl border-l border-gold-brand/30">
+      <div className="relative ml-auto flex h-full max-h-[100dvh] w-full max-w-[min(20rem,88vw)] flex-col bg-emerald-forest text-white shadow-2xl border-l border-gold-brand/30">
         <div
           aria-hidden="true"
           className="h-[2px] w-full bg-gradient-to-r from-emerald-deep via-gold-brand to-emerald-deep"
@@ -80,7 +80,7 @@ export function MobileMenu({ isOpen, onClose, navItems, activeId, brandTitle, in
           </button>
         </div>
 
-        <nav aria-label={t('nav.mobileNavLabel')} className="flex-1 overflow-y-auto px-4 py-5">
+        <nav aria-label={t('nav.mobileNavLabel')} className="flex-1 overflow-y-auto overscroll-contain px-4 py-5">
           <ul className="flex flex-col gap-1.5">
             {navItems.map((item) => {
               const isActive = activeId === item.id;
@@ -103,7 +103,7 @@ export function MobileMenu({ isOpen, onClose, navItems, activeId, brandTitle, in
           </ul>
         </nav>
 
-        <div className="border-t border-emerald-secondary/70 p-5 flex flex-col gap-3 bg-emerald-night/45">
+        <div className="border-t border-emerald-secondary/70 p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] flex flex-col gap-3 bg-emerald-night/45">
           <LanguageToggle className="w-full justify-center" />
           <a
             href="#donate"

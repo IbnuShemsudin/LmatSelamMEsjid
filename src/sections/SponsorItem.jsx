@@ -1,5 +1,4 @@
 import React, { useMemo, useState } from 'react';
-import { ShieldCheck } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
 import { Badge } from '../components/common/Badge';
 import { GeometricPattern } from '../components/common/GeometricPattern';
@@ -90,7 +89,7 @@ export function SponsorItem({
           <div
             role="group"
             aria-label={t('sponsor.filterLabel')}
-            className="mt-8 flex flex-wrap items-center gap-2"
+            className="mt-8 -mx-4 px-4 flex flex-nowrap items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible sm:pb-0"
           >
             {tierOptions.map((opt) => {
               const isActive = tier === opt.key;
@@ -100,7 +99,7 @@ export function SponsorItem({
                   type="button"
                   aria-pressed={isActive}
                   onClick={() => setTier(opt.key)}
-                  className={`inline-flex min-h-[42px] items-center gap-2 rounded-full border px-4 py-2 text-xs sm:text-sm font-semibold transition-colors ${
+                  className={`inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full border px-4 py-2 text-xs sm:text-sm font-semibold transition-colors ${
                     isActive
                       ? 'border-emerald-brand bg-emerald-brand text-white shadow-sm'
                       : 'border-emerald-border bg-white text-charcoal-ink hover:bg-emerald-tint'
@@ -130,11 +129,6 @@ export function SponsorItem({
               onSponsor={onSelectIntent}
             />
           ))}
-        </div>
-
-        <div className="mt-8 flex items-center gap-3 rounded-2xl border border-emerald-border bg-white/90 px-5 py-4 text-xs sm:text-sm text-muted-slate shadow-sm">
-          <ShieldCheck className="h-5 w-5 shrink-0 text-emerald-brand" aria-hidden="true" />
-          <p className="leading-relaxed">{t('sponsor.reassuranceNote')}</p>
         </div>
       </div>
     </section>

@@ -55,7 +55,7 @@ function PhotoCard({ photo, albumName, onOpen }) {
 
         {/* Top-left Architect's impression tag for Design renders */}
         {photo.isDesign && (
-          <span className="absolute left-3 top-3 inline-flex items-center rounded-full border border-gold-light/60 bg-gold-brand px-2.5 py-0.5 text-[11px] font-bold text-emerald-night shadow-sm">
+          <span className="absolute left-2 top-2 sm:left-3 sm:top-3 inline-flex max-w-[calc(100%-1rem)] items-center truncate rounded-full border border-gold-light/60 bg-gold-brand px-2 py-0.5 text-[10px] sm:text-[11px] font-bold text-emerald-night shadow-sm">
             {t('gallery.architectImpressionBadge')}
           </span>
         )}
@@ -63,33 +63,33 @@ function PhotoCard({ photo, albumName, onOpen }) {
         {/* Top-right expand cue on hover/focus */}
         <span
           aria-hidden="true"
-          className="absolute right-3 top-3 inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-emerald-night/75 text-gold-light opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100"
+          className="absolute right-3 top-3 hidden sm:inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/25 bg-emerald-night/75 text-gold-light opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100"
         >
           <Expand className="h-3.5 w-3.5" />
         </span>
 
         {/* Bottom-left date stamp */}
         {photo.date && (
-          <span className="tabular-nums absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-emerald-night/80 px-2.5 py-1 text-[11px] font-semibold text-ivory-warm">
-            <Calendar className="h-3 w-3 text-gold-light" aria-hidden="true" />
+          <span className="tabular-nums absolute bottom-2 left-2 sm:bottom-3 sm:left-3 inline-flex items-center gap-1 rounded-full border border-white/20 bg-emerald-night/80 px-2 py-0.5 sm:px-2.5 sm:py-1 text-[10px] sm:text-[11px] font-semibold text-ivory-warm">
+            <Calendar className="h-3 w-3 text-gold-light shrink-0" aria-hidden="true" />
             <span>{photo.date}</span>
           </span>
         )}
       </button>
 
-      <figcaption className="flex flex-1 flex-col gap-1.5 p-4">
+      <figcaption className="flex flex-1 flex-col gap-1 sm:gap-1.5 p-2.5 sm:p-4">
         {albumName && (
-          <span className="inline-flex self-start rounded-full border border-gold-brand/30 bg-white/5 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-gold-light">
+          <span className="inline-flex max-w-full self-start truncate rounded-full border border-gold-brand/30 bg-white/5 px-2 py-0.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.06em] sm:tracking-[0.1em] text-gold-light">
             {albumName}
           </span>
         )}
 
         {primaryCaption && (
-          <p className="text-sm font-medium leading-relaxed text-ivory-warm">{primaryCaption}</p>
+          <p className="line-clamp-2 sm:line-clamp-none text-xs sm:text-sm font-medium leading-snug sm:leading-relaxed text-ivory-warm">{primaryCaption}</p>
         )}
 
         {secondaryCaption && (
-          <p className="text-xs leading-relaxed text-muted-sage">{secondaryCaption}</p>
+          <p className="hidden sm:block text-xs leading-relaxed text-muted-sage">{secondaryCaption}</p>
         )}
       </figcaption>
     </figure>
@@ -100,7 +100,7 @@ export function PhotoGrid({ photos = [], albumMap = {}, onOpenLightbox }) {
   if (!photos.length) return null;
 
   return (
-    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="grid grid-cols-2 gap-2.5 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
       {photos.map((photo, index) => {
         const primaryAlbumId =
           photo.albumId || (Array.isArray(photo.albumIds) ? photo.albumIds[0] : '');

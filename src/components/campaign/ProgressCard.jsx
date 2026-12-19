@@ -16,11 +16,11 @@ export function ProgressCard({ campaign, settings, className = '' }) {
 
   return (
     <div
-      className={`rounded-2xl border border-gold-brand/30 border-t-4 border-t-gold-brand bg-white/95 backdrop-blur-md p-5 sm:p-8 text-charcoal-ink shadow-[0_28px_64px_-12px_rgba(4,20,13,0.48)] ${className}`.trim()}
+      className={`rounded-2xl border border-gold-brand/30 border-t-4 border-t-gold-brand bg-white/95 backdrop-blur-md p-4 sm:p-8 text-charcoal-ink shadow-[0_28px_64px_-12px_rgba(4,20,13,0.48)] ${className}`.trim()}
     >
       <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-emerald-border">
         <div className="flex items-baseline gap-2.5">
-          <span className="tabular-nums text-3xl sm:text-4xl font-bold text-emerald-brand tracking-tight">
+          <span className="tabular-nums text-2xl sm:text-4xl font-bold text-emerald-brand tracking-tight">
             {formatPercentage(progress.clampedPercentage)}
           </span>
           <span className="text-sm font-semibold text-muted-slate">{t('hero.completedLabel')}</span>

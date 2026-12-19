@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowUpRight, Camera, HeartHandshake, Image as ImageIcon, ZoomIn } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
+import { formatCurrency } from '../../utils/formatCurrency';
 import { getLocalizedText } from '../../utils/isSectionEmpty';
 import { optimizeCloudinaryUrl } from '../../utils/cloudinary';
 import { StatusBadge } from './StatusBadge';
@@ -43,12 +44,16 @@ function PhotoThumb({ photo, alt, onClick }) {
   );
 }
 
-export function ProjectCard({ project, onViewPhotos, onSponsorProject }) {
+export function ProjectCard({ project, currency = 'ETB', onViewPhotos, onSponsorProject }) {
   const { language, t } = useLanguage();
   const [coverFailed, setCoverFailed] = useState(false);
 
   const name = getLocalizedText(project.name, language);
   const description = getLocalizedText(project.description, language);
+  const estimatedCost = Number(project.estimatedCost) || 0;
+  const materialCost = Number(project.materialCost) || 0;
+  const laborCost = Number(project.laborCost) || 0;
+  const hasBreakdown = materialCost > 0 || laborCost > 0;
   const photos = Array.isArray(project.photos) ? project.photos : [];
   const coverPhoto = photos[0];
   const coverSrc = optimizeCloudinaryUrl(
@@ -133,6 +138,35 @@ export function ProjectCard({ project, onViewPhotos, onSponsorProject }) {
                 <span>{t('projects.photosPending')}</span>
               </div>
             )
+          )}
+
+          {estimatedCost > 0 && (
+            <div className="rounded-xl border border-emerald-border/80 bg-ivory/85 p-3.5">
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="text-xs font-semibold uppercase tracking-wide text-muted-slate">
+                  {t('projects.estimatedCost')}
+                </span>
+                <span className="tabular-nums text-base sm:text-lg font-bold text-emerald-brand">
+                  {formatCurrency(estimatedCost, currency)}
+                </span>
+              </div>
+              {hasBreakdown && (
+                <dl className="mt-2.5 grid grid-cols-2 gap-2 border-t border-emerald-border/70 pt-2.5 text-[11px] sm:text-xs">
+                  <div>
+                    <dt className="text-muted-slate">{t('projects.materialsCost')}</dt>
+                    <dd className="mt-0.5 tabular-nums whitespace-nowrap font-semibold text-charcoal-ink">
+                      {formatCurrency(materialCost, currency)}
+                    </dd>
+                  </div>
+                  <div className="text-right">
+                    <dt className="text-muted-slate">{t('projects.laborCost')}</dt>
+                    <dd className="mt-0.5 tabular-nums whitespace-nowrap font-semibold text-charcoal-ink">
+                      {formatCurrency(laborCost, currency)}
+                    </dd>
+                  </div>
+                </dl>
+              )}
+            </div>
           )}
         </div>
       </div>

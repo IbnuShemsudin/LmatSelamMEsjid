@@ -1,12 +1,12 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowDownRight } from 'lucide-react';
 import { useLanguage } from '../hooks/useLanguage';
+import { formatCurrency } from '../utils/formatCurrency';
 import { GeometricPattern } from '../components/common/GeometricPattern';
 import { SectionTitle } from '../components/common/SectionTitle';
 import { ProjectCard } from '../components/projects/ProjectCard';
 import { Lightbox } from '../components/gallery/Lightbox';
 
-export function ProjectBreakdown({ projectItems, onSelectIntent }) {
+export function ProjectBreakdown({ projectItems, currency = 'ETB', onSelectIntent }) {
   const { t } = useLanguage();
   const [statusFilter, setStatusFilter] = useState('all');
   const [lightboxState, setLightboxState] = useState({ open: false, photos: [], index: 0 });
@@ -15,6 +15,18 @@ export function ProjectBreakdown({ projectItems, onSelectIntent }) {
     () => (Array.isArray(projectItems?.items) ? projectItems.items : []),
     [projectItems]
   );
+
+  const summary = useMemo(() => {
+    const totalEstimated = items.reduce((sum, item) => sum + (Number(item?.estimatedCost) || 0), 0);
+    const totalMaterials = items.reduce((sum, item) => sum + (Number(item?.materialCost) || 0), 0);
+    const totalLabor = items.reduce((sum, item) => sum + (Number(item?.laborCost) || 0), 0);
+    return {
+      count: items.length,
+      totalEstimated,
+      totalMaterials,
+      totalLabor,
+    };
+  }, [items]);
 
   const availableStatuses = useMemo(() => {
     const set = new Set();
@@ -52,9 +64,52 @@ export function ProjectBreakdown({ projectItems, onSelectIntent }) {
           subtitle={t('projects.subtitle')}
         />
 
-        {/* Status filter pills + Quick jump to Design & Current Status */}
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
-          {filterOptions.length > 2 && (
+        {/* Official Cost Estimation Summary Bar */}
+        {summary.totalEstimated > 0 && (
+          <div className="mt-8 rounded-2xl border border-emerald-border bg-white p-4 sm:p-6 shadow-card">
+            <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-slate">
+                  {t('projects.totalProjects')}
+                </p>
+                <p className="mt-1 tabular-nums text-lg sm:text-2xl font-bold text-charcoal-ink">
+                  {summary.count}
+                </p>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-slate">
+                  {t('projects.rollupMaterials')}
+                </p>
+                <p className="mt-1 tabular-nums whitespace-nowrap text-base sm:text-xl font-bold text-charcoal-ink">
+                  {formatCurrency(summary.totalMaterials, currency)}
+                </p>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-slate">
+                  {t('projects.rollupLabor')}
+                </p>
+                <p className="mt-1 tabular-nums whitespace-nowrap text-base sm:text-xl font-bold text-charcoal-ink">
+                  {formatCurrency(summary.totalLabor, currency)}
+                </p>
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-slate">
+                  {t('projects.rollupCost')}
+                </p>
+                <p className="mt-1 tabular-nums whitespace-nowrap text-base sm:text-xl font-bold text-emerald-brand">
+                  {formatCurrency(summary.totalEstimated, currency)}
+                </p>
+              </div>
+            </div>
+            <p className="mt-3 border-t border-emerald-border/70 pt-3 text-xs text-muted-slate">
+              {t('projects.estimateSourceNote')}
+            </p>
+          </div>
+        )}
+
+        {/* Status filter pills */}
+        {filterOptions.length > 2 && (
+          <div className="mt-8 flex flex-wrap items-center gap-2">
             <div
               role="group"
               aria-label={t('projects.filterLabel')}
@@ -79,22 +134,15 @@ export function ProjectBreakdown({ projectItems, onSelectIntent }) {
                 );
               })}
             </div>
-          )}
-
-          <a
-            href="#status"
-            className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-gold-brand/45 bg-gold-soft px-4 py-2 text-xs sm:text-sm font-bold text-gold-text transition-colors hover:bg-gold-brand hover:text-emerald-night"
-          >
-            <span>{t('projects.viewDesignStatus')}</span>
-            <ArrowDownRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-          </a>
-        </div>
+          </div>
+        )}
 
         <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filteredItems.map((project) => (
             <ProjectCard
               key={project.id}
               project={project}
+              currency={currency}
               onViewPhotos={openLightbox}
               onSponsorProject={onSelectIntent}
             />

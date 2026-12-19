@@ -16,7 +16,7 @@ import { getLocalizedText, isPlaceholderValue } from '../utils/isSectionEmpty';
 import { optimizeCloudinaryUrl } from '../utils/cloudinary';
 import { SectionTitle } from '../components/common/SectionTitle';
 import { GeometricPattern } from '../components/common/GeometricPattern';
-import { CopyButton } from '../components/common/CopyButton';
+import { SocialLinks, getSocialItems } from '../components/common/SocialLinks';
 
 function getInitials(name = '') {
   return name
@@ -61,6 +61,7 @@ export function Contact({ contact, campaign, committeeData }) {
     : '';
 
   const locationDisplay = [address, cityRegion].filter(Boolean).join(', ') || campaignLocation;
+  const hasSocialLinks = getSocialItems(contact?.socialLinks, t).length > 0;
 
   return (
     <section
@@ -88,7 +89,7 @@ export function Contact({ contact, campaign, committeeData }) {
                     <Building2 className="h-6 w-6 text-gold-light" aria-hidden="true" />
                   </div>
                   <div className="min-w-0">
-                    <h3 className="font-display text-xl sm:text-2xl font-bold text-white truncate">
+                    <h3 className="font-display text-xl sm:text-2xl font-bold text-white leading-tight sm:truncate">
                       {mosqueName}
                     </h3>
                     {campaign?.affiliation && mosqueName !== campaign.affiliation && (
@@ -98,12 +99,10 @@ export function Contact({ contact, campaign, committeeData }) {
                     )}
                   </div>
                 </div>
-
-                {phone && <CopyButton text={phone} className="rounded-full bg-gold-brand text-emerald-forest hover:bg-gold-light" />}
               </div>
             </div>
 
-            <div className="flex flex-1 flex-col justify-between gap-6 p-6 sm:p-8">
+            <div className="flex flex-1 flex-col justify-between gap-6 p-4 sm:p-8">
               {locationDisplay && (
                 <div className="flex items-start gap-3.5 rounded-xl border border-emerald-border/80 border-l-4 border-l-gold-brand bg-ivory/85 p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-tint text-emerald-brand border border-emerald-border">
@@ -219,6 +218,15 @@ export function Contact({ contact, campaign, committeeData }) {
                   )}
                 </div>
               </div>
+
+              {hasSocialLinks && (
+                <div className="border-t border-emerald-border/70 pt-5">
+                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-muted-slate mb-3">
+                    {t('contact.followHeading')}
+                  </p>
+                  <SocialLinks socialLinks={contact?.socialLinks} variant="grid" />
+                </div>
+              )}
             </div>
           </div>
 
@@ -231,10 +239,10 @@ export function Contact({ contact, campaign, committeeData }) {
                   title={t('contact.mapTitle', { name: mosqueName })}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="min-h-[340px] w-full flex-1 border-0 bg-white"
+                  className="min-h-[260px] sm:min-h-[340px] w-full flex-1 border-0 bg-white"
                 />
               ) : (
-                <div className="relative flex flex-1 flex-col items-center justify-center gap-5 bg-gradient-to-br from-emerald-forest via-emerald-night to-emerald-deep p-8 text-center text-white min-h-[340px]">
+                <div className="relative flex flex-1 flex-col items-center justify-center gap-5 bg-gradient-to-br from-emerald-forest via-emerald-night to-emerald-deep p-6 sm:p-8 text-center text-white min-h-[260px] sm:min-h-[340px]">
                   <GeometricPattern tone="dark" />
                   <div className="relative z-10 flex h-16 w-16 items-center justify-center rounded-2xl border border-gold-brand/50 bg-emerald-brand/80 text-gold-light ring-4 ring-gold-brand/20 shadow-lg">
                     <MapPin className="h-7 w-7" aria-hidden="true" />
@@ -344,7 +352,7 @@ export function Contact({ contact, campaign, committeeData }) {
                         {!isPlaceholderValue(member.phone) && (
                           <a
                             href={`tel:${member.phone}`}
-                            className="mt-0.5 inline-flex items-center gap-1.5 tabular-nums text-xs font-semibold text-emerald-brand hover:underline"
+                            className="mt-0.5 inline-flex min-h-[36px] items-center gap-1.5 tabular-nums text-xs font-semibold text-emerald-brand hover:underline"
                           >
                             <Phone className="h-3 w-3" aria-hidden="true" />
                             <span>{member.phone}</span>

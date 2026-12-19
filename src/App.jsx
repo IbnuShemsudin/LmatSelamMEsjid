@@ -4,6 +4,7 @@ import { useLanguage } from './hooks/useLanguage';
 import { useReducedMotion } from './hooks/useReducedMotion';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
+import { MobileDonateBar } from './components/layout/MobileDonateBar';
 import { Hero } from './sections/Hero';
 import { ProjectBreakdown } from './sections/ProjectBreakdown';
 import { SponsorItem } from './sections/SponsorItem';
@@ -200,6 +201,7 @@ function AppShell() {
       </main>
 
       <Footer campaign={campaign} contact={contact} settings={settings} navItems={navItems} />
+      {visibility.donate && <MobileDonateBar campaign={campaign} />}
     </div>
   );
 }
