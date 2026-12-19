@@ -8,10 +8,10 @@
       },
       "shortCode": "CBE",
       "accountHolder": {
-        "en": "Arba Minch Muslim Students JEMEA",
-        "am": "አርባ ምንጭ ሙስሊም ተማሪዎች ማህበር (AMUMSA)"
+        "en": "Lmat Selam Mesjid",
+        "am": "ልማት ሰላም መስጂድ"
       },
-      "accountNumber": "1000575822634",
+      "accountNumber": "1000682911248",
       "logo": "",
       "qrCode": "",
       "instructions": {
@@ -22,25 +22,46 @@
       "displayOrder": 1
     },
     {
-      "id": "telebirr",
+      "id": "dashen",
       "name": {
-        "en": "Telebirr",
-        "am": "ቴሌብር (Telebirr)"
+        "en": "Dashen Bank",
+        "am": "ዳሽን ባንክ"
       },
-      "shortCode": "TB",
+      "shortCode": "DB",
       "accountHolder": {
-        "en": "Arba Minch Muslim Students JEMEA",
-        "am": "አርባ ምንጭ ሙስሊም ተማሪዎች ማህበር (AMUMSA)"
+        "en": "Lmat Selam Mesjid",
+        "am": "ልማት ሰላም መስጂድ"
       },
-      "accountNumber": "0963764285",
+      "accountNumber": "2905282950611",
       "logo": "",
       "qrCode": "",
       "instructions": {
-        "en": "Send directly from your Telebirr app or *127# and save the SMS confirmation ID.",
-        "am": "በቴሌብር መተግበሪያ ወይም *127# በኩል በቀጥታ ይላኩና የSMS ማረጋገጫ ቁጥሩን ያስቀምጡ።"
+        "en": "Transfer via Amole, Dashen Mobile Banking, or any Dashen Bank branch and keep your reference number.",
+        "am": "በአሞሌ፣ በዳሽን ሞባይል ባንኪንግ ወይም በማንኛውም የዳሽን ባንክ ቅርንጫፍ ገቢ ያድርጉና የግብይት መለያ ቁጥርዎን ያስቀምጡ።"
       },
       "verified": true,
       "displayOrder": 2
+    },
+    {
+      "id": "awash",
+      "name": {
+        "en": "Awash Bank",
+        "am": "አዋሽ ባንክ"
+      },
+      "shortCode": "AB",
+      "accountHolder": {
+        "en": "Lmat Selam Mesjid",
+        "am": "ልማት ሰላም መስጂድ"
+      },
+      "accountNumber": "014251535635000",
+      "logo": "",
+      "qrCode": "",
+      "instructions": {
+        "en": "Transfer via AwashBirr, Awash Mobile Banking, or any Awash Bank branch and keep your reference number.",
+        "am": "በAwashBirr፣ በአዋሽ ሞባይል ባንኪንግ ወይም በማንኛውም የአዋሽ ባንክ ቅርንጫፍ ገቢ ያድርጉና የግብይት መለያ ቁጥርዎን ያስቀምጡ።"
+      },
+      "verified": true,
+      "displayOrder": 3
     }
   ],
   "verificationSteps": [],

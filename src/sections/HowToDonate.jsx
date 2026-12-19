@@ -78,7 +78,7 @@ export function HowToDonate({ payments, settings, selectedIntent, onClearIntent 
 
         {/* Verified payment cards OR pending banner */}
         {verifiedLocal.length > 0 ? (
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {verifiedLocal.map((method) => (
               <PaymentCard key={method.id} method={method} />
             ))}
