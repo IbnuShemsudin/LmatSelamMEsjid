@@ -205,7 +205,7 @@ export function OfficialLetters() {
         </div>
 
         {/* Quick-jump document pills (Amharic first) */}
-        <div className="mt-5 -mx-4 px-4 sm:mx-0 sm:px-0 flex flex-nowrap sm:flex-wrap items-center gap-2 overflow-x-auto no-scrollbar pb-1 touch-pan-x">
+        <div className="mt-5 -mx-4 px-4 sm:mx-0 sm:px-0 flex flex-nowrap sm:flex-wrap items-center gap-2 overflow-x-auto no-scrollbar pb-1">
           {OFFICIAL_LETTERS.map((letter, idx) => {
             const isActive = activeIndex === idx;
             return (
@@ -257,7 +257,7 @@ export function OfficialLetters() {
           <div
             ref={trackRef}
             style={{ WebkitOverflowScrolling: 'touch' }}
-            className="-mx-4 px-4 sm:mx-0 sm:px-2 flex snap-x snap-mandatory gap-3.5 sm:gap-6 overflow-x-auto no-scrollbar pb-3 pt-1 scroll-smooth overscroll-x-contain touch-pan-x"
+            className="-mx-4 px-4 sm:mx-0 sm:px-2 flex snap-x snap-mandatory gap-3.5 sm:gap-6 overflow-x-auto overflow-y-hidden no-scrollbar pb-5 pt-2"
           >
             {OFFICIAL_LETTERS.map((letter, idx) => {
               const isActive = activeIndex === idx;
